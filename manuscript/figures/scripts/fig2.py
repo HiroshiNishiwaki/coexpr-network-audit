@@ -43,7 +43,7 @@ for i,(n,m) in enumerate([("Rank correlation of TOM values",RANK),("Rank correla
     pair(d,"d",n,i,m,"beta","TOM","complete","dyn")
     if i:
         for s,o in(("bulk",-.27),("sc",.25)): v=np.median(list(vals(m,s,"beta","TOM","average","dyn").values())); d.plot([i+o-.17,i+o+.14],[v,v],color=INK2,lw=1.1,ls=(0,(2,1.2)))
-d.plot([-.42,-.28],[.2,.2],color=INK2,lw=1.1,ls=(0,(2,1.2))); d.text(-.25,.2,"Average linkage\n(WGCNA default)",va="center",fontsize=6.5)
+_v=np.median(list(vals(COPH,"sc","beta","TOM","average","dyn").values())); d.text(1+.25-.015,_v+.025,"Average linkage\n(WGCNA default)",ha="center",va="bottom",fontsize=6,color=INK2,linespacing=1.1)
 # e
 e=fig.add_axes([.69,Y2,.295,HT]); panel(fig,.625,Y2+HT+.025,"e","Leiden clustering, changing β"); base(e,2,["β in edge\nweights","Graph built\nfrom TOM"],"Agreement (adjusted Rand index)")
 for i,(n,t) in enumerate([("Leiden, fixed neighbour graph, beta in edge weights","L_beta"),("Leiden, neighbour graph built from TOM","L_tom")]): pair(e,"e",n,i,ARI,"beta",t,"leiden","leiden")
