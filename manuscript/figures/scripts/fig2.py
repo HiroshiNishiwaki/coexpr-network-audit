@@ -24,7 +24,7 @@ for i,(t,u) in enumerate(S):
     if i: a.annotate("",(xs[i]-.2,81),(xs[i-1]+w+.2,81),arrowprops=dict(arrowstyle="-|>",lw=.7,color=INK2,mutation_scale=6,shrinkA=0,shrinkB=0))
 ST={"g":("#DDF0E4","#1B6E3A"),"y":("#FCEBC7","#7A5200"),"r":("#F8D9D6","#9E2A1C"),"n":("#ECECEC","#595959")}
 ROWS=((44,"Changing β",[("g","Order kept","values rescaled only"),("g","Order kept","ρ = 0.996, 0.98"),("y","Partly shifted","heights ρ = 0.87, 0.84"),("r","Cut shifts","fixed height: ARI 0.58, 0.39")]),
-      (13,"Switching type",[("r","Reordered","negative correlations\nmove up"),("n","Not measured","expected to reorder"),("r","Reordered","heights ρ = 0.46, 0.32"),("r","Different modules","ARI 0.41, 0.42")]))
+      (13,"Switching type",[("r","Reordered","negative correlations\nmove up"),("r","Reordered","ρ = 0.48, 0.40*"),("r","Reordered","heights ρ = 0.46, 0.32"),("r","Different modules","ARI 0.41, 0.42")]))
 for y,t,c in ROWS:
     a.axhline(y+16,color=GRID,lw=.5); a.text(0,y,t,va="center",fontsize=7,fontweight="bold")
     for i,(k,lab,sub) in enumerate(c,start=1):
