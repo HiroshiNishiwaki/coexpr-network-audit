@@ -38,7 +38,7 @@ for i,(n,k) in enumerate([("TOM, average linkage, fixed height (WGCNA default)",
 c=fig.add_axes([.69,Y1,.295,HT]); panel(fig,.625,Y1+HT+.025,"c","Order of tree heights: β versus type"); base(c,2,["Changing β","Switching type"],"Rank correlation of tree heights")
 for i,(n,w_) in enumerate([("Changing beta","beta"),("Switching type","type")]): pair(c,"c",n,i,COPH,w_,"TOM","average","dyn")
 # d
-d=fig.add_axes([.075,Y2,.53,HT]); panel(fig,.01,Y2+HT+.025,"d","A prediction that failed: complete linkage, changing β"); base(d,3,["Order of\nTOM values","Order of\ntree heights","Modules\n(fixed height)"],"Rank correlation or\nadjusted Rand index")
+d=fig.add_axes([.075,Y2,.53,HT]); panel(fig,.01,Y2+HT+.025,"d","A prediction that failed: complete linkage, changing β"); base(d,3,["Order of TOM values\n(Spearman ρ)","Order of tree heights\n(Spearman ρ)","Modules, fixed height\n(ARI)"],"Agreement (ρ or ARI)"); d.axvline(1.5,color=GRID,lw=.8,ls=(0,(3,2)))
 for i,(n,m) in enumerate([("Rank correlation of TOM values",RANK),("Rank correlation of tree heights, complete linkage",COPH),("Adjusted Rand index, complete linkage, fixed height",ARI)]):
     pair(d,"d",n,i,m,"beta","TOM","complete","dyn")
     if i:
