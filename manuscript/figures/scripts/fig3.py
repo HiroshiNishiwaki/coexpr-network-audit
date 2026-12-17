@@ -10,7 +10,7 @@ def stat(p,w,t,m,label):
     pts[p]+=[[label,*x,x[2]-x[1]] for x in q]; summ.append([p,label,len(d),np.median(s),np.median(l),np.median(d),*b,pv,int((d>0).sum()),int((d<0).sum())]); return s,l,d,b,pv
 H=128*MM; fig=plt.figure(figsize=(FULL,H))
 a=fig.add_axes([.02,.56,.45,.37]); a.set(xlim=(0,100),ylim=(0,100)); a.axis("off"); panel(fig,.01,.95,"a","Study design")
-for y,h,t,u,c in((74,24,"Development","51 bulk cohorts; nine alternatives compared,\nLeiden (correlation graph) selected (Supplementary Fig. 4)",FILL),(38,24,"Evaluation, once","20 GTEx tissues not used in development","#E6F0F7"),(2,24,"Follow-up check (b–d)","Same data, Leiden set to give about\nas many modules as WGCNA",FILL)):
+for y,h,t,u,c in((74,24,"1. Pick one alternative","51 bulk cohorts (+10 single-cell sets): 9 methods vs WGCNA\n→ Leiden (correlation graph) selected (Supplementary Fig. 4)",FILL),(38,24,"2. Test once on unseen data","20 held-out GTEx tissues, Leiden unmatched\n(results in text; Supplementary Table 4, A5)","#E6F0F7"),(2,24,"3. Match module counts (panels b–d)","Leiden tuned to give about as many modules as WGCNA\n(GTEx tissues in b and d; development cohorts in c)",FILL)):
     a.add_patch(FancyBboxPatch((6,y),84,h,boxstyle="round,pad=0,rounding_size=2",fc=c,ec="none")); two="\n" in u; a.text(48,y+h-(5.5 if two else 8),t,ha="center",va="center",fontsize=7,fontweight="bold"); a.text(48,y+(9 if two else 8.5),u,ha="center",va="center",fontsize=6.5,linespacing=1.25)
 for y in(74,38): a.annotate("",(48,y-11),(48,y-.8),arrowprops=dict(arrowstyle="-|>",lw=.7,color=INK2,mutation_scale=6,shrinkA=0,shrinkB=0))
 def diff(p,w,x0,y0,title,px,py):
