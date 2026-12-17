@@ -31,10 +31,10 @@ c.set(xlim=(-.45,3.95),ylim=(0,103),ylabel="Factors found under only one setting
 d=fig.add_axes([.665,.115,.22,.33]); panel(fig,.49,.485,"d","Example: genes placed in modules (breast cancer, TCGA)"); D=R("fig1d.csv"); pos=[0,1,2,3.5,4.5,5.5]; grid(d,"x")
 note={("signed","12"):"\n(reference)",("unsigned","6"):"\n(WGCNA default)"}; EX=2450
 for p,r in zip(pos,D):
-    n=int(r["genes_in_modules"]); dflt=r["type"]=="unsigned" and r["power"]=="6"; d.barh(p,n,height=.62,color=BULK); d.text(n+40,p,f"{n:,}",va="center",fontsize=6.5,fontweight="bold" if dflt else "normal")
+    n=int(r["genes_in_modules"]); dflt=r["type"]=="unsigned" and r["power"]=="6"; d.barh(p,n,height=.62,color=BULK); d.text(n+40,p,f"{n:,}",va="center",fontsize=6.5,fontweight="bold" if dflt else "normal",bbox=dict(fc="white",ec="none",pad=.6),zorder=4)
     ok=r["ESR1_in_module"]=="TRUE"; assert r["ESR1_in_module"] in("TRUE","FALSE") and (int(r["ESR1_module_size"])>0)==ok
     d.plot(EX,p,"o" if ok else "x",ms=5.5 if ok else 6.5,mfc="white",mec=INK,mew=1 if ok else 1.6,clip_on=False)
-d.axvline(2000,color=INK2,lw=.7,ls=(0,(2,2))); d.text(EX,-.75,"ESR1 in\na module?",ha="center",va="bottom",fontsize=6.5,fontweight="bold",linespacing=1.1)
+d.text(EX,-.75,"ESR1 in\na module?",ha="center",va="bottom",fontsize=6.5,fontweight="bold",linespacing=1.1)
 d.set(ylim=(6.1,-.6),xlim=(0,2000),xticks=[0,1000,2000],xlabel=""); d.text(1000,6.95,"Genes in a module (of 2,000)",ha="center",va="top",fontsize=7); d.set_xticklabels(["0","1,000","2,000"])
 d.set_yticks(pos,[f"{r['type'].capitalize()}, β = {r['power']}"+note.get((r["type"],r["power"]),"") for r in D]); d.tick_params(axis="y",length=0); d.spines["left"].set_color(INK2)
 for t,r in zip(d.get_yticklabels(),D):
