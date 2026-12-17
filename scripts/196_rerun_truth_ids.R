@@ -1,0 +1,18 @@
+# Re-run scripts/166_truth_main.R for the two cohorts whose IDs were mapped (195), and for ACC as a check that
+# the saved results are reproduced exactly. Rules: results/check/判定基準_遺伝子ID変換と再計算_計算前.md
+source("./scripts/164_methods.R")
+NEW <- c("GSE193677","GSE141910"); CHK <- "ACC"; TMP <- "results/truth/rerun_ids"; dir.create(TMP, showWarnings = FALSE)
+B <- readRDS("results/truth/bulk_X.rds"); U <- lapply(Filter(function(u) u$ds %in% c(NEW, CHK), B), function(u) c(u, src = "bulk"))
+R <- mclapply(U, function(u) tryCatch({ X <- u$X; storage.mode(X) <- "double"; O <- runall(X); z <- score(O, X)
+  out <- if (u$ds == CHK) file.path(TMP, "mods_ACC_bulk.rds") else sprintf("results/truth/mods_%s_%s.rds", u$ds, gsub("[^A-Za-z0-9]", "_", u$ct))
+  saveRDS(list(O = lapply(O, lapply, `[[`, "mods"), k = attr(O, "k"), gn = colnames(X)), out)
+  list(z = if (is.null(z) || !nrow(z)) NULL else cbind(ds = u$ds, ct = u$ct, src = u$src, z)) }, error = function(e) paste(u$ds, conditionMessage(e))), mc.cores = 3, mc.preschedule = FALSE)
+stopifnot(all(sapply(R, is.list))); D <- rbindlist(lapply(R, `[[`, "z"))
+old <- fread("results/truth/pairs.csv"); a <- old[ds == CHK]; b <- D[ds == CHK]; setcolorder(b, names(a))
+num <- names(a)[sapply(a, is.numeric)]; same <- nrow(a) == nrow(b) && all(sapply(num, function(v) isTRUE(all.equal(a[[v]], as.numeric(b[[v]]), tolerance = 1e-12))))
+z0 <- readRDS("results/truth/mods_ACC_bulk.rds"); z1 <- readRDS(file.path(TMP, "mods_ACC_bulk.rds")); same_mods <- identical(z0$O, z1$O)
+cat("check ACC: pairs identical", same, "; modules identical", same_mods, "\n"); stopifnot(same, same_mods)
+if (!file.exists("results/truth/pairs_v1.csv")) file.copy("results/truth/pairs.csv", "results/truth/pairs_v1.csv")
+N <- D[ds %in% NEW]; setcolorder(N, names(old)); P <- rbind(fread("results/truth/pairs_v1.csv"), N); stopifnot(!any(fread("results/truth/pairs_v1.csv")$ds %in% NEW))
+fwrite(P, "results/truth/pairs.csv"); cat("new rows", nrow(N), "; total", nrow(P), "; bulk cohorts", uniqueN(P[src == "bulk"]$ds), "\n")
+print(N[method == "wgcna" & mode == "set" & a == 2 & b == 5, .(ds, truth, turn, hit_a, hit_b)])
