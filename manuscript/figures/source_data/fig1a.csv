@@ -1,7 +1,10 @@
 step,articles
 "Open-access WGCNA articles, 2015–2025",8497
-Automated extractor: type stated,307
-Automated extractor: no type found,8190
+Software: type found,307
+Software: no type found,8190
 "No type found, but the text uses 'signed' or 'unsigned'",1351
-Sampled and read (single AI reader): type found group,60
-Sampled and read (single AI reader): no type found group,120
+No type found and neither word used (counted as not stating),6839
+Read: type-found group,60
+Read and confirmed: type-found group,58
+Read: words-used group,120
+Read and type stated: words-used group,49
