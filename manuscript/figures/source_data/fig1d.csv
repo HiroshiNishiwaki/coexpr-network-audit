@@ -1,7 +1,7 @@
-type,power,ESR1_module_size,n_modules,unassigned_genes
-signed,10,784,7,19
-signed,12,646,7,285
-signed,14,504,5,792
-unsigned,5,574,6,501
-unsigned,6,0,4,1378
-unsigned,7,341,5,1099
+type,power,ESR1_module_size,n_modules,unassigned_genes,genes_in_modules,ESR1_in_module
+signed,10,784,7,19,1981,TRUE
+signed,12,646,7,285,1715,TRUE
+signed,14,504,5,792,1208,TRUE
+unsigned,5,574,6,501,1499,TRUE
+unsigned,6,0,4,1378,622,FALSE
+unsigned,7,341,5,1099,901,TRUE

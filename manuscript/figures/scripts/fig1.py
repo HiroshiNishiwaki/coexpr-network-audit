@@ -23,8 +23,15 @@ for i,(s,t) in enumerate([("bulk","chip"),("bulk","perturb"),("sc","chip"),("sc"
     c.plot(i-.14+rng.uniform(-.13,.13,len(v)),[100*u for u in v],"o",ms=3,color=col,alpha=.45,mew=0); c.plot([i+.2]*2,[l,h],color=INK,lw=1); c.plot(i+.2,m,"D",ms=4.5,color=INK,mec="white",mew=.8); c.text(i+.29,m,f"{m:.0f}%",va="center",fontsize=7); tl.append((i,f"{'ChIP-seq' if t=='chip' else 'Perturbation'}\nn = {len(v)}"+(" of 10" if s=="sc" else " of 49")))
 c.set(xlim=(-.45,3.95),ylim=(0,103),ylabel="Transcription factors replaced (%)",yticks=[0,25,50,75,100]); c.set_xticks([t[0] for t in tl],[t[1] for t in tl]); c.text(.5,-.265,"Bulk",transform=c.get_xaxis_transform(),ha="center",fontsize=7,fontweight="bold"); c.text(2.85,-.265,"Single-cell (reference)",transform=c.get_xaxis_transform(),ha="center",fontsize=7,fontweight="bold")
 # d
-d=fig.add_axes([.645,.115,.325,.33]); panel(fig,.49,.485,"d","Example: the ESR1 module in one breast cancer cohort"); D=R("fig1d.csv"); pos=[0,1,2,3.5,4.5,5.5]; grid(d,"x"); mx=max(int(r["ESR1_module_size"]) for r in D)
+d=fig.add_axes([.665,.115,.22,.33]); panel(fig,.49,.485,"d","Example: genes placed in modules (breast cancer, TCGA)"); D=R("fig1d.csv"); pos=[0,1,2,3.5,4.5,5.5]; grid(d,"x")
+note={("signed","12"):"\n(reference)",("unsigned","6"):"\n(WGCNA default)"}; EX=2450
 for p,r in zip(pos,D):
-    n=int(r["ESR1_module_size"]); d.barh(p,n,height=.62,color=BULK); d.text(n+mx*.02,p,f"{n}" if n else "ESR1 in no module",va="center",fontsize=6.5)
-d.set(ylim=(6.1,-.6),xlim=(0,mx*1.18),xlabel="Genes in the module containing ESR1"); d.set_yticks(pos,[f"{r['type'].capitalize()}, β = {r['power']}" for r in D]); d.tick_params(axis="y",length=0); d.spines["left"].set_color(INK2)
+    n=int(r["genes_in_modules"]); dflt=r["type"]=="unsigned" and r["power"]=="6"; d.barh(p,n,height=.62,color=BULK); d.text(n+40,p,f"{n:,}",va="center",fontsize=6.5,fontweight="bold" if dflt else "normal")
+    ok=r["ESR1_in_module"]=="TRUE"; assert r["ESR1_in_module"] in("TRUE","FALSE") and (int(r["ESR1_module_size"])>0)==ok
+    d.plot(EX,p,"o" if ok else "x",ms=5.5 if ok else 6.5,mfc="white",mec=INK,mew=1 if ok else 1.6,clip_on=False)
+d.axvline(2000,color=INK2,lw=.7,ls=(0,(2,2))); d.text(EX,-.75,"ESR1 in\na module?",ha="center",va="bottom",fontsize=6.5,fontweight="bold",linespacing=1.1)
+d.set(ylim=(6.1,-.6),xlim=(0,2000),xticks=[0,1000,2000],xlabel=""); d.text(1000,6.95,"Genes in a module (of 2,000)",ha="center",va="top",fontsize=7); d.set_xticklabels(["0","1,000","2,000"])
+d.set_yticks(pos,[f"{r['type'].capitalize()}, β = {r['power']}"+note.get((r["type"],r["power"]),"") for r in D]); d.tick_params(axis="y",length=0); d.spines["left"].set_color(INK2)
+for t,r in zip(d.get_yticklabels(),D):
+    if r["type"]=="unsigned" and r["power"]=="6": t.set_fontweight("bold")
 save(fig,"Fig1")
