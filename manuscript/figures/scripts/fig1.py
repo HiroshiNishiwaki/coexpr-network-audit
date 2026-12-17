@@ -24,7 +24,7 @@ for i,(s,t) in enumerate([("bulk","chip"),("bulk","perturb"),("sc","chip"),("sc"
 c.set(xlim=(-.45,3.95),ylim=(0,103),ylabel="Transcription factors replaced (%)",yticks=[0,25,50,75,100]); c.set_xticks([t[0] for t in tl],[t[1] for t in tl]); c.text(.5,-.265,"Bulk",transform=c.get_xaxis_transform(),ha="center",fontsize=7,fontweight="bold"); c.text(2.85,-.265,"Single-cell (reference)",transform=c.get_xaxis_transform(),ha="center",fontsize=7,fontweight="bold")
 # d
 d=fig.add_axes([.665,.115,.22,.33]); panel(fig,.49,.485,"d","Example: genes placed in modules (breast cancer, TCGA)"); D=R("fig1d.csv"); pos=[0,1,2,3.5,4.5,5.5]; grid(d,"x")
-note={("signed","12"):"\n(reference)",("unsigned","6"):"\n(WGCNA default)"}; EX=2450
+note={("signed","12"):"\n(reference)",("unsigned","6"):"\n(step-by-step default)"}; EX=2450
 for p,r in zip(pos,D):
     n=int(r["genes_in_modules"]); dflt=r["type"]=="unsigned" and r["power"]=="6"; d.barh(p,n,height=.62,color=BULK); d.text(n+40,p,f"{n:,}",va="center",fontsize=6.5,fontweight="bold" if dflt else "normal")
     ok=r["ESR1_in_module"]=="TRUE"; assert r["ESR1_in_module"] in("TRUE","FALSE") and (int(r["ESR1_module_size"])>0)==ok
