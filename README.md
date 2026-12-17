@@ -8,13 +8,13 @@ Archived release: https://doi.org/10.5281/zenodo.25334439 (v1.0.0). Licence: MIT
 | Folder | Contents |
 |---|---|
 | `tools/` | Tools for other studies (see below): `coexpr_score.R` scores any module output as in the paper; `wgcna_report.R` writes the Methods paragraph and flags defaults; `coexpr_design.py` and `coexpr_design.R` plan donors and cells per donor |
-| `results/check/` | The records written before calculation (`判定基準_*_計算前.md`), each with dated addenda and results. Three more are in `exploratory/` and `exploratory/confirm/`. `results/check/INDEX.md` lists all 41 in English, as in Supplementary Table 4 |
+| `results/check/` | The records written before calculation (`判定基準_*_計算前.md`), each with dated addenda and results. Three more are in `exploratory/` and `exploratory/confirm/`. `results/check/INDEX.md` lists all 42 in English, as in Supplementary Table 4 |
 | `scripts/` | All analysis scripts, numbered in the order they were written, including analyses not reported in the paper (Supplementary Table 4, part B) |
 | `exploratory/scripts/` | The three exploratory single-cell alternatives (Hotspot + Harmony, Hotspot + Leiden, cNMF) and the analysis of surviving factors |
 | `exploratory/confirm/` | Frozen programs, index snapshot and data-set order for the independent test, with `frozen.sha256` |
 | `results/` | Small result tables read by the figure and table scripts |
 | `manuscript/figures/` | Figs. 1–6, the scripts that draw them and their source data (CSV) |
-| `manuscript/supplement/` | Supplementary Figs. 1–10 and Tables 1–8, their scripts and source data |
+| `manuscript/supplement/` | Supplementary Figs. 1–10 and Tables 1–9, their scripts and source data |
 
 Expression data are not redistributed. All are public; accessions are in Supplementary Table 2 and the CELLxGENE identifiers in Supplementary Table 5.
 

@@ -76,7 +76,7 @@ S["S3"]=("Supplementary Table 3 | All 19 alternatives tested in single-cell data
  [("A. Donor halves",["No.","Stage","Alternative","Change from the default","Settings","Splits","Data sets, significant factors","Data sets, top 20","Ratio, significant factors","Ratio, top 20","Mean ratio","95% low","95% high","Change in net recovery, ChIP-seq","Change in net recovery, perturbation","Meets threshold","Defined before any result of its stage"],[r[:16]+["yes"+("; added after the first 16 had failed" if r[1]=="Exploratory" else "; added after the first 14 had failed" if r[1]=="Other frameworks" else "")] for r in rows]),
   ("B. Final comparison, all sources of variation",["Source of variation","Alternative","Data sets","Mean ratio","Change in net recovery, ChIP-seq","Change in net recovery, perturbation","Meets threshold"],ax)])
 # ---- Table 4
-miss=[r for r in T4.USED if r[6].lower().startswith("prediction wrong") or "note on complete linkage wrong" in r[6]]; nu=len({r[0] for r in T4.USED}); assert nu==15 and len(T4.UNUSED)==26
+miss=[r for r in T4.USED if r[6].lower().startswith("prediction wrong") or "note on complete linkage wrong" in r[6]]; nu=len({r[0] for r in T4.USED}); assert nu==16 and len(T4.UNUSED)==26
 S["S4"]=("Supplementary Table 4 | Records written before calculation, their outcomes and wrong predictions.",[f"Thirty-eight records were written on 15 and 16 December 2026: {nu} support this paper (Part A) and {len(T4.UNUSED)} belong to other questions of the same project and are not used in it (Part B). All are listed so that readers can see what was tried.","Each criterion was written to a local file before the calculation it governs. The files were not deposited in a public registry, so their dates cannot be verified independently. Checksums of programs, data order and rule were stored only for record A12.","Records were amended when problems were found; amendments are marked in the files. Several records use the same data, so the tests are not independent."],
  [("A. Records used in this paper",["Record","File","Question","Criterion fixed beforehand","Prediction written beforehand","Outcome","Verdict","Where used"],[[a,f+("_計算前" if a not in("A10","A11") else "")+".md",*[x or "None" for x in rest]] for a,f,*rest in T4.USED]),
   ("B. Records not used in this paper",["Record","File","Question","Outcome","Verdict","Wrong prediction"],[[a,f+"_計算前.md",q_,o,v,w or "None recorded"] for a,f,q_,o,v,w in T4.UNUSED]),
@@ -117,6 +117,24 @@ q7=lambda part: [[int(fl(r["donors"])),int(fl(r["cells_per_donor"])),int(fl(r["t
 H7=["Donors","Cells per donor","Total cells","Cost (cell units)","Variance ratio to 20 x 5,000","Range over data sets","Reproducibility of correlations","Range over data sets ","Donor share of variance (%)"]
 S["S7"]=("Supplementary Table 7 | Illustration: the same budget spent on different designs.",["An illustration, not a new analysis: the formulas of Fig. 6 applied to the saved components of 49 cell types in 11 data sets (tools/coexpr_design.R, scripts/192_budget_illustration.R). Values are medians over cell types within data sets, then over data sets, as in Fig. 6; ranges are over the 11 data-set medians.","Variance is that of a within-donor gene-gene correlation averaged over donors; reproducibility is tau2/(tau2 + V). Neither concerns modules or recovered targets directly. Cell numbers above 100 per donor are extrapolations from the components.","Cost assumes that one donor costs as much as 1,000 cells (the middle cost ratio of Fig. 6d). Real costs differ; enter your own in the tool."],
  [("A. Same number of cells (100,000)",H7,q7("A")),("B. Same cost (120,000 cell units)",H7,q7("B"))])
+# ---- Table 9 (post hoc: Fig. 2 mechanism in unsigned networks)
+import statistics
+def abl(f,change):
+    g={}
+    for r in rd(f):
+        if r["change"]!=change: continue
+        for m in ("ARI","coph","rankTOM"):
+            v=fl(r[m])
+            if v==v: g.setdefault((r["src"],r["tom"],r["link"],r["cut"],m,r["ds"]),[]).append(v)
+    out={}
+    for (src,t,l,c,m,ds),v in g.items(): out.setdefault((src,t,l,c,m),[]).append(sum(v)/len(v))
+    return {k:(statistics.median(v),len(v)) for k,v in out.items()}
+SG=abl("results/truth/ablation.csv","beta"); UG=abl("results/truth/ablation_unsigned.csv","beta")
+R9=[("Rank correlation of TOM values",("TOM","average","dyn","rankTOM")),("Rank correlation of tree heights (TOM, average linkage)",("TOM","average","dyn","coph")),("Module agreement, fixed height (WGCNA procedure)",("TOM","average","dyn","ARI")),("Module agreement, same tree cut into 30 groups",("TOM","average","k30","ARI")),("Module agreement, no TOM, complete linkage, fixed height",("none","complete","dyn","ARI")),("Module agreement, complete linkage with TOM, fixed height",("TOM","complete","dyn","ARI")),("Module agreement, Leiden, beta in edge weights",("L_beta","leiden","leiden","ARI")),("Module agreement, Leiden, graph built from TOM",("L_tom","leiden","leiden","ARI"))]
+c9=lambda D,src,k: f"{r3(D[(src,)+k][0])} ({D[(src,)+k][1]})"
+assert abs(SG[("bulk","TOM","average","dyn","ARI")][0]-0.5789)<1e-3 and abs(UG[("bulk","TOM","average","dyn","ARI")][0]-0.574)<1e-3
+S["S9"]=("Supplementary Table 9 | The mechanism of Fig. 2 in unsigned networks (post hoc).",["Post hoc check, prespecified in its own record (Supplementary Table 4, A16): the comparison of Fig. 2 repeated with unsigned networks and unsigned TOM, beta 5, 6 and 7 in both bulk and single-cell data (scripts/194_ablation_unsigned.R). Signed values are those of Fig. 2 (bulk beta 10, 12, 14; single-cell 7, 9, 11).","Medians over data sets (cell types averaged within single-cell data sets) of the mean over the three pairs of powers; in parentheses, the number of data sets. Modules were not merged."],
+ [("A. Changing beta within a network type",["Measure","Signed, bulk","Signed, single-cell","Unsigned, bulk","Unsigned, single-cell"],[[n,c9(SG,"bulk",k),c9(SG,"sc",k),c9(UG,"bulk",k),c9(UG,"sc",k)] for n,k in R9])])
 # ---- Table 8 (no method in this table was run)
 S["S8"]=("Supplementary Table 8 | Methods not compared, and what a fair test of each would need.",["No method in this table was run. Each produces, or can be made to produce, gene sets that tools/coexpr_score.R can score with the protocol used here: donor halves, randomized targets, prespecified threshold, then one test in unused data.","A method missing from this paper has not been shown to fail or to succeed."],
  [("A. Method families",["Family","Examples","Output","Scored by the same protocol?","Why not compared here","What a fair test needs"],[
@@ -128,7 +146,7 @@ S["S8"]=("Supplementary Table 8 | Methods not compared, and what a fair test of 
   ["Multiscale filtered networks","MEGENA (Song & Zhang, PLoS Comput. Biol. 2015, doi:10.1371/journal.pcbi.1004574)","Modules at several scales","Yes, at a chosen scale","The choice of scale is an additional setting; developed for bulk data","A rule for the scale fixed in advance"]])])
 # ---- write
 wb=Workbook(); wb.remove(wb.active); F="Arial"; head=PatternFill("solid",fgColor="E9EEF3"); thin=Side(style="thin",color="999999")
-for nm,(title,notes,parts) in S.items():
+for nm,(title,notes,parts) in sorted(S.items()):
     ws=wb.create_sheet("Table "+nm); ws.sheet_view.showGridLines=False; w=C.defaultdict(lambda:8); ws["A1"]=title; ws["A1"].font=Font(name=F,size=12,bold=True); r=2
     for t in notes: ws.cell(r,1,t).font=Font(name=F,size=9,color="444444"); r+=1
     for pi,(pt,hd,rows_) in enumerate(parts):

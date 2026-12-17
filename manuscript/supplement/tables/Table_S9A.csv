@@ -1,0 +1,9 @@
+﻿Measure,"Signed, bulk","Signed, single-cell","Unsigned, bulk","Unsigned, single-cell"
+Rank correlation of TOM values,0.996 (51),0.977 (11),0.993 (51),0.996 (11)
+"Rank correlation of tree heights (TOM, average linkage)",0.874 (51),0.843 (11),0.855 (51),0.877 (11)
+"Module agreement, fixed height (WGCNA procedure)",0.579 (50),0.386 (11),0.574 (50),0.533 (11)
+"Module agreement, same tree cut into 30 groups",0.768 (51),0.585 (11),0.752 (51),0.576 (11)
+"Module agreement, no TOM, complete linkage, fixed height",0.685 (51),0.254 (11),0.77 (50),0.558 (9)
+"Module agreement, complete linkage with TOM, fixed height",0.461 (51),0.132 (11),0.586 (51),0.42 (10)
+"Module agreement, Leiden, beta in edge weights",0.865 (51),0.766 (11),0.897 (51),0.792 (11)
+"Module agreement, Leiden, graph built from TOM",0.86 (51),0.721 (11),0.821 (51),0.697 (11)
