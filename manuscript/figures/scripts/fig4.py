@@ -19,7 +19,7 @@ for y,t,A_,B_ in((60,"Cells at random",[0]*5+[1]*4+[2]*5+[3]*4,[0]*4+[1]*5+[2]*4
 a.text(47.5,96,"Half 1",ha="center",va="center",fontsize=6.5); a.text(81.5,96,"Half 2",ha="center",va="center",fontsize=6.5)
 for q in range(4): a.plot(34+q*16,8,MK[q],ms=3.6,color=CL[q],mew=0); a.text(36.5+q*16,8,f"Donor {q+1}",va="center",fontsize=6)
 # b
-panel(fig,.46,ym(204),"b","Top 20 factors replaced between halves (WGCNA)"); b=fig.add_axes([.53,ym(170),.455,ym(28)]); grid(b); pb=[]
+panel(fig,.46,ym(204),"b","Top 20 factors replaced between halves (hdWGCNA)"); b=fig.add_axes([.53,ym(170),.455,ym(28)]); grid(b); pb=[]
 F=[r for r in RF if r["me"]=="base" and r["axis"]=="D" and r["truth"]=="chip"]; O=[r for r in R1 if r["me"]=="single" and r["truth"]=="chip"]
 G=[(0,"Initial comparison","Cells split","C20",O,0),(1,"Initial comparison","Donors split","D20",O,0),(2,"Initial comparison","Donors split,\nrandom targets","D20n",O,1),(3.45,"Final comparison","Donors split","top20",F,0),(4.45,"Final comparison","Donors split,\nrandom targets","top20n",F,1)]
 for x0,w in((-.5,3.05),(2.95,2.25)): b.add_patch(Rectangle((x0,0),w,108,fc="#F7F7F7" if x0<0 else "#FBEBDD",ec="none",zorder=0))
@@ -32,7 +32,7 @@ for x,t,u in((1.02,"Initial comparison","11 data sets, 53–55 cell types, 2 spl
 FD=[r for r in RF if r["axis"]=="D"]; ex=lambda t:[r for r in RE if r["test"]==t]; f1=lambda m:(R1,m,"single","D","D20"); f2=lambda m:(FD,m,"base","sig","top20"); f3=lambda m:(ex(m),m,"base","sig","top20")
 S=[("Changes within hdWGCNA (14)",[("Leiden",f2("poolL")),("Consensus of resampled networks, tree",f1("ensW")),("Consensus of resampled networks, Leiden",f1("ensL")),("Rank correlation, Leiden",f1("rankL")),("Leiden, most reproducible resolution",f1("stabL")),("Non-overlapping metacells, tree",f1("disjW")),("Non-overlapping metacells, Leiden",f1("disjL")),("Majority of three settings, tree*",f1("voteW")),("Majority of three settings, Leiden*",f1("voteL")),("Within-donor metacells, tree",f2("donW")),("Within-donor metacells, Leiden",f2("donL")),("Within-donor, donor means removed, Leiden",f2("donC")),("Within-donor, consensus, Leiden",f2("donE")),("Within-donor, Leiden, matched module number",f2("donLm"))]),
  ("Other frameworks (2)",[("Pseudobulk WGCNA (4 data sets)",(RP,"pb","base","sig","top20")),("Hotspot",f3("hs"))]),("Exploratory, added after all 16 failed (3)",[("Hotspot + Leiden",f3("hsL")),("Hotspot + Harmony",f3("hsH")),("cNMF",f3("cnmf"))])]
-panel(fig,.01,ym(146),"c","19 alternatives: turnover between donor halves, relative to WGCNA"); c=fig.add_axes([.315,ym(57),.205,ym(82)]); grid(c,"x"); y=0; pc=[]; tc=[]; T=c.get_yaxis_transform()
+panel(fig,.01,ym(146),"c","19 alternatives: turnover between donor halves, relative to hdWGCNA"); c=fig.add_axes([.315,ym(57),.205,ym(82)]); grid(c,"x"); y=0; pc=[]; tc=[]; T=c.get_yaxis_transform()
 c.axvline(1,color=INK2,lw=.8); c.axvline(.85,color=INK,lw=1,ls=(0,(3,1.5)))
 for gi,(h,L) in enumerate(S):
     c.text(-1.42,y,h,transform=T,va="center",fontsize=6.5,fontweight="bold"); y+=1
@@ -43,12 +43,12 @@ for gi,(h,L) in enumerate(S):
     y+=.4
 for x,s in((1.2,"Ratio"),(1.43,"ChIP"),(1.66,"Pert.")): c.text(x,-1.05,s,transform=T,va="center",ha="right",fontsize=6.3)
 c.text(1.66,-1.95,"Net recovery,\nchange",transform=T,va="bottom",ha="right",fontsize=6.3,linespacing=1.1) if 0 else c.text(1.47,-2.0,"Change in recovery",transform=T,va="center",ha="center",fontsize=6.3)
-c.text(.845,-1.0,"Threshold 0.85",va="center",ha="right",fontsize=6); c.set(ylim=(y-.6,-.6),xlim=(.58,1.52),xticks=[.6,.8,1,1.2,1.4],xlabel="Ratio to WGCNA (below 1, more stable)"); c.set_yticks([]); c.spines["left"].set_visible(False)
+c.text(.845,-1.0,"Threshold 0.85",va="center",ha="right",fontsize=6); c.set(ylim=(y-.6,-.6),xlim=(.58,1.52),xticks=[.6,.8,1,1.2,1.4],xlabel="Ratio to hdWGCNA (below 1, more stable)"); c.set_yticks([]); c.spines["left"].set_visible(False)
 # d
 panel(fig,.695,ym(146),"d","Leiden: what is varied"); d=fig.add_axes([.80,ym(104),.185,ym(35)]); grid(d,"x"); d.axvline(1,color=INK2,lw=.8); d.axvline(.85,color=INK,lw=1,ls=(0,(3,1.5))); pd_=[]
 for i,(ax,n) in enumerate([("A","Settings"),("D","Donors"),("N75","75% of cells"),("N50","50% of cells"),("N25","25% of cells")]):
     m,l,u,dc,dp,nd,ns,nt,pt=ratio([r for r in RF if r["axis"]==ax],"poolL","base","sig","top20"); d.plot([l,u],[i,i],color=LEIDEN,lw=1); d.plot(m,i,"o",ms=4.8,color=LEIDEN,mec="white",mew=.7,zorder=4); d.text(2.28,i,f"{m:.2f}",ha="right",va="center",fontsize=6.3); pd_+=[[n,*z] for z in pt]; summ.append(["d",n,nd,"",m,l,u])
-d.set(ylim=(4.5,-.75),xlim=(.45,2.3),xticks=[.5,1,1.5],xlabel="Ratio to WGCNA"); d.set_yticks(range(5),["Settings","Donors","75% of cells","50% of cells","25% of cells"]); d.tick_params(axis="y",length=0)
+d.set(ylim=(4.5,-.75),xlim=(.45,2.3),xticks=[.5,1,1.5],xlabel="Ratio to hdWGCNA"); d.set_yticks(range(5),["Settings","Donors","75% of cells","50% of cells","25% of cells"]); d.tick_params(axis="y",length=0)
 # e
 panel(fig,.695,ym(86),"e","Agreement beyond chance"); e=fig.add_axes([.72,ym(57),.25,ym(22)]); grid(e,"x"); X=dsmean([(r["ds"],fl(r["top20"])) for r in F]); N=dsmean([(r["ds"],fl(r["top20n"])) for r in F]); K={k:(N[k]-X[k])/N[k] for k in X}; v=list(K.values()); m=np.median(v); l,u=ci(v); summ.append(["e","kappa, donors split",len(v),"",m,l,u])
 e.plot(v,.25+np.random.default_rng(2).uniform(-.1,.1,len(v)),"o",ms=3.2,color=SC,alpha=.55,mew=0); e.plot([l,u],[.55]*2,color=INK,lw=1); e.plot(m,.55,"D",ms=4.5,color=INK,mec="white",mew=.8,zorder=4); e.text(m,.68,f"κ = {m:.2f} ({l:.2f}–{u:.2f})",ha="left",va="bottom",fontsize=6.5); e.axvline(0,color=INK2,lw=.8)
