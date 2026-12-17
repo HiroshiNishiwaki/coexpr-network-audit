@@ -45,7 +45,7 @@ for i,(n,m) in enumerate([("Rank correlation of TOM values",RANK),("Rank correla
         for s,o in(("bulk",-.27),("sc",.25)): v=np.median(list(vals(m,s,"beta","TOM","average","dyn").values())); d.plot([i+o-.17,i+o+.14],[v,v],color=INK2,lw=1.1,ls=(0,(2,1.2)))
 from matplotlib.lines import Line2D; d.legend([Line2D([0],[0],color=INK2,lw=1.1,ls=(0,(2,1.2)))],["Average linkage (WGCNA default)"],loc="lower right",bbox_to_anchor=(1.0,1.0),fontsize=6.5,handlelength=2.2,borderaxespad=0,borderpad=0)
 # e
-e=fig.add_axes([.69,Y2,.295,HT]); panel(fig,.625,Y2+HT+.025,"e","Leiden clustering, changing β"); base(e,2,["β in edge\nweights","Graph built\nfrom TOM"],"Agreement (adjusted Rand index)")
+e=fig.add_axes([.69,Y2,.295,HT]); panel(fig,.625,Y2+HT+.025,"e","Leiden clustering, changing β"); base(e,2,["Correlation graph,\nadjacency weights","TOM graph,\nTOM weights"],"Agreement (adjusted Rand index)")
 for i,(n,t) in enumerate([("Leiden, fixed neighbour graph, beta in edge weights","L_beta"),("Leiden, neighbour graph built from TOM","L_tom")]): pair(e,"e",n,i,ARI,"beta",t,"leiden","leiden")
 # shared key
 K=fig.add_axes([.25,.674,.5,.03]); K.set(xlim=(0,100),ylim=(0,1)); K.axis("off")
