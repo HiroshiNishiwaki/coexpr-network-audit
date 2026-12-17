@@ -1,7 +1,7 @@
 # Co-expression network conclusions depend on unreported settings and on which donors are sampled
 
-Code, records and source data for the paper of the same title ([journal, year], [DOI of paper]).
-Archived release: [Zenodo DOI]. Licence: [MIT for code; CC BY 4.0 for text and source data].
+Code, records and source data for the paper of the same title (manuscript in preparation).
+Archived release: https://doi.org/10.5281/zenodo.25334439 (v1.0.0). Licence: MIT for code; CC BY 4.0 for text and source data.
 
 ## What is here
 
@@ -82,7 +82,7 @@ Software versions are listed in Supplementary Table 6.
 - Hotspot and Harmony: Python 3.12.4 with hotspotsc 1.1.3 and harmonypy 0.0.10.
 - cNMF: cnmf 1.7.1.
 
-The random seed is 20261216 unless stated otherwise. The analyses were run on an HPC cluster; single-cell steps take [hours] per data set. To check the independent test, compare `exploratory/confirm/` with `frozen.sha256`. The programs and the data-set order match. The record does not, because its addendum and results were appended after freezing.
+The random seed is 20261216 unless stated otherwise. The analyses were run on an HPC cluster. To check the independent test, compare `exploratory/confirm/` with `frozen.sha256`. The programs and the data-set order match. The record does not, because its addendum and results were appended after freezing.
 
 ## How to read the records
 
@@ -90,7 +90,7 @@ Each record states its question, data, settings, criteria and predictions before
 
 ## Citation
 
-[Authors]. Co-expression network conclusions depend on unreported settings and on which donors are sampled. [Journal] ([year]). [DOI]. Code: [Zenodo DOI].
+Nishiwaki, H. Co-expression network conclusions depend on unreported settings and on which donors are sampled. Manuscript in preparation (2026). Code: https://doi.org/10.5281/zenodo.25334439.
 
 ## Notes on this release
 
