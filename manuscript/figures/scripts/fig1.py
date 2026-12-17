@@ -1,6 +1,6 @@
 import csv, numpy as np; from figstyle import *; from matplotlib.patches import FancyBboxPatch
 W=lambda n,h,r:(lambda f:(csv.writer(f).writerow(h),csv.writer(f).writerows(r),f.close()))(open(f"{SRC}/{n}","w",newline="")); R=lambda n:list(csv.DictReader(open(f"{SRC}/{n}")))
-A=[("Open-access WGCNA articles, 2015–2025",8497),("Automated extractor: type stated",307),("Automated extractor: no type found",8190),("Sampled and read (single AI reader): type found group",60),("Sampled and read (single AI reader): no type found group",120)]
+A=[("Open-access WGCNA articles, 2015–2025",8497),("Automated extractor: type stated",307),("Automated extractor: no type found",8190),("No type found, but the text uses 'signed' or 'unsigned'",1351),("Sampled and read (single AI reader): type found group",60),("Sampled and read (single AI reader): no type found group",120)]
 W("fig1a.csv",["step","articles"],A)
 B=[("2015–18",293,22.8,16.5,29.5,30.5,23.7,36.7),("2019–21",1750,12.2,9.1,15.3,13.1,10.0,16.3),("2022–25",6454,8.1,6.0,10.4,10.7,8.2,12.9)]
 W("fig1b.csv",["period","articles","reported_pct_strict","strict_low","strict_high","reported_pct_broad","broad_low","broad_high"],B)
@@ -10,7 +10,7 @@ a=fig.add_axes([.02,.57,.42,.36]); a.set(xlim=(0,100),ylim=(0,100)); a.axis("off
 def box(x,y,w,h,t,fc=FILL,b=None): a.add_patch(FancyBboxPatch((x,y),w,h,boxstyle="round,pad=0,rounding_size=2",fc=fc,ec="none")); a.text(x+w/2,y+h/2+(4.5 if b else 0),t,ha="center",va="center",fontsize=6.5); b and a.text(x+w/2,y+h/2-4.5,b,ha="center",va="center",fontsize=8,fontweight="bold")
 def arr(x0,y0,x1,y1): a.annotate("",(x1,y1),(x0,y0),arrowprops=dict(arrowstyle="-|>",lw=.7,color=INK2,mutation_scale=6,shrinkA=0,shrinkB=0))
 box(18,78,64,22,"Open-access WGCNA articles, 2015–2025","#E6F0F7","8,497"); box(2,44,45,22,"Software: type found",b="307"); box(53,44,45,22,"Software: no type found",b="8,190"); arr(38,78,25,67); arr(62,78,75,67)
-box(2,16,45,18,"60 sampled and read"); box(53,16,45,18,"120 sampled and read"); arr(24.5,44,24.5,35); arr(75.5,44,75.5,35); a.text(50,5,"Corrected estimate: ~90% do not state the network type",ha="center",va="center",fontsize=7,fontweight="bold")
+box(2,13,45,22,"60 read (20 per period)\nfrom the 307"); box(53,13,45,22,"120 read (40 per period)\nfrom the 1,351 that use\n'signed' or 'unsigned'"); arr(24.5,44,24.5,35); arr(75.5,44,75.5,35); a.text(50,5,"Corrected estimate: ~90% do not state the network type",ha="center",va="center",fontsize=7,fontweight="bold")
 # b
 b=fig.add_axes([.55,.60,.42,.31]); panel(fig,.49,.95,"b","Articles stating the network type"); x=np.arange(3); y=np.array([r[2] for r in B]); lo=y-[r[3] for r in B]; hi=np.array([r[4] for r in B])-y
 grid(b); b.errorbar(x,y,yerr=[lo,hi],fmt="none",ecolor=INK2,elinewidth=1,capsize=0); b.plot(x,y,"-",color=INK2,lw=1.2,zorder=2); b.plot(x,y,"o",color=INK,ms=6,mec="white",mew=1,zorder=3)
