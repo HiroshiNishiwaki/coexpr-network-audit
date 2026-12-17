@@ -47,6 +47,6 @@ GSE65858,Head and neck cancer,GEO,253,yes
 GSE68465,Lung adenocarcinoma,GEO,443,yes
 GSE84437,Stomach cancer,GEO,483,yes
 GSE87211,Rectal cancer,GEO,203,yes
-GSE141910,"Heart failure, left ventricle",GEO,366,no (fewer than 50 ChIP-seq sets testable)
-GSE193677,"Inflammatory bowel disease, intestine",GEO,1946,no (fewer than 50 ChIP-seq sets testable)
+GSE141910,"Heart failure, left ventricle",GEO,366,"no (genes given as Ensembl identifiers, not mapped to symbols, so no benchmark set could be matched)"
+GSE193677,"Inflammatory bowel disease, intestine",GEO,1946,"no (genes given as Ensembl identifiers, not mapped to symbols, so no benchmark set could be matched)"
 GSE205672,"Sepsis, blood cells",GEO,409,yes
