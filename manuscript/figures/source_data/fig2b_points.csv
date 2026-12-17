@@ -1,0 +1,186 @@
+condition,source,dataset,value
+"TOM, average linkage, fixed height (WGCNA default)",bulk,ACC,0.603231115095963
+"TOM, average linkage, fixed height (WGCNA default)",bulk,BLCA,0.561035978386373
+"TOM, average linkage, fixed height (WGCNA default)",bulk,BRCA,0.562018277709715
+"TOM, average linkage, fixed height (WGCNA default)",bulk,CESC,0.478233889915745
+"TOM, average linkage, fixed height (WGCNA default)",bulk,CHOL,0.514022114567975
+"TOM, average linkage, fixed height (WGCNA default)",bulk,COAD,0.346763679662827
+"TOM, average linkage, fixed height (WGCNA default)",bulk,DLBC,0.685224270964413
+"TOM, average linkage, fixed height (WGCNA default)",bulk,ESCA,0.799238399947795
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GBM,0.807901427188085
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE10846,0.731425982168658
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE117973,0.596657842684684
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE141910,0.909315676287332
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE193677,0.807070604926231
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE205672,0.795470640685348
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE20685,0.601184145916746
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE21653,0.522006926844673
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE2658,0.520087167574664
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE30219,0.793497934792679
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE32894,0.377036185354502
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE37642-GPL96,0.613845166839
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE39582,0.538543419353482
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE41613,0.699746095169446
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE44001,0.364171376003598
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE65858,0.514824023541916
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE68465,0.436942220984273
+"TOM, average linkage, fixed height (WGCNA default)",bulk,GSE87211,0.668710314177852
+"TOM, average linkage, fixed height (WGCNA default)",bulk,HNSC,0.492854113219887
+"TOM, average linkage, fixed height (WGCNA default)",bulk,KICH,0.578869517108234
+"TOM, average linkage, fixed height (WGCNA default)",bulk,KIRC,0.641823111739109
+"TOM, average linkage, fixed height (WGCNA default)",bulk,KIRP,0.528516996486406
+"TOM, average linkage, fixed height (WGCNA default)",bulk,LAML,0.579015220670297
+"TOM, average linkage, fixed height (WGCNA default)",bulk,LGG,0.781478507311095
+"TOM, average linkage, fixed height (WGCNA default)",bulk,LIHC,0.597568117658526
+"TOM, average linkage, fixed height (WGCNA default)",bulk,LUAD,0.425471627536764
+"TOM, average linkage, fixed height (WGCNA default)",bulk,LUSC,0.46858694171064
+"TOM, average linkage, fixed height (WGCNA default)",bulk,MESO,0.478486973317102
+"TOM, average linkage, fixed height (WGCNA default)",bulk,OV,0.448856011946927
+"TOM, average linkage, fixed height (WGCNA default)",bulk,PAAD,0.75621624503849
+"TOM, average linkage, fixed height (WGCNA default)",bulk,PCPG,0.551980528684189
+"TOM, average linkage, fixed height (WGCNA default)",bulk,PRAD,0.551536237560416
+"TOM, average linkage, fixed height (WGCNA default)",bulk,READ,0.514155071287132
+"TOM, average linkage, fixed height (WGCNA default)",bulk,SARC,0.493388516432408
+"TOM, average linkage, fixed height (WGCNA default)",bulk,SKCM,0.784028257570648
+"TOM, average linkage, fixed height (WGCNA default)",bulk,STAD,0.609796636349612
+"TOM, average linkage, fixed height (WGCNA default)",bulk,TGCT,0.810187376646443
+"TOM, average linkage, fixed height (WGCNA default)",bulk,THCA,0.644939333911865
+"TOM, average linkage, fixed height (WGCNA default)",bulk,THYM,0.534223750128125
+"TOM, average linkage, fixed height (WGCNA default)",bulk,UCEC,0.401485778190325
+"TOM, average linkage, fixed height (WGCNA default)",bulk,UCS,0.632575975983574
+"TOM, average linkage, fixed height (WGCNA default)",bulk,UVM,0.842095406432565
+"TOM, average linkage, fixed height (WGCNA default)",sc,GSE123813,0.16427920589164932
+"TOM, average linkage, fixed height (WGCNA default)",sc,GSE125449,0.37855130126482894
+"TOM, average linkage, fixed height (WGCNA default)",sc,GSE131907,0.44176553229903837
+"TOM, average linkage, fixed height (WGCNA default)",sc,GSE135893,0.32679381638085664
+"TOM, average linkage, fixed height (WGCNA default)",sc,GSE136831,0.6106508709222018
+"TOM, average linkage, fixed height (WGCNA default)",sc,GSE138852,0.19242333546761733
+"TOM, average linkage, fixed height (WGCNA default)",sc,GSE164378,0.2799125107445171
+"TOM, average linkage, fixed height (WGCNA default)",sc,GSE176078,0.479924621415887
+"TOM, average linkage, fixed height (WGCNA default)",sc,GSE178341,0.49775297970589616
+"TOM, average linkage, fixed height (WGCNA default)",sc,GSE84133,0.4276146537733447
+"TOM, average linkage, fixed height (WGCNA default)",sc,GSE96583,0.38575062393799037
+"TOM, average linkage, 30 groups",bulk,ACC,0.757891484726313
+"TOM, average linkage, 30 groups",bulk,BLCA,0.827403936013879
+"TOM, average linkage, 30 groups",bulk,BRCA,0.281396369069089
+"TOM, average linkage, 30 groups",bulk,CESC,0.695465741254457
+"TOM, average linkage, 30 groups",bulk,CHOL,0.607826979472931
+"TOM, average linkage, 30 groups",bulk,COAD,0.36977573369367
+"TOM, average linkage, 30 groups",bulk,DLBC,0.7833324474243
+"TOM, average linkage, 30 groups",bulk,ESCA,0.932237689951092
+"TOM, average linkage, 30 groups",bulk,GBM,0.911014389498048
+"TOM, average linkage, 30 groups",bulk,GSE10846,0.297642008997006
+"TOM, average linkage, 30 groups",bulk,GSE117973,0.600516903016594
+"TOM, average linkage, 30 groups",bulk,GSE141910,0.903772110240333
+"TOM, average linkage, 30 groups",bulk,GSE193677,0.934839206894015
+"TOM, average linkage, 30 groups",bulk,GSE205672,0.879389535954604
+"TOM, average linkage, 30 groups",bulk,GSE20685,0.703236532955237
+"TOM, average linkage, 30 groups",bulk,GSE21653,0.844416919012055
+"TOM, average linkage, 30 groups",bulk,GSE2658,0.610691206486009
+"TOM, average linkage, 30 groups",bulk,GSE30219,0.577554607153473
+"TOM, average linkage, 30 groups",bulk,GSE32894,0.344587898237718
+"TOM, average linkage, 30 groups",bulk,GSE37642-GPL96,0.818424206179793
+"TOM, average linkage, 30 groups",bulk,GSE39582,0.768159319845441
+"TOM, average linkage, 30 groups",bulk,GSE41613,0.755426579761413
+"TOM, average linkage, 30 groups",bulk,GSE44001,0.827799053124684
+"TOM, average linkage, 30 groups",bulk,GSE65858,0.77719561513519
+"TOM, average linkage, 30 groups",bulk,GSE68465,0.175618059613752
+"TOM, average linkage, 30 groups",bulk,GSE84437,0.906088601683851
+"TOM, average linkage, 30 groups",bulk,GSE87211,0.212206723025453
+"TOM, average linkage, 30 groups",bulk,HNSC,0.834751049406485
+"TOM, average linkage, 30 groups",bulk,KICH,0.793120605628366
+"TOM, average linkage, 30 groups",bulk,KIRC,0.612923996333308
+"TOM, average linkage, 30 groups",bulk,KIRP,0.304636028287056
+"TOM, average linkage, 30 groups",bulk,LAML,0.830467833089197
+"TOM, average linkage, 30 groups",bulk,LGG,0.88721736607308
+"TOM, average linkage, 30 groups",bulk,LIHC,0.829634489416491
+"TOM, average linkage, 30 groups",bulk,LUAD,0.840621191682213
+"TOM, average linkage, 30 groups",bulk,LUSC,0.825897641157474
+"TOM, average linkage, 30 groups",bulk,MESO,0.795824671832358
+"TOM, average linkage, 30 groups",bulk,OV,0.682748531252358
+"TOM, average linkage, 30 groups",bulk,PAAD,0.589118575087067
+"TOM, average linkage, 30 groups",bulk,PCPG,0.339106246713036
+"TOM, average linkage, 30 groups",bulk,PRAD,0.699280473528339
+"TOM, average linkage, 30 groups",bulk,READ,0.299899628505364
+"TOM, average linkage, 30 groups",bulk,SARC,0.689483422280287
+"TOM, average linkage, 30 groups",bulk,SKCM,0.731969405276796
+"TOM, average linkage, 30 groups",bulk,STAD,0.806098665131192
+"TOM, average linkage, 30 groups",bulk,TGCT,0.935423379438119
+"TOM, average linkage, 30 groups",bulk,THCA,0.809398747835003
+"TOM, average linkage, 30 groups",bulk,THYM,0.896023514014366
+"TOM, average linkage, 30 groups",bulk,UCEC,0.742061505681694
+"TOM, average linkage, 30 groups",bulk,UCS,0.785598239951674
+"TOM, average linkage, 30 groups",bulk,UVM,0.46434373211352
+"TOM, average linkage, 30 groups",sc,GSE123813,0.5791247883314673
+"TOM, average linkage, 30 groups",sc,GSE125449,0.506511681067515
+"TOM, average linkage, 30 groups",sc,GSE131907,0.5525264690275465
+"TOM, average linkage, 30 groups",sc,GSE135893,0.6715449490129503
+"TOM, average linkage, 30 groups",sc,GSE136831,0.8565852070108742
+"TOM, average linkage, 30 groups",sc,GSE138852,0.37541738008557973
+"TOM, average linkage, 30 groups",sc,GSE164378,0.5853444593147377
+"TOM, average linkage, 30 groups",sc,GSE176078,0.712247256512668
+"TOM, average linkage, 30 groups",sc,GSE178341,0.6484451077907875
+"TOM, average linkage, 30 groups",sc,GSE84133,0.776694574906794
+"TOM, average linkage, 30 groups",sc,GSE96583,0.5843673540792228
+"No TOM, complete linkage, fixed height",bulk,ACC,0.607767201345381
+"No TOM, complete linkage, fixed height",bulk,BLCA,0.84796196977904
+"No TOM, complete linkage, fixed height",bulk,BRCA,0.610636018126384
+"No TOM, complete linkage, fixed height",bulk,CESC,0.562179246903674
+"No TOM, complete linkage, fixed height",bulk,CHOL,0.724006956600561
+"No TOM, complete linkage, fixed height",bulk,COAD,0.836495118297087
+"No TOM, complete linkage, fixed height",bulk,DLBC,0.727708871798686
+"No TOM, complete linkage, fixed height",bulk,ESCA,0.556917491744142
+"No TOM, complete linkage, fixed height",bulk,GBM,0.629984952090971
+"No TOM, complete linkage, fixed height",bulk,GSE10846,0.545354944194654
+"No TOM, complete linkage, fixed height",bulk,GSE117973,0.635852581871213
+"No TOM, complete linkage, fixed height",bulk,GSE141910,0.842910146665794
+"No TOM, complete linkage, fixed height",bulk,GSE193677,0.646955558043755
+"No TOM, complete linkage, fixed height",bulk,GSE205672,0.72248274899873
+"No TOM, complete linkage, fixed height",bulk,GSE20685,0.785371527765231
+"No TOM, complete linkage, fixed height",bulk,GSE21653,0.588898828971443
+"No TOM, complete linkage, fixed height",bulk,GSE2658,0.458481826644716
+"No TOM, complete linkage, fixed height",bulk,GSE30219,0.621968998761457
+"No TOM, complete linkage, fixed height",bulk,GSE32894,0.608239740997692
+"No TOM, complete linkage, fixed height",bulk,GSE37642-GPL96,0.685442903435066
+"No TOM, complete linkage, fixed height",bulk,GSE39582,0.835363114079401
+"No TOM, complete linkage, fixed height",bulk,GSE41613,0.639131901463627
+"No TOM, complete linkage, fixed height",bulk,GSE44001,0.921413651596354
+"No TOM, complete linkage, fixed height",bulk,GSE65858,0.422533904018807
+"No TOM, complete linkage, fixed height",bulk,GSE68465,0.571688961771296
+"No TOM, complete linkage, fixed height",bulk,GSE84437,0.973815706333368
+"No TOM, complete linkage, fixed height",bulk,GSE87211,0.853803215326897
+"No TOM, complete linkage, fixed height",bulk,HNSC,0.82151659870926
+"No TOM, complete linkage, fixed height",bulk,KICH,0.595337636984857
+"No TOM, complete linkage, fixed height",bulk,KIRC,0.673518847949267
+"No TOM, complete linkage, fixed height",bulk,KIRP,0.604369346196913
+"No TOM, complete linkage, fixed height",bulk,LAML,0.702876761154626
+"No TOM, complete linkage, fixed height",bulk,LGG,0.747102512200531
+"No TOM, complete linkage, fixed height",bulk,LIHC,0.471127342034568
+"No TOM, complete linkage, fixed height",bulk,LUAD,0.748840252242395
+"No TOM, complete linkage, fixed height",bulk,LUSC,0.691315524803682
+"No TOM, complete linkage, fixed height",bulk,MESO,0.416714985547811
+"No TOM, complete linkage, fixed height",bulk,OV,0.698052208642726
+"No TOM, complete linkage, fixed height",bulk,PAAD,0.72852548738215
+"No TOM, complete linkage, fixed height",bulk,PCPG,0.661269020554545
+"No TOM, complete linkage, fixed height",bulk,PRAD,0.643790605000676
+"No TOM, complete linkage, fixed height",bulk,READ,0.857460047409826
+"No TOM, complete linkage, fixed height",bulk,SARC,0.731679459650146
+"No TOM, complete linkage, fixed height",bulk,SKCM,0.838628762034403
+"No TOM, complete linkage, fixed height",bulk,STAD,0.667087147738185
+"No TOM, complete linkage, fixed height",bulk,TGCT,0.593934705541656
+"No TOM, complete linkage, fixed height",bulk,THCA,0.567676703556009
+"No TOM, complete linkage, fixed height",bulk,THYM,0.70032210357902
+"No TOM, complete linkage, fixed height",bulk,UCEC,0.889322474133409
+"No TOM, complete linkage, fixed height",bulk,UCS,0.820506752617364
+"No TOM, complete linkage, fixed height",bulk,UVM,0.902763269303152
+"No TOM, complete linkage, fixed height",sc,GSE123813,0.10560500999060542
+"No TOM, complete linkage, fixed height",sc,GSE125449,0.25359819884388235
+"No TOM, complete linkage, fixed height",sc,GSE131907,0.22772303952771517
+"No TOM, complete linkage, fixed height",sc,GSE135893,0.15777774246144696
+"No TOM, complete linkage, fixed height",sc,GSE136831,0.3505398121855968
+"No TOM, complete linkage, fixed height",sc,GSE138852,0.1027393032970533
+"No TOM, complete linkage, fixed height",sc,GSE164378,0.3630038433870582
+"No TOM, complete linkage, fixed height",sc,GSE176078,0.16942764511472366
+"No TOM, complete linkage, fixed height",sc,GSE178341,0.2804422073365494
+"No TOM, complete linkage, fixed height",sc,GSE84133,0.26047608820069
+"No TOM, complete linkage, fixed height",sc,GSE96583,0.4173406308692002

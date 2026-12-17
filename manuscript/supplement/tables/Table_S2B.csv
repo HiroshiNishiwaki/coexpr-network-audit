@@ -1,0 +1,52 @@
+﻿Cohort,Tissue or disease,Source,Samples,Used with ChIP-seq benchmark
+ACC,Adrenocortical carcinoma,TCGA,79,yes
+BLCA,Bladder,TCGA,406,yes
+BRCA,Breast,TCGA,1095,yes
+CESC,Cervix,TCGA,304,yes
+CHOL,Bile duct,TCGA,35,yes
+COAD,Colon,TCGA,458,yes
+DLBC,Diffuse large B-cell lymphoma,TCGA,48,yes
+ESCA,Oesophagus,TCGA,184,yes
+GBM,Glioblastoma,TCGA,284,yes
+HNSC,Head and neck,TCGA,520,yes
+KICH,Kidney chromophobe,TCGA,66,yes
+KIRC,Kidney clear cell,TCGA,533,yes
+KIRP,Kidney papillary,TCGA,290,yes
+LAML,Acute myeloid leukaemia,TCGA,151,yes
+LGG,Lower-grade glioma,TCGA,516,yes
+LIHC,Liver,TCGA,371,yes
+LUAD,Lung adenocarcinoma,TCGA,517,yes
+LUSC,Lung squamous cell,TCGA,501,yes
+MESO,Mesothelioma,TCGA,87,yes
+OV,Ovary,TCGA,426,yes
+PAAD,Pancreas,TCGA,178,yes
+PCPG,Phaeochromocytoma and paraganglioma,TCGA,179,yes
+PRAD,Prostate,TCGA,497,yes
+READ,Rectum,TCGA,166,yes
+SARC,Sarcoma,TCGA,259,yes
+SKCM,Melanoma,TCGA,103,yes
+STAD,Stomach,TCGA,412,yes
+TGCT,Testis,TCGA,150,yes
+THCA,Thyroid,TCGA,505,yes
+THYM,Thymoma,TCGA,120,yes
+UCEC,Endometrium,TCGA,545,yes
+UCS,Uterine carcinosarcoma,TCGA,57,yes
+UVM,Uveal melanoma,TCGA,80,yes
+GSE10846,Diffuse large B-cell lymphoma,GEO,420,yes
+GSE117973,Head and neck cancer,GEO,77,yes
+GSE20685,Breast cancer,GEO,327,yes
+GSE21653,Breast cancer,GEO,266,yes
+GSE2658,Multiple myeloma,GEO,559,yes
+GSE30219,Lung cancer,GEO,293,yes
+GSE32894,Bladder cancer,GEO,238,yes
+GSE37642-GPL96,Acute myeloid leukaemia,GEO,422,yes
+GSE39582,Colon cancer,GEO,566,yes
+GSE41613,Oral cancer,GEO,97,yes
+GSE44001,Cervical cancer,GEO,300,yes
+GSE65858,Head and neck cancer,GEO,253,yes
+GSE68465,Lung adenocarcinoma,GEO,443,yes
+GSE84437,Stomach cancer,GEO,483,yes
+GSE87211,Rectal cancer,GEO,203,yes
+GSE141910,"Heart failure, left ventricle",GEO,366,no (fewer than 50 ChIP-seq sets testable)
+GSE193677,"Inflammatory bowel disease, intestine",GEO,1946,no (fewer than 50 ChIP-seq sets testable)
+GSE205672,"Sepsis, blood cells",GEO,409,yes

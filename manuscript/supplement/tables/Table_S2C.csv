@@ -1,0 +1,21 @@
+﻿Tissue,Samples,Used with ChIP-seq benchmark
+Artery - Tibial,663,yes
+Thyroid,653,yes
+Nerve - Tibial,619,yes
+Skin - Not Sun Exposed (Suprapubic),604,yes
+Lung,578,yes
+Esophagus - Mucosa,555,yes
+Adipose - Visceral (Omentum),541,yes
+Esophagus - Muscularis,515,yes
+Breast - Mammary Tissue,459,yes
+Heart - Left Ventricle,432,yes
+Artery - Aorta,432,yes
+Heart - Atrial Appendage,429,yes
+Colon - Transverse,406,yes
+Esophagus - Gastroesophageal Junction,375,yes
+Colon - Sigmoid,373,yes
+Testis,361,no
+Stomach,359,yes
+Pancreas,328,yes
+Pituitary,283,yes
+Adrenal Gland,258,yes

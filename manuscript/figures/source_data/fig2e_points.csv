@@ -1,0 +1,125 @@
+condition,source,dataset,value
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,ACC,0.800518729773255
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,BLCA,0.893284295654785
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,BRCA,0.962476724928833
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,CESC,0.873842523647609
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,CHOL,0.799858473949459
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,COAD,0.966675149305632
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,DLBC,0.82795253053763
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,ESCA,0.828720509561792
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GBM,0.830445881801105
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE10846,0.924683200705126
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE117973,0.833270222494227
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE141910,0.780597880091392
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE193677,0.977363404820695
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE205672,0.841212784495166
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE20685,0.950901890117885
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE21653,0.933184248891103
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE2658,0.730779295767698
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE30219,0.961466378226394
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE32894,0.683311055013133
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE37642-GPL96,0.914838570618681
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE39582,0.720945603179682
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE41613,0.774697948055576
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE44001,0.81886817998436
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE65858,0.861717351227657
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE68465,0.854243849010172
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE84437,0.876451104983006
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,GSE87211,0.946414636254597
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,HNSC,0.942233079060165
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,KICH,0.827185338124875
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,KIRC,0.825556917017257
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,KIRP,0.93204696644619
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,LAML,0.711080292853154
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,LGG,0.90227581748992
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,LIHC,0.90205353243233
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,LUAD,0.886432234498556
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,LUSC,0.965048424662357
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,MESO,0.789788687829969
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,OV,0.933000574164291
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,PAAD,0.774417433814389
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,PCPG,0.817445869029804
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,PRAD,0.9563379561814
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,READ,0.937632383603149
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,SARC,0.943251045774634
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,SKCM,0.943964977316898
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,STAD,0.977673043689165
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,TGCT,0.820882798395077
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,THCA,0.865357459976936
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,THYM,0.711706114759983
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,UCEC,0.861614354619878
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,UCS,0.930215023452509
+"Leiden, fixed neighbour graph, beta in edge weights",bulk,UVM,0.74953574099355
+"Leiden, fixed neighbour graph, beta in edge weights",sc,GSE123813,0.7067354491511009
+"Leiden, fixed neighbour graph, beta in edge weights",sc,GSE125449,0.7212221935384572
+"Leiden, fixed neighbour graph, beta in edge weights",sc,GSE131907,0.8290781485315302
+"Leiden, fixed neighbour graph, beta in edge weights",sc,GSE135893,0.8172648016630322
+"Leiden, fixed neighbour graph, beta in edge weights",sc,GSE136831,0.8485322642214614
+"Leiden, fixed neighbour graph, beta in edge weights",sc,GSE138852,0.6835140825585725
+"Leiden, fixed neighbour graph, beta in edge weights",sc,GSE164378,0.8372487752835819
+"Leiden, fixed neighbour graph, beta in edge weights",sc,GSE176078,0.7663403344181674
+"Leiden, fixed neighbour graph, beta in edge weights",sc,GSE178341,0.7493572357299425
+"Leiden, fixed neighbour graph, beta in edge weights",sc,GSE84133,0.8386421405463187
+"Leiden, fixed neighbour graph, beta in edge weights",sc,GSE96583,0.6477985822737465
+"Leiden, neighbour graph built from TOM",bulk,ACC,0.733812719600746
+"Leiden, neighbour graph built from TOM",bulk,BLCA,0.906869463291762
+"Leiden, neighbour graph built from TOM",bulk,BRCA,0.931244241930708
+"Leiden, neighbour graph built from TOM",bulk,CESC,0.90916263425644
+"Leiden, neighbour graph built from TOM",bulk,CHOL,0.880296207304522
+"Leiden, neighbour graph built from TOM",bulk,COAD,0.802813740640028
+"Leiden, neighbour graph built from TOM",bulk,DLBC,0.794709139479765
+"Leiden, neighbour graph built from TOM",bulk,ESCA,0.926903088966295
+"Leiden, neighbour graph built from TOM",bulk,GBM,0.774951708712479
+"Leiden, neighbour graph built from TOM",bulk,GSE10846,0.906690278494293
+"Leiden, neighbour graph built from TOM",bulk,GSE117973,0.882992200820054
+"Leiden, neighbour graph built from TOM",bulk,GSE141910,0.930946052536235
+"Leiden, neighbour graph built from TOM",bulk,GSE193677,0.878863083729746
+"Leiden, neighbour graph built from TOM",bulk,GSE205672,0.601184102210989
+"Leiden, neighbour graph built from TOM",bulk,GSE20685,0.927052463739381
+"Leiden, neighbour graph built from TOM",bulk,GSE21653,0.919134392371945
+"Leiden, neighbour graph built from TOM",bulk,GSE2658,0.687491483744715
+"Leiden, neighbour graph built from TOM",bulk,GSE30219,0.863206915766779
+"Leiden, neighbour graph built from TOM",bulk,GSE32894,0.800661713184702
+"Leiden, neighbour graph built from TOM",bulk,GSE37642-GPL96,0.757709932568402
+"Leiden, neighbour graph built from TOM",bulk,GSE39582,0.841886985585441
+"Leiden, neighbour graph built from TOM",bulk,GSE41613,0.925375862813488
+"Leiden, neighbour graph built from TOM",bulk,GSE44001,0.776971928906874
+"Leiden, neighbour graph built from TOM",bulk,GSE65858,0.87183071746033
+"Leiden, neighbour graph built from TOM",bulk,GSE68465,0.821178056957917
+"Leiden, neighbour graph built from TOM",bulk,GSE84437,0.528414302529206
+"Leiden, neighbour graph built from TOM",bulk,GSE87211,0.805286246363058
+"Leiden, neighbour graph built from TOM",bulk,HNSC,0.915904234725324
+"Leiden, neighbour graph built from TOM",bulk,KICH,0.909237211926253
+"Leiden, neighbour graph built from TOM",bulk,KIRC,0.909314217489395
+"Leiden, neighbour graph built from TOM",bulk,KIRP,0.784547056143235
+"Leiden, neighbour graph built from TOM",bulk,LAML,0.860342860961894
+"Leiden, neighbour graph built from TOM",bulk,LGG,0.927552271821144
+"Leiden, neighbour graph built from TOM",bulk,LIHC,0.909416641062937
+"Leiden, neighbour graph built from TOM",bulk,LUAD,0.883296888114171
+"Leiden, neighbour graph built from TOM",bulk,LUSC,0.886746238986004
+"Leiden, neighbour graph built from TOM",bulk,MESO,0.759438660759996
+"Leiden, neighbour graph built from TOM",bulk,OV,0.832181997509451
+"Leiden, neighbour graph built from TOM",bulk,PAAD,0.970945023053415
+"Leiden, neighbour graph built from TOM",bulk,PCPG,0.771475834694786
+"Leiden, neighbour graph built from TOM",bulk,PRAD,0.792026692938388
+"Leiden, neighbour graph built from TOM",bulk,READ,0.700301990347034
+"Leiden, neighbour graph built from TOM",bulk,SARC,0.883871036006367
+"Leiden, neighbour graph built from TOM",bulk,SKCM,0.926107333982282
+"Leiden, neighbour graph built from TOM",bulk,STAD,0.70217228901187
+"Leiden, neighbour graph built from TOM",bulk,TGCT,0.726850086534141
+"Leiden, neighbour graph built from TOM",bulk,THCA,0.940153000460035
+"Leiden, neighbour graph built from TOM",bulk,THYM,0.665684572514028
+"Leiden, neighbour graph built from TOM",bulk,UCEC,0.815507612352936
+"Leiden, neighbour graph built from TOM",bulk,UCS,0.829803023393665
+"Leiden, neighbour graph built from TOM",bulk,UVM,0.670581268088994
+"Leiden, neighbour graph built from TOM",sc,GSE123813,0.6969420922577455
+"Leiden, neighbour graph built from TOM",sc,GSE125449,0.7214127685416124
+"Leiden, neighbour graph built from TOM",sc,GSE131907,0.7241476986023411
+"Leiden, neighbour graph built from TOM",sc,GSE135893,0.6958336483874072
+"Leiden, neighbour graph built from TOM",sc,GSE136831,0.8340725125392765
+"Leiden, neighbour graph built from TOM",sc,GSE138852,0.5689903929969282
+"Leiden, neighbour graph built from TOM",sc,GSE164378,0.6968679602686264
+"Leiden, neighbour graph built from TOM",sc,GSE176078,0.7251452483403379
+"Leiden, neighbour graph built from TOM",sc,GSE178341,0.5852402546158734
+"Leiden, neighbour graph built from TOM",sc,GSE84133,0.7818086217952986
+"Leiden, neighbour graph built from TOM",sc,GSE96583,0.7711414981102284

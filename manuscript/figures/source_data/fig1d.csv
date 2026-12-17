@@ -1,0 +1,7 @@
+type,power,ESR1_module_size,n_modules,unassigned_genes
+signed,10,784,7,19
+signed,12,646,7,285
+signed,14,504,5,792
+unsigned,5,574,6,501
+unsigned,6,0,4,1378
+unsigned,7,341,5,1099

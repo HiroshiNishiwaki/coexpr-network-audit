@@ -1,0 +1,2 @@
+library(data.table); z <- readRDS("results/multiverse51/rds/BRCA.rds"); g <- c("ESR1","GATA3","FOXA1","XBP1","MLPH"); G <- as.data.table(z$G); cat("p0",z$p0,"\n")
+for(i in 1:ncol(z$L)){ l <- z$L[,i]; m <- l[match(g,z$gn)]; k <- l[match("ESR1",z$gn)]; cat(as.character(G$type[i]),"pow",G$power[i],"mch",G$mch[i]," grey",sum(l==0)," modules",length(setdiff(unique(l),0))," labels",m," size(ESR1 mod)",if(is.na(k)||k==0) 0 else sum(l==k),"\n") }

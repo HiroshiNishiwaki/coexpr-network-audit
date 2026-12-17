@@ -1,0 +1,8 @@
+# Post hoc (after seeing A-D top-1 results): survival of top 1/3/5 GO:BP terms, lenient and strict.
+library(data.table); setwd("."); f <- "data/msigdb_c2c5/c5.go.bp.v2024.1.Hs.symbols.gmt"; g0 <- strsplit(readLines(f),"\t"); names(g0) <- sapply(g0,`[`,1)
+R <- rbindlist(lapply(LETTERS[1:4],function(id){ z <- readRDS(sprintf("results/topjournal/%s.rds",id)); sy <- z$sy; bg <- unique(sy[!is.na(sy)&sy!=""]); H <- lapply(g0,function(x) intersect(x[-(1:2)],bg)); H <- H[lengths(H)>=5&lengths(H)<=500]; n <- lengths(H)
+  E <- lapply(z$L,function(l){ ks <- setdiff(sort(unique(l)),0); e <- parallel::mclapply(ks,function(k){ m <- intersect(sy[l==k],bg); x <- vapply(H,function(h) sum(h%in%m),0); p <- phyper(x-1,n,length(bg)-n,length(m),lower.tail=FALSE); q <- p.adjust(p,"BH"); o <- order(p); names(H)[o][q[o]<.05] },mc.cores=4); names(e) <- ks; e })
+  a <- z$L$author; rbindlist(lapply(setdiff(names(z$L),"author"),function(s){ b <- z$L[[s]]; kb <- as.integer(names(E[[s]])); any <- unique(unlist(E[[s]]))
+   rbindlist(lapply(names(E$author),function(k){ t <- E$author[[k]]; if(!length(t)) return(NULL); ia <- a==as.integer(k); j <- sapply(kb,function(q) sum(ia&b==q)/sum(ia|b==q)); m <- E[[s]][[which.max(j)]]
+    rbindlist(lapply(c(1,3,5),function(K){ tt <- head(t,K); data.table(id=id,cmp=s,k=K,module=k,n=length(tt),lenient=sum(tt%in%any),strict=sum(tt%in%head(m,K)),top1_in_topK=t[1]%in%head(m,K)) })) })) })) }))
+fwrite(R,"results/topjournal/topk_posthoc.csv"); S <- R[,.(modules=.N,lenient=sprintf("%d/%d",sum(lenient),sum(n)),strict=sprintf("%d/%d (%.0f%%)",sum(strict),sum(n),100*sum(strict)/sum(n)),top1_in_topK=sprintf("%d/%d",sum(top1_in_topK),.N)),by=.(id,cmp,k)]; print(S,nrows=100)

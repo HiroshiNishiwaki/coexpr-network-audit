@@ -1,0 +1,7 @@
+import sys,h5py,anndata,numpy as np,pandas as pd,scipy.io,scipy.sparse as sp,re
+P="/fs/scratch/PAS1695/nishiwaki/sc_confirm/"; k=int(sys.argv[1]); a=anndata.read_h5ad(f"{P}h5/{k:02d}.h5ad",backed="r"); o=a.obs; ct=o.cell_type.astype(str); dn=o.donor_id.astype(str)
+bad=ct.str.contains("doublet|multiplet|unclassified|undetermined|unassigned|unknown|^other$|^na$|^$|^native cell$|^cell$",case=False)|dn.isin(["pooled","unknown","na"]); t=ct[~bad.values].value_counts(); t=t.sort_index(kind="stable").sort_values(ascending=False,kind="stable"); ty=list(t.index[t>=500][:3]); print(k,"cells",len(o),"donors",dn.nunique(),dict(t.head(6)),flush=True)
+r=np.random.default_rng(20261216); I=[]; 
+for c in ty: i=np.where((ct.values==c)&~bad.values)[0]; I.append(np.sort(r.choice(i,3000,replace=False)) if len(i)>3000 else i)
+I=np.sort(np.concatenate(I)); X=a.raw.X if a.raw is not None else a.X; v=a.raw.var if a.raw is not None else a.var; M=sp.csr_matrix(X[I]); assert np.allclose(M.data,np.round(M.data)),"not counts"; print("raw" if a.raw is not None else "X","max",M.data.max(),"genes",M.shape[1],"median UMI",np.median(np.asarray(M.sum(1))))
+g=v["feature_name"].astype(str).str.replace(r"_ENSG\d+.*","",regex=True).values; scipy.io.mmwrite(f"{P}in/{k:02d}.mtx",M.T.tocoo().astype(np.int64)); open(f"{P}in/{k:02d}.genes","w").write("\n".join(g)+"\n"); pd.DataFrame({"cell":[f"c{j}" for j in I],"lab":ct.values[I],"donor":dn.values[I]}).to_csv(f"{P}in/{k:02d}.csv",index=False)

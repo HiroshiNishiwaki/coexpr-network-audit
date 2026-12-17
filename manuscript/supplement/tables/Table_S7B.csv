@@ -1,0 +1,6 @@
+﻿Donors,Cells per donor,Total cells,Cost (cell units),"Variance ratio to 20 x 5,000",Range over data sets,Reproducibility of correlations,Range over data sets,Donor share of variance (%)
+20,5000,100000,120000,1.0,1.00-1.00,0.956,0.57-0.99,68
+10,11000,110000,120000,1.647,1.16-1.94,0.93,0.56-0.99,82
+40,2000,80000,120000,0.743,0.54-1.08,0.972,0.56-0.99,46
+60,1000,60000,120000,0.765,0.40-1.37,0.976,0.53-0.99,29
+80,500,40000,120000,0.978,0.36-1.99,0.974,0.48-0.99,17

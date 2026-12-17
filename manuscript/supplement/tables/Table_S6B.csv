@@ -1,0 +1,3 @@
+﻿Benchmark,File,Gene sets,Use
+ChIP-seq (main),ENCODE and ChEA Consensus TFs from ChIP-X,104,"94 transcription factors (10 have two sets). Sets with 10-1,000 genes among the 2,000 analysed"
+Perturbation (secondary),TF Perturbations Followed by Expression,952,Human experiments only; up- and down-regulated genes are separate sets

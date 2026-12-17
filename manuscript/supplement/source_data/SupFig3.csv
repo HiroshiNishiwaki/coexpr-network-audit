@@ -1,0 +1,17 @@
+study,samples,comparison,setting,J,terms_kept,modules_with_term
+A,28,"Type changed, matched power",signed 16,0.534934147363827,8,16
+A,28,"Type changed, same power",signed 8,0.25499922664994,11,16
+A,28,"Same type, power −2",hybrid 6,0.442302238627197,13,16
+A,28,"Same type, power +2",hybrid 10,0.526636938603256,10,16
+B,17,"Type changed, matched power",unsigned 9,0.574363485998839,10,10
+B,17,"Type changed, same power",unsigned 18,0.459651715215881,10,10
+B,17,"Same type, power −2",signed 16,0.757850864948969,9,10
+B,17,"Same type, power +2",signed 20,0.746104626103072,10,10
+C,32,"Type changed, matched power",unsigned 9,0.595284638858977,8,9
+C,32,"Type changed, same power",unsigned 18,0.319125824764962,8,9
+C,32,"Same type, power −2",signed 16,0.565269604391576,7,9
+C,32,"Same type, power +2",signed 20,0.776615850797604,8,9
+D,321,"Type changed, matched power",signed 10,0.582788781065607,13,13
+D,321,"Type changed, same power",signed 5,0.466852631986199,13,13
+D,321,"Same type, power −2",hybrid 3,0.603452752617232,13,13
+D,321,"Same type, power +2",hybrid 7,0.598649246332328,13,13

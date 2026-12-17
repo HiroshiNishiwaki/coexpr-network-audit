@@ -1,0 +1,4 @@
+﻿Period,Articles,Extractor: type found,Sample read (type found),"of these, confirmed",Sample read (no type found),"of these, network type stated","of these, only TOM or correlation type stated","Reported, network type (%)",95% low,95% high,"Reported, any type (%)",95% low,95% high
+2015–18,293,31,20,18,40,19,11,22.8,16.5,29.5,30.5,23.7,36.7
+2019–21,1750,85,20,20,40,16,2,12.2,9.1,15.3,13.1,10.0,16.3
+2022–25,6454,191,20,20,40,14,7,8.1,6.0,10.4,10.7,8.2,12.9

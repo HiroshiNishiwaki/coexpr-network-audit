@@ -1,0 +1,16 @@
+strict (A vs not A): agreement 0.983, Cohen kappa 0.965  [primary]
+three categories    : agreement 0.983, Cohen kappa 0.969
+confusion (rows human, cols AI): {('A', 'A'): 36, ('C', 'C'): 16, ('B', 'B'): 7, ('B', 'A'): 1}
+  2015-18: strict agreement 1.000 (n=20)
+  2019-21: strict agreement 1.000 (n=20)
+  2022-25: strict agreement 0.950 (n=20)
+  max - min agreement across periods: 0.050
+verdict: high (>=0.80): keep numbers
+human strict 2015-18: auto precision 7/7, NR 8/13 -> 27.8% (95% 18.4-35.5)
+human strict 2019-21: auto precision 7/7, NR 4/13 -> 10.5% (95% 6.3-15.5)
+human strict 2022-25: auto precision 6/7, NR 4/13 -> 7.1% (95% 3.9-11.0)
+  human strict drop 2015-18 -> 2022-25: 19.8 pt (95% 10.5 to 29.1)
+human broad  2015-18: auto precision 7/7, NR 12/13 -> 36.4% (95% 27.4-41.8)
+human broad  2019-21: auto precision 7/7, NR 5/13 -> 11.9% (95% 7.3-16.8)
+human broad  2022-25: auto precision 6/7, NR 6/13 -> 9.3% (95% 5.5-13.1)
+  human broad drop 2015-18 -> 2022-25: 25.9 pt (95% 17.2 to 33.5)

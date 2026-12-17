@@ -1,0 +1,187 @@
+condition,source,dataset,value
+Rank correlation of TOM values,bulk,ACC,0.99644746269265
+Rank correlation of TOM values,bulk,BLCA,0.996401434485105
+Rank correlation of TOM values,bulk,BRCA,0.994040610432076
+Rank correlation of TOM values,bulk,CESC,0.994981545288204
+Rank correlation of TOM values,bulk,CHOL,0.997226861902921
+Rank correlation of TOM values,bulk,COAD,0.992960297654627
+Rank correlation of TOM values,bulk,DLBC,0.996208741568612
+Rank correlation of TOM values,bulk,ESCA,0.998525992055911
+Rank correlation of TOM values,bulk,GBM,0.997318529798032
+Rank correlation of TOM values,bulk,GSE10846,0.995055551944702
+Rank correlation of TOM values,bulk,GSE117973,0.996665570921371
+Rank correlation of TOM values,bulk,GSE141910,0.999459621650383
+Rank correlation of TOM values,bulk,GSE193677,0.997467574340218
+Rank correlation of TOM values,bulk,GSE205672,0.997868121246414
+Rank correlation of TOM values,bulk,GSE20685,0.995875441198818
+Rank correlation of TOM values,bulk,GSE21653,0.995487357024125
+Rank correlation of TOM values,bulk,GSE2658,0.986470564762771
+Rank correlation of TOM values,bulk,GSE30219,0.997446026194558
+Rank correlation of TOM values,bulk,GSE32894,0.992884556765817
+Rank correlation of TOM values,bulk,GSE37642-GPL96,0.995542521831088
+Rank correlation of TOM values,bulk,GSE39582,0.994636441046115
+Rank correlation of TOM values,bulk,GSE41613,0.996944571554222
+Rank correlation of TOM values,bulk,GSE44001,0.995214533662346
+Rank correlation of TOM values,bulk,GSE65858,0.996130740365214
+Rank correlation of TOM values,bulk,GSE68465,0.992519186652929
+Rank correlation of TOM values,bulk,GSE84437,0.999505908161454
+Rank correlation of TOM values,bulk,GSE87211,0.99630428901166
+Rank correlation of TOM values,bulk,HNSC,0.995773035575684
+Rank correlation of TOM values,bulk,KICH,0.996671176409265
+Rank correlation of TOM values,bulk,KIRC,0.994959691367405
+Rank correlation of TOM values,bulk,KIRP,0.995687756614086
+Rank correlation of TOM values,bulk,LAML,0.995013704363408
+Rank correlation of TOM values,bulk,LGG,0.99754314145339
+Rank correlation of TOM values,bulk,LIHC,0.996451196300303
+Rank correlation of TOM values,bulk,LUAD,0.992981436161972
+Rank correlation of TOM values,bulk,LUSC,0.993960850211188
+Rank correlation of TOM values,bulk,MESO,0.996026763850614
+Rank correlation of TOM values,bulk,OV,0.989123868468108
+Rank correlation of TOM values,bulk,PAAD,0.997360480545934
+Rank correlation of TOM values,bulk,PCPG,0.994931199885152
+Rank correlation of TOM values,bulk,PRAD,0.994223267551136
+Rank correlation of TOM values,bulk,READ,0.992515433059013
+Rank correlation of TOM values,bulk,SARC,0.996434601253777
+Rank correlation of TOM values,bulk,SKCM,0.993388910761399
+Rank correlation of TOM values,bulk,STAD,0.993635183621811
+Rank correlation of TOM values,bulk,TGCT,0.999260924845803
+Rank correlation of TOM values,bulk,THCA,0.997168046890254
+Rank correlation of TOM values,bulk,THYM,0.99853162621665
+Rank correlation of TOM values,bulk,UCEC,0.991623917966639
+Rank correlation of TOM values,bulk,UCS,0.996410360553473
+Rank correlation of TOM values,bulk,UVM,0.996891140768819
+Rank correlation of TOM values,sc,GSE123813,0.9599168961104875
+Rank correlation of TOM values,sc,GSE125449,0.9827463770580602
+Rank correlation of TOM values,sc,GSE131907,0.9614328172764491
+Rank correlation of TOM values,sc,GSE135893,0.9767067515235975
+Rank correlation of TOM values,sc,GSE136831,0.9919098454840001
+Rank correlation of TOM values,sc,GSE138852,0.9566165548390447
+Rank correlation of TOM values,sc,GSE164378,0.9593953966055789
+Rank correlation of TOM values,sc,GSE176078,0.9878093607457932
+Rank correlation of TOM values,sc,GSE178341,0.9837694947616384
+Rank correlation of TOM values,sc,GSE84133,0.9860914577324403
+Rank correlation of TOM values,sc,GSE96583,0.9613641563520169
+"Rank correlation of tree heights, complete linkage",bulk,ACC,0.486848581834353
+"Rank correlation of tree heights, complete linkage",bulk,BLCA,0.743555650118546
+"Rank correlation of tree heights, complete linkage",bulk,BRCA,0.573228912834153
+"Rank correlation of tree heights, complete linkage",bulk,CESC,0.659379320627499
+"Rank correlation of tree heights, complete linkage",bulk,CHOL,0.486921874360807
+"Rank correlation of tree heights, complete linkage",bulk,COAD,0.339456328575052
+"Rank correlation of tree heights, complete linkage",bulk,DLBC,0.249382623191097
+"Rank correlation of tree heights, complete linkage",bulk,ESCA,0.824665785719182
+"Rank correlation of tree heights, complete linkage",bulk,GBM,0.589090065510103
+"Rank correlation of tree heights, complete linkage",bulk,GSE10846,0.608686506998135
+"Rank correlation of tree heights, complete linkage",bulk,GSE117973,0.505420166284654
+"Rank correlation of tree heights, complete linkage",bulk,GSE141910,0.837173435344204
+"Rank correlation of tree heights, complete linkage",bulk,GSE193677,0.808635468250732
+"Rank correlation of tree heights, complete linkage",bulk,GSE205672,0.57925205665011
+"Rank correlation of tree heights, complete linkage",bulk,GSE20685,0.570675651119357
+"Rank correlation of tree heights, complete linkage",bulk,GSE21653,0.495696816301243
+"Rank correlation of tree heights, complete linkage",bulk,GSE2658,0.296248129388813
+"Rank correlation of tree heights, complete linkage",bulk,GSE30219,0.507120379195229
+"Rank correlation of tree heights, complete linkage",bulk,GSE32894,0.399158742482466
+"Rank correlation of tree heights, complete linkage",bulk,GSE37642-GPL96,0.537521593989895
+"Rank correlation of tree heights, complete linkage",bulk,GSE39582,0.509974993101198
+"Rank correlation of tree heights, complete linkage",bulk,GSE41613,0.494111500652349
+"Rank correlation of tree heights, complete linkage",bulk,GSE44001,0.554242166718258
+"Rank correlation of tree heights, complete linkage",bulk,GSE65858,0.314943607461889
+"Rank correlation of tree heights, complete linkage",bulk,GSE68465,0.513947995550313
+"Rank correlation of tree heights, complete linkage",bulk,GSE84437,0.859252156603354
+"Rank correlation of tree heights, complete linkage",bulk,GSE87211,0.569667722996626
+"Rank correlation of tree heights, complete linkage",bulk,HNSC,0.540196551510825
+"Rank correlation of tree heights, complete linkage",bulk,KICH,0.57054204555342
+"Rank correlation of tree heights, complete linkage",bulk,KIRC,0.497992465378734
+"Rank correlation of tree heights, complete linkage",bulk,KIRP,0.278344888401117
+"Rank correlation of tree heights, complete linkage",bulk,LAML,0.501548878258578
+"Rank correlation of tree heights, complete linkage",bulk,LGG,0.542152410514679
+"Rank correlation of tree heights, complete linkage",bulk,LIHC,0.665885017892898
+"Rank correlation of tree heights, complete linkage",bulk,LUAD,0.321463679634461
+"Rank correlation of tree heights, complete linkage",bulk,LUSC,0.555492383207767
+"Rank correlation of tree heights, complete linkage",bulk,MESO,0.566820637242573
+"Rank correlation of tree heights, complete linkage",bulk,OV,0.436639935951525
+"Rank correlation of tree heights, complete linkage",bulk,PAAD,0.596521935138674
+"Rank correlation of tree heights, complete linkage",bulk,PCPG,0.340312849425482
+"Rank correlation of tree heights, complete linkage",bulk,PRAD,0.33131365320182
+"Rank correlation of tree heights, complete linkage",bulk,READ,0.405365859762782
+"Rank correlation of tree heights, complete linkage",bulk,SARC,0.526218211064224
+"Rank correlation of tree heights, complete linkage",bulk,SKCM,0.526528694918188
+"Rank correlation of tree heights, complete linkage",bulk,STAD,0.479769195132808
+"Rank correlation of tree heights, complete linkage",bulk,TGCT,0.837619259703398
+"Rank correlation of tree heights, complete linkage",bulk,THCA,0.659313093065264
+"Rank correlation of tree heights, complete linkage",bulk,THYM,0.812370473874562
+"Rank correlation of tree heights, complete linkage",bulk,UCEC,0.508493910587548
+"Rank correlation of tree heights, complete linkage",bulk,UCS,0.58951249423209
+"Rank correlation of tree heights, complete linkage",bulk,UVM,0.542459492667714
+"Rank correlation of tree heights, complete linkage",sc,GSE123813,0.37521632480390554
+"Rank correlation of tree heights, complete linkage",sc,GSE125449,0.4160013666715364
+"Rank correlation of tree heights, complete linkage",sc,GSE131907,0.49901813755623764
+"Rank correlation of tree heights, complete linkage",sc,GSE135893,0.39553570349802697
+"Rank correlation of tree heights, complete linkage",sc,GSE136831,0.6337513013465018
+"Rank correlation of tree heights, complete linkage",sc,GSE138852,0.27805393836465375
+"Rank correlation of tree heights, complete linkage",sc,GSE164378,0.4455088706095683
+"Rank correlation of tree heights, complete linkage",sc,GSE176078,0.42290125425122715
+"Rank correlation of tree heights, complete linkage",sc,GSE178341,0.41939391907610135
+"Rank correlation of tree heights, complete linkage",sc,GSE84133,0.5304466163687334
+"Rank correlation of tree heights, complete linkage",sc,GSE96583,0.494733977951624
+"Adjusted Rand index, complete linkage, fixed height",bulk,ACC,0.307006321952093
+"Adjusted Rand index, complete linkage, fixed height",bulk,BLCA,0.497309265966749
+"Adjusted Rand index, complete linkage, fixed height",bulk,BRCA,0.442048305921515
+"Adjusted Rand index, complete linkage, fixed height",bulk,CESC,0.33188588643999
+"Adjusted Rand index, complete linkage, fixed height",bulk,CHOL,0.515204080092764
+"Adjusted Rand index, complete linkage, fixed height",bulk,COAD,0.756468724394154
+"Adjusted Rand index, complete linkage, fixed height",bulk,DLBC,0.480149255727654
+"Adjusted Rand index, complete linkage, fixed height",bulk,ESCA,0.376628501626343
+"Adjusted Rand index, complete linkage, fixed height",bulk,GBM,0.312770251205218
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE10846,0.461310972119239
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE117973,0.522370808928187
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE141910,0.339409318252704
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE193677,0.455004021966151
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE205672,0.34151259454099
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE20685,0.540273892577126
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE21653,0.375932308590072
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE2658,0.605700136995413
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE30219,0.459273918966717
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE32894,0.396891975618079
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE37642-GPL96,0.315424229452825
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE39582,0.685286233418906
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE41613,0.483307282949122
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE44001,0.886674138430722
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE65858,0.421712144885829
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE68465,0.515821141838424
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE84437,0.19500409546433
+"Adjusted Rand index, complete linkage, fixed height",bulk,GSE87211,0.572711595367883
+"Adjusted Rand index, complete linkage, fixed height",bulk,HNSC,0.556933012196605
+"Adjusted Rand index, complete linkage, fixed height",bulk,KICH,0.337102949668714
+"Adjusted Rand index, complete linkage, fixed height",bulk,KIRC,0.370361883495844
+"Adjusted Rand index, complete linkage, fixed height",bulk,KIRP,0.247547581810815
+"Adjusted Rand index, complete linkage, fixed height",bulk,LAML,0.586304310364901
+"Adjusted Rand index, complete linkage, fixed height",bulk,LGG,0.330378250349171
+"Adjusted Rand index, complete linkage, fixed height",bulk,LIHC,0.433581315759086
+"Adjusted Rand index, complete linkage, fixed height",bulk,LUAD,0.665032556047598
+"Adjusted Rand index, complete linkage, fixed height",bulk,LUSC,0.570279316917246
+"Adjusted Rand index, complete linkage, fixed height",bulk,MESO,0.460804303814868
+"Adjusted Rand index, complete linkage, fixed height",bulk,OV,0.802527674369351
+"Adjusted Rand index, complete linkage, fixed height",bulk,PAAD,0.26792515661064
+"Adjusted Rand index, complete linkage, fixed height",bulk,PCPG,0.448782996980278
+"Adjusted Rand index, complete linkage, fixed height",bulk,PRAD,0.590494841625735
+"Adjusted Rand index, complete linkage, fixed height",bulk,READ,0.653975209485201
+"Adjusted Rand index, complete linkage, fixed height",bulk,SARC,0.597857214006246
+"Adjusted Rand index, complete linkage, fixed height",bulk,SKCM,0.692421378701756
+"Adjusted Rand index, complete linkage, fixed height",bulk,STAD,0.740133195902122
+"Adjusted Rand index, complete linkage, fixed height",bulk,TGCT,0.319481568789533
+"Adjusted Rand index, complete linkage, fixed height",bulk,THCA,0.269162251792417
+"Adjusted Rand index, complete linkage, fixed height",bulk,THYM,0.290706528031815
+"Adjusted Rand index, complete linkage, fixed height",bulk,UCEC,0.636115113616039
+"Adjusted Rand index, complete linkage, fixed height",bulk,UCS,0.665655973560407
+"Adjusted Rand index, complete linkage, fixed height",bulk,UVM,0.35790357622854
+"Adjusted Rand index, complete linkage, fixed height",sc,GSE123813,0.06467197233228138
+"Adjusted Rand index, complete linkage, fixed height",sc,GSE125449,0.11750999754447342
+"Adjusted Rand index, complete linkage, fixed height",sc,GSE131907,0.1545686963492648
+"Adjusted Rand index, complete linkage, fixed height",sc,GSE135893,0.11559838577742125
+"Adjusted Rand index, complete linkage, fixed height",sc,GSE136831,0.2033358826916658
+"Adjusted Rand index, complete linkage, fixed height",sc,GSE138852,0.014069302776807487
+"Adjusted Rand index, complete linkage, fixed height",sc,GSE164378,0.18516048082816836
+"Adjusted Rand index, complete linkage, fixed height",sc,GSE176078,0.09751127745698945
+"Adjusted Rand index, complete linkage, fixed height",sc,GSE178341,0.1315174209886672
+"Adjusted Rand index, complete linkage, fixed height",sc,GSE84133,0.1412224590901146
+"Adjusted Rand index, complete linkage, fixed height",sc,GSE96583,0.25939776909454

@@ -1,0 +1,5 @@
+library(data.table); options(width=200); R <- fread("results/truth/ablation.csv"); R[!is.finite(ARI),ARI:=NA]
+cat("units",uniqueN(R[,paste(src,ds,ct)]),"| undefined ARI (no modules at all):\n"); print(R[is.na(ARI),.N,by=.(src,change,tom,link,cut)])
+Q <- R[,.(ARI=mean(ARI,na.rm=TRUE),coph=mean(coph),nmod=mean(nmod),rankTOM=mean(rankTOM)),by=.(src,change,tom,link,cut,ds)]
+q <- function(x,p) quantile(x,p,na.rm=TRUE); S <- Q[,.(nds=sum(is.finite(ARI)),ARI=median(ARI,na.rm=TRUE),lo=q(ARI,.25),hi=q(ARI,.75),min=min(ARI,na.rm=TRUE),coph=median(coph),nmod=median(nmod),rankTOM=median(rankTOM)),by=.(src,change,tom,link,cut)]; print(S[order(src,change,tom,link,cut)],digits=3,nrows=99)
+B <- Q[tom=="TOM"&link=="average"&cut=="dyn",.(src,change,ds,b=ARI)]; Z <- merge(Q,B,by=c("src","change","ds"))[is.finite(ARI)&is.finite(b)]; cat("\npaired difference from the WGCNA default\n"); print(Z[!(tom=="TOM"&link=="average"&cut=="dyn"),.(d=median(ARI-b),p=if(any(ARI!=b)) suppressWarnings(wilcox.test(ARI-b)$p.value) else NA_real_,n=.N),by=.(src,change,tom,link,cut)][order(src,change,-d)],digits=2,nrows=99)

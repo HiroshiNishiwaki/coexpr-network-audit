@@ -1,0 +1,12 @@
+﻿Item,Articles,% of 145
+Articles read in full,150,
+Excluded (single-cell data),5,
+Articles analysed,145,100.0
+Soft-threshold power stated,94,64.8
+Network type stated,15,10.3
+  signed,9,6.2
+  unsigned,5,3.4
+  hybrid,1,0.7
+mergeCutHeight stated,28,19.3
+  0.25 (the value used in this study),15,10.3
+Both power and network type stated,12,8.3

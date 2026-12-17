@@ -1,0 +1,3 @@
+library(data.table); R <- fread("./results/truth/mechanism.csv"); setnames(R,sub("\\.(wt|V1)$","",names(R))); print(R[,.(all=.N,ok=sum(is.finite(J0)&is.finite(J_map)&is.finite(J_floor))),by=src])
+v <- c("rho_tom","J0","J_map","J_floor","ms","mu","mm","grey_s","grey_u","grey_m"); W <- R[is.finite(J0)&is.finite(J_map)&is.finite(J_floor),lapply(.SD,function(x) mean(as.numeric(x))),by=.(src,ds),.SDcols=v]; pw <- function(a,b) wilcox.test(a,b,paired=TRUE,exact=FALSE)$p.value
+print(W[,.(n=.N,rho=median(rho_tom),J0=median(J0),J_map=median(J_map),J_floor=median(J_floor),scale=median(J_map-J0),order=median(J_floor-J_map),cut=median(1-J_floor),p_scale=pw(J_map,J0),p_order=pw(J_floor,J_map)),by=src],digits=3); print(W[,lapply(.SD,median),by=src,.SDcols=v[5:10]],digits=3)

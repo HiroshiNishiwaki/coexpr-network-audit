@@ -1,0 +1,41 @@
+ranked_by,test,group,n_datasets,median_pct
+chip,4 other patients,survive,11,56.302521008403396
+chip,4 other patients,topk,11,59.0643274853801
+chip,4 other patients,base,11,39.484978540772495
+chip,4 other patients,drop,11,29.594594594594597
+chip,4 other patients,all,11,21.5460526315789
+chip,1 setting,survive,11,28.571428571428598
+chip,1 setting,topk,11,25.0
+chip,1 setting,base,11,19.565217391304298
+chip,1 setting,drop,11,20.253164556962
+chip,1 setting,all,11,22.8464419475655
+chip,2 patient,survive,11,24.468085106383
+chip,2 patient,topk,11,25.0
+chip,2 patient,base,11,19.2307692307692
+chip,2 patient,drop,11,15.1162790697674
+chip,2 patient,all,11,21.0858585858586
+chip,3 both,survive,9,34.0909090909091
+chip,3 both,topk,8,36.62207357859535
+chip,3 both,base,11,19.2307692307692
+chip,3 both,drop,11,15.036231884058
+chip,3 both,all,11,21.0858585858586
+perturb,4 other patients,survive,11,54.95495495495501
+perturb,4 other patients,topk,11,47.6190476190476
+perturb,4 other patients,base,11,35.199999999999996
+perturb,4 other patients,drop,11,19.405940594059402
+perturb,4 other patients,all,11,7.58258258258258
+perturb,1 setting,survive,11,13.3333333333333
+perturb,1 setting,topk,11,14.285714285714299
+perturb,1 setting,base,11,7.40740740740741
+perturb,1 setting,drop,11,4.76190476190476
+perturb,1 setting,all,11,5.61797752808989
+perturb,2 patient,survive,11,7.14285714285714
+perturb,2 patient,topk,10,12.3529411764706
+perturb,2 patient,base,11,7.69230769230769
+perturb,2 patient,drop,11,4.545454545454549
+perturb,2 patient,all,11,5.20446096654275
+perturb,3 both,survive,8,21.80555555555555
+perturb,3 both,topk,8,10.9375
+perturb,3 both,base,11,7.69230769230769
+perturb,3 both,drop,11,4.2635658914728705
+perturb,3 both,all,11,5.20446096654275

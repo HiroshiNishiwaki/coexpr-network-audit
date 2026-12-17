@@ -1,0 +1,30 @@
+﻿Source of variation,Alternative,Data sets,Mean ratio,"Change in net recovery, ChIP-seq","Change in net recovery, perturbation",Meets threshold
+Settings (3 levels),Leiden,11,0.756,3.0,10.6,yes
+Settings (3 levels),"Within-donor metacells, tree",11,0.997,-1.0,-3.1,no
+Settings (3 levels),"Within-donor metacells, Leiden",11,0.842,2.1,-1.3,no
+Settings (3 levels),"Within-donor, donor means removed, Leiden",11,0.955,-0.2,-5.6,no
+Settings (3 levels),"Within-donor, consensus, Leiden",11,0.884,0.9,-15.4,no
+Donor halves (3 splits),Leiden,11,0.921,2.5,3.0,no
+Donor halves (3 splits),"Within-donor metacells, tree",11,1.058,-0.2,-6.9,no
+Donor halves (3 splits),"Within-donor metacells, Leiden",11,0.983,0.4,-6.3,no
+Donor halves (3 splits),"Within-donor, donor means removed, Leiden",11,1.037,-0.5,-18.3,no
+Donor halves (3 splits),"Within-donor, consensus, Leiden",11,1.012,-0.6,-11.6,no
+Donor halves (3 splits),"Within-donor, Leiden, matched module number",11,0.979,0.8,-6.4,no
+75% of cells (2 draws),Leiden,11,1.327,4.0,8.7,no
+75% of cells (2 draws),"Within-donor metacells, tree",11,1.128,0.2,-6.6,no
+75% of cells (2 draws),"Within-donor metacells, Leiden",11,1.44,1.5,-9.0,no
+75% of cells (2 draws),"Within-donor, donor means removed, Leiden",11,1.46,0.1,-16.3,no
+75% of cells (2 draws),"Within-donor, consensus, Leiden",11,1.658,-0.3,-9.1,no
+75% of cells (2 draws),"Within-donor, Leiden, matched module number",11,1.136,0.3,-12.8,no
+50% of cells (2 draws),Leiden,11,1.029,2.0,-0.4,no
+50% of cells (2 draws),"Within-donor metacells, tree",11,1.215,-1.3,-10.7,no
+50% of cells (2 draws),"Within-donor metacells, Leiden",11,1.144,1.4,-14.3,no
+50% of cells (2 draws),"Within-donor, donor means removed, Leiden",11,1.294,-0.1,-13.5,no
+50% of cells (2 draws),"Within-donor, consensus, Leiden",11,1.276,-0.5,-19.2,no
+50% of cells (2 draws),"Within-donor, Leiden, matched module number",11,0.99,0.2,-8.3,no
+25% of cells (2 draws),Leiden,11,1.052,0.8,6.2,no
+25% of cells (2 draws),"Within-donor metacells, tree",7,1.094,-1.1,-15.2,no
+25% of cells (2 draws),"Within-donor metacells, Leiden",7,1.038,0.2,-0.8,no
+25% of cells (2 draws),"Within-donor, donor means removed, Leiden",7,1.173,-1.4,-10.3,no
+25% of cells (2 draws),"Within-donor, consensus, Leiden",7,1.063,-0.6,-2.3,no
+25% of cells (2 draws),"Within-donor, Leiden, matched module number",7,1.031,0.1,-11.2,no

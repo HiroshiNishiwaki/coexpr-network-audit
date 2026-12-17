@@ -1,0 +1,5 @@
+lib <- "./Rlib"; .libPaths(c(lib, .libPaths()))
+options(repos=c(CRAN="https://cloud.r-project.org"), Ncpus=8)
+if(!requireNamespace("BiocManager")) install.packages("BiocManager", lib=lib)
+BiocManager::install(c("WGCNA","impute","preprocessCore","GO.db","AnnotationDbi","glmnet","RSpectra","Rcpp","RcppArmadillo","survival","data.table","matrixStats","jsonlite","readxl"), lib=lib, update=FALSE, ask=FALSE)
+library(WGCNA); cat("WGCNA", as.character(packageVersion("WGCNA")), "\n"); cat("Bioc", as.character(BiocManager::version()), "\n")

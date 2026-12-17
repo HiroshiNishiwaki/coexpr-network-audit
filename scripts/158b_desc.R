@@ -1,0 +1,6 @@
+sink("results/sc_ext/stats_log.txt",split=FALSE); source("scripts/158_sc_ext_stats.R"); sink()
+cat(tail(readLines("results/sc_ext/stats_log.txt"),32),sep="\n")
+cat("\nno J:\n"); print(A[mode=="faq"&is.na(J),.(ds,ct,k)]); cat("\nexploratory\n")
+w2 <- merge(W,P[,.(i=.I,ds)],by="i"); print(w2[,.(d=mean(d_con-d_ora)),by=.(coll,ds)][,.(n=.N,up=sum(d>0),mean=mean(d),p=wilcox.test(d,exact=FALSE)$p.value),by=coll])
+y <- A[mode=="same"&k==25&is.finite(J)]; print(sp(y$Jhat2,y$J)); print(y[,.(n=.N,J=median(J),split=median(J_split),err=mean(abs(Jhat2-J)))])
+print(sp(D$J_split,D$Jhat2)); print(range(D$J)); z <- D[!(ds=="GSE136831"&ct=="Epithelial")]; print(sp(z$Jhat2,z$J)); print(D[,.(lt.5=sum(J<.5),split_ge.5=sum(J_split>=.5),n=.N)])

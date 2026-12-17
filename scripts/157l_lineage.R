@@ -1,0 +1,3 @@
+L <- readLines("scripts/157_sc_ext.R"); eval(parse(text=L[grep("^lineage <- ",L):(grep("^stopifnot\\(length\\(DD",L)-1)]))
+x <- list(GSE131907=c("T lymphocytes","Myeloid cells","Epithelial cells"),GSE176078=c("T-cells","Cancer Epithelial","Myeloid"),GSE125449=c("T cell","TEC","CAF"),GSE138852=c("oligo","astro","OPC"),GSE123813=c("CD8_mem_T_cells","CD4_T_cells","B_cells_1"),GSE136831=c("Myeloid","Lymphoid","Epithelial"),GSE135893=c("Macrophages","Ciliated","AT2"),GSE164378=c("Mono","CD4 T","CD8 T"),GSE178341=c("Epi","TNKILC","Myeloid"),GSE96583=c("CD4 T cells","CD14+ Monocytes","B cells"))
+for(n in names(x)) cat(n,paste(x[[n]],lineage(x[[n]]),sep="=",collapse=" | "),"\n")

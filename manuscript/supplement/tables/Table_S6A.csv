@@ -1,0 +1,34 @@
+﻿Environment,Used for,Software,Version
+"R, single-cell environment","Figs 1c,d and 2-6 (networks, scoring, statistics)",R,4.3.3
+"R, single-cell environment","Figs 1c,d and 2-6 (networks, scoring, statistics)",WGCNA,1.73
+"R, single-cell environment","Figs 1c,d and 2-6 (networks, scoring, statistics)",hdWGCNA,0.4.13
+"R, single-cell environment","Figs 1c,d and 2-6 (networks, scoring, statistics)",Seurat,5.3.0
+"R, single-cell environment","Figs 1c,d and 2-6 (networks, scoring, statistics)",dynamicTreeCut,1.63.1
+"R, single-cell environment","Figs 1c,d and 2-6 (networks, scoring, statistics)",fastcluster,1.3.0
+"R, single-cell environment","Figs 1c,d and 2-6 (networks, scoring, statistics)",igraph,2.1.4
+"R, single-cell environment","Figs 1c,d and 2-6 (networks, scoring, statistics)",leidenbase,0.1.32
+"R, single-cell environment","Figs 1c,d and 2-6 (networks, scoring, statistics)",ica,1.0.3
+"R, single-cell environment","Figs 1c,d and 2-6 (networks, scoring, statistics)",Matrix,1.7.5
+"R, single-cell environment","Figs 1c,d and 2-6 (networks, scoring, statistics)",data.table,1.18.2.1
+"R, system module",Re-analysis of four published studies (Fig. S3),R,4.4.0
+"R, system module",Re-analysis of four published studies (Fig. S3),WGCNA,1.74
+"Python, Hotspot","Hotspot, Hotspot + Harmony, Hotspot + Leiden",Python,3.12.4
+"Python, Hotspot","Hotspot, Hotspot + Harmony, Hotspot + Leiden",hotspotsc,1.1.3
+"Python, Hotspot","Hotspot, Hotspot + Harmony, Hotspot + Leiden",harmonypy,0.0.10
+"Python, Hotspot","Hotspot, Hotspot + Harmony, Hotspot + Leiden",leidenalg,0.12.0
+"Python, Hotspot","Hotspot, Hotspot + Harmony, Hotspot + Leiden",igraph,1.0.0
+"Python, Hotspot","Hotspot, Hotspot + Harmony, Hotspot + Leiden",scikit-learn,1.10.0
+"Python, Hotspot","Hotspot, Hotspot + Harmony, Hotspot + Leiden",numpy,2.2.6
+"Python, Hotspot","Hotspot, Hotspot + Harmony, Hotspot + Leiden",scipy,1.18.1
+"Python, Hotspot","Hotspot, Hotspot + Harmony, Hotspot + Leiden",anndata,0.13.5
+"Python, cNMF",cNMF,Python,3.12.4
+"Python, cNMF",cNMF,cnmf,1.7.1
+"Python, cNMF",cNMF,scanpy,1.12.6
+"Python, cNMF",cNMF,scikit-learn,1.10.0
+"Python, cNMF",cNMF,numpy,2.5.5
+"Python, cNMF",cNMF,scipy,1.18.1
+"Python, figures",Figures and tables,Python,3.12.4
+"Python, figures",Figures and tables,matplotlib,3.8.4
+"Python, figures",Figures and tables,numpy,1.26.4
+"Python, figures",Figures and tables,scipy,1.13.1
+"Python, figures",Figures and tables,openpyxl,3.1.2

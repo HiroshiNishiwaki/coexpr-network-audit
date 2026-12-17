@@ -1,0 +1,56 @@
+group,dataset,replicated_pct
+Survive all three settings,GSE123813,52.0
+Survive all three settings,GSE125449,26.6666666666667
+Survive all three settings,GSE131907,63.7426900584795
+Survive all three settings,GSE135893,47.8260869565217
+Survive all three settings,GSE136831,76.1111111111111
+Survive all three settings,GSE138852,37.5
+Survive all three settings,GSE164378,56.302521008403396
+Survive all three settings,GSE176078,61.603375527426195
+Survive all three settings,GSE178341,70.8695652173913
+Survive all three settings,GSE84133,53.8461538461538
+Survive all three settings,GSE96583,78.5185185185185
+"Same number, lowest P values",GSE123813,54.6666666666667
+"Same number, lowest P values",GSE125449,20.0
+"Same number, lowest P values",GSE131907,59.0643274853801
+"Same number, lowest P values",GSE135893,50.9316770186335
+"Same number, lowest P values",GSE136831,73.3333333333333
+"Same number, lowest P values",GSE138852,37.5
+"Same number, lowest P values",GSE164378,57.142857142857096
+"Same number, lowest P values",GSE176078,62.86919831223629
+"Same number, lowest P values",GSE178341,73.4782608695652
+"Same number, lowest P values",GSE84133,61.5384615384615
+"Same number, lowest P values",GSE96583,79.2592592592593
+"All top 20, one setting",GSE123813,36.6412213740458
+"All top 20, one setting",GSE125449,25.974025974026
+"All top 20, one setting",GSE131907,44.4444444444444
+"All top 20, one setting",GSE135893,38.3259911894273
+"All top 20, one setting",GSE136831,55.612244897959194
+"All top 20, one setting",GSE138852,26.271186440678
+"All top 20, one setting",GSE164378,39.484978540772495
+"All top 20, one setting",GSE176078,52.0255863539446
+"All top 20, one setting",GSE178341,55.863539445628994
+"All top 20, one setting",GSE84133,32.758620689655196
+"All top 20, one setting",GSE96583,54.22222222222221
+Lost in at least one setting,GSE123813,27.3458445040215
+Lost in at least one setting,GSE125449,23.8095238095238
+Lost in at least one setting,GSE131907,31.777108433734902
+Lost in at least one setting,GSE135893,28.978978978978997
+Lost in at least one setting,GSE136831,33.8530066815145
+Lost in at least one setting,GSE138852,23.608017817371902
+Lost in at least one setting,GSE164378,29.871794871794897
+Lost in at least one setting,GSE176078,32.684824902723705
+Lost in at least one setting,GSE178341,31.4814814814815
+Lost in at least one setting,GSE84133,20.3125
+Lost in at least one setting,GSE96583,29.594594594594597
+Chance: all factors tested,GSE123813,21.5460526315789
+Chance: all factors tested,GSE125449,20.9239130434783
+Chance: all factors tested,GSE131907,21.7472118959108
+Chance: all factors tested,GSE135893,21.214953271028
+Chance: all factors tested,GSE136831,23.7864077669903
+Chance: all factors tested,GSE138852,22.2641509433962
+Chance: all factors tested,GSE164378,21.5341959334566
+Chance: all factors tested,GSE176078,21.7936802973978
+Chance: all factors tested,GSE178341,21.5533088235294
+Chance: all factors tested,GSE84133,21.3235294117647
+Chance: all factors tested,GSE96583,20.4918032786885

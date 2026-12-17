@@ -1,0 +1,6 @@
+# Export each cell type with the SAME donor splits as 182. arg: file index
+D <- readLines("./scripts/182_sc_final.R"); setwd("."); suppressMessages({library(data.table);library(Matrix)}); SD0 <- 20261216L
+e <- function(p,q=NULL){ a <- grep(p,D)[1]; eval(parse(text=D[if(is.null(q)) a else a:(grep(q,D)[1]-1)]),envir=globalenv()) }; e("^B0 <- "); e("^zc <- "); e("^donor <- ","^norm <- ")
+k <- as.integer(commandArgs(TRUE)[1]); z <- readRDS(FF[k]); M <- z$M; lab <- z$lab; ds <- sub("\\.rds$","",basename(FF[k])); dr <- donor(ds,colnames(M)); dn <- paste0("d",as.integer(factor(dr))); e("^set.seed\\(SD0\\); ix <- ")
+for(ct in unique(unname(lab))){ u <- paste0(ds,"_",gsub("[^A-Za-z0-9]","_",ct)); f <- sprintf("%sfin_%s.rds",B0,u); if(!file.exists(f)) next; gn <- readRDS(f)$gn; i <- which(lab==ct); o <- sprintf("%shs/%s/",B0,u); dir.create(o,FALSE,TRUE)
+ m <- M[,i]; writeMM(m,paste0(o,"m.mtx")); writeLines(rownames(m),paste0(o,"genes.txt")); writeLines(intersect(gn,rownames(m)),paste0(o,"use.txt")); fwrite(cbind(data.table(donor=dr[i]),as.data.table(lapply(ix[c("full",paste0("D",rep(1:3,each=2),c("a","b")))],function(v) as.integer(v[i])))),paste0(o,"split.csv")); writeLines(c(ds,ct),paste0(o,"id.txt")); cat("export",u,ncol(m),"use",length(intersect(gn,rownames(m))),"of",length(gn),"\n") }

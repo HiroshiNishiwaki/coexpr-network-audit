@@ -1,0 +1,5 @@
+# Calls the frozen c4_score.R on C01-C20 only, then bootstrap and leave-one-out (as in e5_line.R)
+s <- readLines("./exploratory/confirm/scripts/c4_score.R"); i <- grep("U <- list.dirs(",s,fixed=TRUE); stopifnot(length(i)==1)
+eval(parse(text=c(s[1:(i-1)],sub("; O <- ","; U <- U[sub(\"_.*\",\"\",basename(U))%in%sprintf(\"C%02d\",1:20)]; O <- ",s[i],fixed=TRUE),s[(i+1):length(s)]))); stopifnot(length(unique(sub("_.*","",basename(U))))==20)
+e <- gsub('"hs","hsL","hsH","cnmf"','"hs","hsH"',gsub("exploratory/results/","exploratory/confirm/results/",readLines("exploratory/scripts/e5_line.R"),fixed=TRUE),fixed=TRUE); eval(parse(text=e))
+x <- fread("exploratory/confirm/results/by_dataset.csv"); h <- merge(x[test=="hsH"&me=="hsH"],x[test=="hs"&me=="hs"],by=c("truth","ds"),suffixes=c("",".h")); cat("== hsH vs hs (secondary) ==\n"); print(h[,.(n=.N,d_top20=median(top20-top20.h),p=suppressWarnings(wilcox.test(top20-top20.h)$p.value),d_net=median(net-net.h),p_net=suppressWarnings(wilcox.test(net-net.h)$p.value)),by=truth]); cat("CONFIRMDONE\n")

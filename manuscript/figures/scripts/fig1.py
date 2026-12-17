@@ -1,0 +1,30 @@
+import csv, numpy as np; from figstyle import *; from matplotlib.patches import FancyBboxPatch
+W=lambda n,h,r:(lambda f:(csv.writer(f).writerow(h),csv.writer(f).writerows(r),f.close()))(open(f"{SRC}/{n}","w",newline="")); R=lambda n:list(csv.DictReader(open(f"{SRC}/{n}")))
+A=[("Open-access WGCNA articles, 2015–2025",8497),("Automated extractor: type stated",307),("Automated extractor: no type found",8190),("Sampled and read (single AI reader): type found group",60),("Sampled and read (single AI reader): no type found group",120)]
+W("fig1a.csv",["step","articles"],A)
+B=[("2015–18",293,22.8,16.5,29.5,30.5,23.7,36.7),("2019–21",1750,12.2,9.1,15.3,13.1,10.0,16.3),("2022–25",6454,8.1,6.0,10.4,10.7,8.2,12.9)]
+W("fig1b.csv",["period","articles","reported_pct_strict","strict_low","strict_high","reported_pct_broad","broad_low","broad_high"],B)
+H=125*MM; fig=plt.figure(figsize=(FULL,H))
+# a
+a=fig.add_axes([.02,.57,.42,.36]); a.set(xlim=(0,100),ylim=(0,100)); a.axis("off"); panel(fig,.01,.95,"a","Literature audit")
+def box(x,y,w,h,t,fc=FILL,b=None): a.add_patch(FancyBboxPatch((x,y),w,h,boxstyle="round,pad=0,rounding_size=2",fc=fc,ec="none")); a.text(x+w/2,y+h/2+(4.5 if b else 0),t,ha="center",va="center",fontsize=6.5); b and a.text(x+w/2,y+h/2-4.5,b,ha="center",va="center",fontsize=8,fontweight="bold")
+def arr(x0,y0,x1,y1): a.annotate("",(x1,y1),(x0,y0),arrowprops=dict(arrowstyle="-|>",lw=.7,color=INK2,mutation_scale=6,shrinkA=0,shrinkB=0))
+box(18,78,64,22,"Open-access WGCNA articles, 2015–2025","#E6F0F7","8,497"); box(2,44,45,22,"Software: type found",b="307"); box(53,44,45,22,"Software: no type found",b="8,190"); arr(38,78,25,67); arr(62,78,75,67)
+box(2,16,45,18,"60 sampled and read"); box(53,16,45,18,"120 sampled and read"); arr(24.5,44,24.5,35); arr(75.5,44,75.5,35); a.text(50,5,"Corrected estimate: ~90% do not state the network type",ha="center",va="center",fontsize=7,fontweight="bold")
+# b
+b=fig.add_axes([.55,.60,.42,.31]); panel(fig,.49,.95,"b","Articles stating the network type"); x=np.arange(3); y=np.array([r[2] for r in B]); lo=y-[r[3] for r in B]; hi=np.array([r[4] for r in B])-y
+grid(b); b.errorbar(x,y,yerr=[lo,hi],fmt="none",ecolor=INK2,elinewidth=1,capsize=0); b.plot(x,y,"-",color=INK2,lw=1.2,zorder=2); b.plot(x,y,"o",color=INK,ms=6,mec="white",mew=1,zorder=3)
+for i in x: b.text(i+.07,y[i]+.6,f"{y[i]:.1f}%",ha="left",va="bottom",fontsize=7)
+b.set(xlim=(-.4,2.5),ylim=(0,32),ylabel="Articles (%)",yticks=[0,10,20,30]); b.set_xticks(x,[f"{r[0]}\nn = {r[1]:,}" for r in B])
+# c
+c=fig.add_axes([.075,.115,.37,.33]); panel(fig,.01,.485,"c","Factors replaced by switching signed to unsigned"); P=R("fig1c_points.csv"); S={(r["source"],r["benchmark"]):r for r in R("fig1c_summary.csv")}; rng=np.random.default_rng(1); grid(c); tl=[]
+for i,(s,t) in enumerate([("bulk","chip"),("bulk","perturb"),("sc","chip"),("sc","perturb")]):
+    i=i+(.35 if s=="sc" else 0); v=[float(r["turnover"]) for r in P if r["source"]==s and r["benchmark"]==t and r["turnover"] not in("","NA","NaN")]; col=BULK if s=="bulk" else SC; q=S[s,t]; m,l,h=[100*float(q[k]) for k in("median","ci_low","ci_high")]; assert len(v)==int(q["n"])
+    c.plot(i-.14+rng.uniform(-.13,.13,len(v)),[100*u for u in v],"o",ms=3,color=col,alpha=.45,mew=0); c.plot([i+.2]*2,[l,h],color=INK,lw=1); c.plot(i+.2,m,"D",ms=4.5,color=INK,mec="white",mew=.8); c.text(i+.29,m,f"{m:.0f}%",va="center",fontsize=7); tl.append((i,f"{'ChIP-seq' if t=='chip' else 'Perturbation'}\nn = {len(v)}"+(" of 10" if s=="sc" else " of 49")))
+c.set(xlim=(-.45,3.95),ylim=(0,103),ylabel="Transcription factors replaced (%)",yticks=[0,25,50,75,100]); c.set_xticks([t[0] for t in tl],[t[1] for t in tl]); c.text(.5,-.265,"Bulk",transform=c.get_xaxis_transform(),ha="center",fontsize=7,fontweight="bold"); c.text(2.85,-.265,"Single-cell (reference)",transform=c.get_xaxis_transform(),ha="center",fontsize=7,fontweight="bold")
+# d
+d=fig.add_axes([.645,.115,.325,.33]); panel(fig,.49,.485,"d","Example: the ESR1 module in one breast cancer cohort"); D=R("fig1d.csv"); pos=[0,1,2,3.5,4.5,5.5]; grid(d,"x"); mx=max(int(r["ESR1_module_size"]) for r in D)
+for p,r in zip(pos,D):
+    n=int(r["ESR1_module_size"]); d.barh(p,n,height=.62,color=BULK); d.text(n+mx*.02,p,f"{n}" if n else "ESR1 in no module",va="center",fontsize=6.5)
+d.set(ylim=(6.1,-.6),xlim=(0,mx*1.18),xlabel="Genes in the module containing ESR1"); d.set_yticks(pos,[f"{r['type'].capitalize()}, β = {r['power']}" for r in D]); d.tick_params(axis="y",length=0); d.spines["left"].set_color(INK2)
+save(fig,"Fig1")

@@ -1,0 +1,7 @@
+data,method,usable_splits,splits_default_usable,celltypes_scored,celltypes_possible
+Development,Hotspot,148,155,52,54
+Development,Hotspot + Leiden,153,155,53,54
+Development,Hotspot + Harmony,145,155,51,54
+Development,cNMF,155,155,54,54
+Independent,Hotspot,174,174,58,58
+Independent,Hotspot + Harmony,173,174,58,58

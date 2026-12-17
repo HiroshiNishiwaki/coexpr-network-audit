@@ -1,0 +1,16 @@
+# large or local material not distributed
+data/
+Rlib/
+logs/
+scratch/
+*.rds
+*.h5ad
+*.h5
+*.loom
+**/out/
+**/logs/
+__pycache__/
+*.pyc
+.Rhistory
+.RData
+.DS_Store

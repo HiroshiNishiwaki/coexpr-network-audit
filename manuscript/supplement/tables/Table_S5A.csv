@@ -1,0 +1,15 @@
+﻿Step,Data sets removed,Data sets left
+Public index,,2308
+Not human,660,1648
+Not all primary data,689,959
+Not whole cells,624,335
+Not tissue,34,301
+Not 10x chemistry,48,253
+Integrated from several studies,6,247
+Fetal,30,217
+No DOI,2,215
+Study already used,2,213
+Donors not 8-100,111,102
+Cell number outside the range,32,70
+File larger than 4 GB,2,68
+"One per study, at most two per tissue",24,44
