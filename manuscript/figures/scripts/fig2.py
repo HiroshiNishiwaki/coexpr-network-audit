@@ -22,9 +22,14 @@ w=15.5; xs=[11+i*18.3 for i in range(5)]
 for i,(t,u) in enumerate(S):
     a.add_patch(FancyBboxPatch((xs[i],66),w,30,boxstyle="round,pad=0,rounding_size=1.2",fc="#E6F0F7" if i==1 else FILL,ec="none",mutation_aspect=4)); a.text(xs[i]+w/2,87,t,ha="center",va="center",fontsize=7,fontweight="bold"); a.text(xs[i]+w/2,74,u,ha="center",va="center",fontsize=6.5)
     if i: a.annotate("",(xs[i]-.2,81),(xs[i-1]+w+.2,81),arrowprops=dict(arrowstyle="-|>",lw=.7,color=INK2,mutation_scale=6,shrinkA=0,shrinkB=0))
-for y,t,c in((42,"Changing β",["","Values rescaled,\norder unchanged","Order almost\nunchanged","Heights shift,\norder partly changes","A fixed height falls at\na different place"]),(12,"Switching type",["","Order changes: negative\ncorrelations move up","Order changes","Order changes\nstrongly","Different modules"])):
-    a.axhline(y+15,color=GRID,lw=.5); a.text(0,y,t,va="center",fontsize=7,fontweight="bold")
-    for i,s in enumerate(c): a.text(xs[i]+w/2,y,s,ha="center",va="center",fontsize=6.5,linespacing=1.25)
+ST={"g":("#DDF0E4","#1B6E3A"),"y":("#FCEBC7","#7A5200"),"r":("#F8D9D6","#9E2A1C"),"n":("#ECECEC","#595959")}
+ROWS=((44,"Changing β",[("g","Order kept","values rescaled only"),("g","Order kept","ρ = 0.996, 0.98"),("y","Partly shifted","heights ρ = 0.87, 0.84"),("r","Cut shifts","fixed height: ARI 0.58, 0.39")]),
+      (13,"Switching type",[("r","Reordered","negative correlations\nmove up"),("n","Not measured","expected to reorder"),("r","Reordered","heights ρ = 0.46, 0.32"),("r","Different modules","ARI 0.41, 0.42")]))
+for y,t,c in ROWS:
+    a.axhline(y+16,color=GRID,lw=.5); a.text(0,y,t,va="center",fontsize=7,fontweight="bold")
+    for i,(k,lab,sub) in enumerate(c,start=1):
+        fc,tc=ST[k]; a.add_patch(FancyBboxPatch((xs[i]+1,y+1.5),w-2,9,boxstyle="round,pad=0,rounding_size=1",fc=fc,ec="none",mutation_aspect=4))
+        a.text(xs[i]+w/2,y+6,lab,ha="center",va="center",fontsize=6.8,fontweight="bold",color=tc); a.text(xs[i]+w/2,y-5,sub,ha="center",va="center",fontsize=6,color=INK2,linespacing=1.1)
 Y1,Y2,HT=.405,.07,.225
 # b
 b=fig.add_axes([.075,Y1,.53,HT]); panel(fig,.01,Y1+HT+.025,"b","Module agreement after changing β, by way of cutting the tree"); base(b,3,["WGCNA default\n(fixed height)","WGCNA tree,\ncut into 30 groups","β cannot reorder tree,\nfixed height"],"Agreement (adjusted Rand index)")
@@ -43,7 +48,7 @@ d.plot([-.42,-.28],[.2,.2],color=INK2,lw=1.1,ls=(0,(2,1.2))); d.text(-.25,.2,"Av
 e=fig.add_axes([.69,Y2,.295,HT]); panel(fig,.625,Y2+HT+.025,"e","Leiden clustering, changing β"); base(e,2,["β in edge\nweights","Graph built\nfrom TOM"],"Agreement (adjusted Rand index)")
 for i,(n,t) in enumerate([("Leiden, fixed neighbour graph, beta in edge weights","L_beta"),("Leiden, neighbour graph built from TOM","L_tom")]): pair(e,"e",n,i,ARI,"beta",t,"leiden","leiden")
 # shared key
-K=fig.add_axes([.5,.945,.49,.035]); K.set(xlim=(0,100),ylim=(0,1)); K.axis("off")
+K=fig.add_axes([.25,.674,.5,.03]); K.set(xlim=(0,100),ylim=(0,1)); K.axis("off")
 for x,s,t in((22,"bulk","Bulk (n = 51 cohorts)"),(62,"sc","Single-cell (n = 11 data sets)")): K.plot(x,.5,"o",ms=4,color=BULK if s=="bulk" else SC,mew=0); K.text(x+2,.5,t,va="center",fontsize=6.5)
 def W(n,h,r):
     with open(f"{SRC}/{n}","w",newline="") as f: o=csv.writer(f); o.writerow(h); o.writerows(r)
