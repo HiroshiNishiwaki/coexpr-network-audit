@@ -35,7 +35,7 @@ Y1,Y2,HT=.405,.07,.225
 b=fig.add_axes([.075,Y1,.53,HT]); panel(fig,.01,Y1+HT+.025,"b","Module agreement after changing β, by way of cutting the tree"); base(b,3,["WGCNA default\n(fixed height)","WGCNA tree,\ncut into 30 groups","β cannot reorder tree,\nfixed height"],"Agreement (adjusted Rand index)")
 for i,(n,k) in enumerate([("TOM, average linkage, fixed height (WGCNA default)",("beta","TOM","average","dyn")),("TOM, average linkage, 30 groups",("beta","TOM","average","k30")),("No TOM, complete linkage, fixed height",("beta","none","complete","dyn"))]): pair(b,"b",n,i,ARI,*k)
 # c
-c=fig.add_axes([.69,Y1,.295,HT]); panel(fig,.625,Y1+HT+.025,"c","Order of tree heights kept"); base(c,2,["Changing β","Switching type"],"Rank correlation of tree heights")
+c=fig.add_axes([.69,Y1,.295,HT]); panel(fig,.625,Y1+HT+.025,"c","Order of tree heights: β versus type"); base(c,2,["Changing β","Switching type"],"Rank correlation of tree heights")
 for i,(n,w_) in enumerate([("Changing beta","beta"),("Switching type","type")]): pair(c,"c",n,i,COPH,w_,"TOM","average","dyn")
 # d
 d=fig.add_axes([.075,Y2,.53,HT]); panel(fig,.01,Y2+HT+.025,"d","A prediction that failed: complete linkage, changing β"); base(d,3,["Order of\nTOM values","Order of\ntree heights","Modules\n(fixed height)"],"Rank correlation or\nadjusted Rand index")
