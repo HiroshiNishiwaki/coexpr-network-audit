@@ -49,15 +49,15 @@ S["S8"]=("Supplementary Table 8 | Data sets and their roles.",["All data are pub
 K={r["alternative"].rstrip("*"):r for r in rd("manuscript/figures/source_data/fig4c_summary.csv")}; LD="Leiden on a graph of the 20 most correlated neighbours, positive correlations as weights"
 W="Pooled metacells, signed network, powers 7/9/11, Dynamic Tree Cut at fixed height 0.995, mergeCutHeight 0.25"; D3="donor halves, 3 splits"; D2="donor halves, 2 splits"
 DEF=[ # order, stage, label in Fig. 4c, code, rows, ratio columns, definition, settings
-(1,"Round 1","Leiden","leiden",None,"Tree replaced by community detection",LD+"; resolutions 0.75/1/1.5. Repeated in the final comparison, which supplies the value in Fig. 4c"),
-(1,"Round 1","Majority of three β values, tree","voteW",R1,"Keep factors significant in at least 2 of 3 settings","Powers 7/9/11. Applies to the list of factors, so only the ratio for significant factors exists"),
-(1,"Round 1","Majority of three resolutions, Leiden","voteL",R1,"As above, with Leiden","Resolutions 0.75/1/1.5. Only the ratio for significant factors exists"),
-(1,"Round 1","Consensus of resampled networks, tree","ensW",R1,"Ten networks from 80% of metacells; genes joined by how often they share a module","Average linkage on co-membership frequency, cut at 0.5"),
-(1,"Round 1","Consensus of resampled networks, Leiden","ensL",R1,"As above, with Leiden on the frequency graph","Same resamples"),
-(1,"Round 1","Rank correlation, Leiden","rankL",R1,"Spearman instead of Pearson correlation","Leiden, resolutions 0.75/1/1.5"),
-(1,"Round 1","Leiden, most reproducible resolution","stabL",R1,"Resolution chosen by agreement between resamples","Chosen separately in each network"),
-(1,"Round 1","Non-overlapping metacells, tree","disjW",R1,"Sums of about 20 cells, no cell used twice","Tree as in the default"),
-(1,"Round 1","Non-overlapping metacells, Leiden","disjL",R1,"As above, with Leiden","Resolutions 0.75/1/1.5"),
+(1,"First round","Leiden","leiden",None,"Tree replaced by community detection",LD+"; resolutions 0.75/1/1.5. Repeated in the final comparison, which supplies the value in Fig. 4c"),
+(1,"First round","Majority of three β values, tree","voteW",R1,"Keep factors significant in at least 2 of 3 settings","Powers 7/9/11. Applies to the list of factors, so only the ratio for significant factors exists"),
+(1,"First round","Majority of three resolutions, Leiden","voteL",R1,"As above, with Leiden","Resolutions 0.75/1/1.5. Only the ratio for significant factors exists"),
+(1,"First round","Consensus of resampled networks, tree","ensW",R1,"Ten networks from 80% of metacells; genes joined by how often they share a module","Average linkage on co-membership frequency, cut at 0.5"),
+(1,"First round","Consensus of resampled networks, Leiden","ensL",R1,"As above, with Leiden on the frequency graph","Same resamples"),
+(1,"First round","Rank correlation, Leiden","rankL",R1,"Spearman instead of Pearson correlation","Leiden, resolutions 0.75/1/1.5"),
+(1,"First round","Leiden, most reproducible resolution","stabL",R1,"Resolution chosen by agreement between resamples","Chosen separately in each network"),
+(1,"First round","Non-overlapping metacells, tree","disjW",R1,"Sums of about 20 cells, no cell used twice","Tree as in the default"),
+(1,"First round","Non-overlapping metacells, Leiden","disjL",R1,"As above, with Leiden","Resolutions 0.75/1/1.5"),
 (2,"Final comparison","Within-donor metacells, tree","donW",RF,"Metacells built inside each donor","Donors with at least 50 cells, k = 25, at most 10 shared cells"),
 (2,"Final comparison","Within-donor metacells, Leiden","donL",RF,"As above, with Leiden. Named beforehand as the main candidate","Resolutions 0.75/1/1.5"),
 (2,"Final comparison","Within-donor, donor means removed, Leiden","donC",RF,"As above, after subtracting each donor's mean","Resolutions 0.75/1/1.5"),
@@ -87,7 +87,7 @@ S["S4"]=("Supplementary Table 4 | All 19 alternatives tested in single-cell data
   ("B. Final comparison, all sources of variation",["Source of variation","Alternative","Data sets","Mean ratio","Change in net recovery, ChIP-seq","Change in net recovery, perturbation","Meets threshold"],ax)])
 # ---- Table 4
 miss=[r for r in T4.USED if r[6].lower().startswith("prediction wrong") or "note on complete linkage wrong" in r[6]]; nu=len({r[0] for r in T4.USED}); assert nu==22 and len(T4.UNUSED)==26
-S["S2"]=("Supplementary Table 2 | Records written before calculation, their outcomes and wrong predictions.",[f"Forty-eight records were written between 15 and 17 December 2026: {nu} support this paper (Part A) and {len(T4.UNUSED)} belong to other questions of the same project and are not used in it (Part B). All are listed so that readers can see what was tried.","Each criterion was written to a local file before the calculation it governs. The files were not deposited in a public registry, so their dates cannot be verified independently. Checksums of programs, data order and rule were stored only for record A12.","Records were amended when problems were found; amendments are marked in the files. Several records use the same data, so the tests are not independent."],
+S["S2"]=("Supplementary Table 2 | Records written before calculation, their outcomes and wrong predictions.",[f"Forty-eight records were written between 15 and 17 December 2026: {nu} support this paper (Part A) and {len(T4.UNUSED)} belong to other questions of the same project and are not used in it (Part B). All are listed so that readers can see what was tried.","P values in Part B are those reported in each record; they were not recomputed for this paper.","Each criterion was written to a local file before the calculation it governs. The files were not deposited in a public registry, so their dates cannot be verified independently. Checksums of programs, data order and rule were stored only for record A12.","Records were amended when problems were found; amendments are marked in the files. Several records use the same data, so the tests are not independent."],
  [("A. Records used in this paper",["Record","File","Question","Criterion fixed beforehand","Prediction written beforehand","Outcome","Verdict","Where used"],[[a,f+("_計算前" if a not in("A10","A11","A20","A21","A22") else "")+".md",*[x or "None" for x in rest]] for a,f,*rest in T4.USED]),
   ("B. Records not used in this paper",["Record","File","Question","Outcome","Verdict","Wrong prediction"],[[a,f+"_計算前.md",q_,o,v,w or "None recorded"] for a,f,q_,o,v,w in T4.UNUSED]),
   ("C. Wrong predictions in one place",["Record","Question","Used in this paper","What was expected","What was found"],[[r[0],r[2],"yes",r[4],r[5]] for r in miss]+[[r[0],r[2],"no",T4.EXPECT[r[0]],r[3]] for r in T4.UNUSED if r[5]])])
@@ -111,7 +111,8 @@ S["S9"]=("Supplementary Table 9 | Computing environments.",["Versions were read 
   ("R, system module","Re-analysis of four published studies (Fig. S3)",[("R","4.4.0"),("WGCNA","1.74")]),
   ("Python, Hotspot","Hotspot, Hotspot + Harmony, Hotspot + Leiden",[("Python","3.12.4"),("hotspotsc","1.1.3"),("harmonypy","0.0.10"),("leidenalg","0.12.0"),("igraph","1.0.0"),("scikit-learn","1.10.0"),("numpy","2.2.6"),("scipy","1.18.1"),("anndata","0.13.5")]),
   ("Python, cNMF","cNMF",[("Python","3.12.4"),("cnmf","1.7.1"),("scanpy","1.12.6"),("scikit-learn","1.10.0"),("numpy","2.5.5"),("scipy","1.18.1")]),
-  ("Python, figures","Figures and tables",[("Python",sys.version.split()[0])]+[(m,__import__(m).__version__) for m in("matplotlib","numpy","scipy","openpyxl")])] for s,v in L_]),
+  ("Python, figures","Figures and the planning script",[("Python","3.12.4"),("matplotlib","3.11.2"),("numpy","2.2.6"),("scipy","1.18.1")]),
+  ("Python, tables","Supplementary tables",[("Python",sys.version.split()[0]),("openpyxl",__import__("openpyxl").__version__)])] for s,v in L_]),
   ("B. Benchmarks",["Benchmark","File","Gene sets","Use"],[["ChIP-seq (main)","ENCODE and ChEA Consensus TFs from ChIP-X",104,"94 transcription factors (10 have two sets). Sets with 10-1,000 genes among the 2,000 analysed"],["Perturbation (secondary)","TF Perturbations Followed by Expression",952,"Human experiments only; up- and down-regulated genes are separate sets"]])])
 # ---- Table 1, part D: blinded human re-reading (判定基準_監査の人間ブラインド読み直し)
 _TY={int(r["idx"]):r for r in TY}; _K={r["blind_id"]:int(r["idx"]) for r in rd("release/blind_key_DO_NOT_OPEN.csv")}; _H={r["blind_id"]:r["answer"] for r in rd("results/pmc_trend/blind/answers.csv")}

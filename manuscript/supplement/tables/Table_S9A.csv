@@ -27,8 +27,9 @@
 "Python, cNMF",cNMF,scikit-learn,1.10.0
 "Python, cNMF",cNMF,numpy,2.5.5
 "Python, cNMF",cNMF,scipy,1.18.1
-"Python, figures",Figures and tables,Python,3.12.4
-"Python, figures",Figures and tables,matplotlib,3.8.4
-"Python, figures",Figures and tables,numpy,1.26.4
-"Python, figures",Figures and tables,scipy,1.13.1
-"Python, figures",Figures and tables,openpyxl,3.1.2
+"Python, figures",Figures and the planning script,Python,3.12.4
+"Python, figures",Figures and the planning script,matplotlib,3.11.2
+"Python, figures",Figures and the planning script,numpy,2.2.6
+"Python, figures",Figures and the planning script,scipy,1.18.1
+"Python, tables",Supplementary tables,Python,3.12.4
+"Python, tables",Supplementary tables,openpyxl,3.1.2
