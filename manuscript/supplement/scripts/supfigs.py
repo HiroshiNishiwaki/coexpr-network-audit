@@ -94,7 +94,7 @@ def s5():
             V={(m,q):{r["ds"]:100*fl(r[q]) for r in R if r["me"]==m and r["truth"]=="chip"} for m,_,_ in ms for q in kk}
             for i,q in enumerate(kk):
                 for h,(m,l,c) in enumerate(ms):
-                    v=fin(V[m,q].values()); x=i+(h-1)*.25; strip(a,x,v,c,False,2.2,seed=h,w=.06); a.plot([x-.1,x+.1],[M(v)]*2,color=INK,lw=1.6,zorder=4); o=[(V["single",q][d],V[m,q][d]) for d in V[m,q] if math.isfinite(V[m,q][d]) and math.isfinite(V["single",q].get(d,math.nan))]; w=math.nan if m=="single" else wilcoxon([s-e for s,e in o],zero_method="wilcox",correction=True,method="approx").pvalue; rows.append([nm,q,m,len(v),M(v),w])
+                    v=fin(V[m,q].values()); x=i+(h-1)*.25; strip(a,x,v,c,False,2.2,seed=h,w=.06); a.plot([x-.1,x+.1],[M(v)]*2,color=INK,lw=1.6,zorder=4); o=[(V["single",q][d],V[m,q][d]) for d in V[m,q] if math.isfinite(V[m,q][d]) and math.isfinite(V["single",q].get(d,math.nan))]; w=math.nan if m=="single" else wilcoxon([s-e for s,e in o],zero_method="wilcox",correction=True).pvalue; rows.append([nm,q,m,len(v),M(v),w])
             a.set(ylim=(0,100),xticks=range(len(kk)),xlim=(-.5,len(kk)-.5),ylabel="Turnover, sample halves (%)" if k==0 else ""); a.set_xticklabels([f"Top {q[1:3]}" for q in kk])
         a=ax_(f,.655,.6-.47*j,.33,.3); panel(f,.6,.94-.47*j,"cf"[j],f"{nm}: factors found in both halves"); 
         for h,(m,l,c) in enumerate(ms): v=[fl(r["common"]) for r in R if r["me"]==m and r["truth"]=="chip"]; strip(a,h,v,c,False,2.6,seed=h); a.plot([h-.25,h+.25],[M(v)]*2,color=INK,lw=1.6,zorder=4); rows.append([nm,"common",m,len(fin(v)),M(v),""])

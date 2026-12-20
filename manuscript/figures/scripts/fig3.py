@@ -6,7 +6,7 @@ def pairs(w,t,m):
 rng=np.random.default_rng(20261216); pts={p:[] for p in "bcd"}; summ=[]
 P=lambda p: f"P = {p:.3f}" if p<.1 else f"P = {p:.2f}"
 def stat(p,w,t,m,label):
-    q=pairs(w,t,m); s=np.array([x[1] for x in q]); l=np.array([x[2] for x in q]); d=l-s; b=np.percentile(np.median(rng.choice(d,(10000,len(d))),axis=1),[2.5,97.5]); pv=wilcoxon(d,correction=True,method="approx").pvalue
+    q=pairs(w,t,m); s=np.array([x[1] for x in q]); l=np.array([x[2] for x in q]); d=l-s; b=np.percentile(np.median(rng.choice(d,(10000,len(d))),axis=1),[2.5,97.5]); pv=wilcoxon(d,correction=True).pvalue
     pts[p]+=[[label,*x,x[2]-x[1]] for x in q]; summ.append([p,label,len(d),np.median(s),np.median(l),np.median(d),*b,pv,int((d>0).sum()),int((d<0).sum())]); return s,l,d,b,pv
 H=128*MM; fig=plt.figure(figsize=(FULL,H))
 a=fig.add_axes([.02,.56,.45,.37]); a.set(xlim=(0,100),ylim=(0,100)); a.axis("off"); panel(fig,.01,.95,"a","Study design")
