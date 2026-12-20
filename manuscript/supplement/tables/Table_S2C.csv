@@ -1,21 +1,13 @@
-﻿Tissue,Samples,Used with ChIP-seq benchmark
-Artery - Tibial,663,yes
-Thyroid,653,yes
-Nerve - Tibial,619,yes
-Skin - Not Sun Exposed (Suprapubic),604,yes
-Lung,578,yes
-Esophagus - Mucosa,555,yes
-Adipose - Visceral (Omentum),541,yes
-Esophagus - Muscularis,515,yes
-Breast - Mammary Tissue,459,yes
-Heart - Left Ventricle,432,yes
-Artery - Aorta,432,yes
-Heart - Atrial Appendage,429,yes
-Colon - Transverse,406,yes
-Esophagus - Gastroesophageal Junction,375,yes
-Colon - Sigmoid,373,yes
-Testis,361,no
-Stomach,359,yes
-Pancreas,328,yes
-Pituitary,283,yes
-Adrenal Gland,258,yes
+﻿Record,Question,Used in this paper,What was expected,What was found
+A2,"Reporting of network type, 2015-2025",yes,Flat over ten years,"Reporting fell. The first estimate (96.4% unreported) was withdrawn after a validation step added later showed that the extractor found only 37-42% of reported types. Corrected rates: 22.8%, 12.2% and 8.1% by period"
+A3,Re-analysis of four published data sets with the authors' settings,yes,Study D has the highest J,"J = 0.535, 0.574, 0.595, 0.583: all 'mixed'. Study C was highest. Top-5 term counts were added afterwards. The source pool was corrected from 9 to 7 articles (two stated only the TOM type); the four studies analysed are unchanged"
+A6,Mechanism P4: fixed height versus 30 groups,yes,Rises; complete linkage may also help in bulk,"30 groups: 0.58 to 0.77 (bulk), 0.39 to 0.59 (single-cell), as predicted. Complete linkage: 0.58 to 0.46 and 0.39 to 0.13"
+A6,Variance components: donors versus cells,yes,Differences between donors dominate,"Donor share 4%, 17% and 30% at 100, 500 and 1,000 cells per donor in the record (29% at 1,000 when computed as in Fig. 6b)"
+A20,"Exploratory, post hoc: why Hotspot and cNMF gain perturbation but not ChIP-seq recovery",yes,H1 and H2 as stated,"Fewer genes in modules (445-813 vs 1,653 of 2,000) and smaller modules (median 64-159 vs 431); gain not larger with more genes (rho -0.34 to -0.09); gained sets median 36-39 genes vs 32 for all; random-target hits higher (median 10-28 vs 4) but subtracted in net recovery, which still rose"
+A22,"Exploratory, post hoc: is the gain in perturbation recovery of Hotspot + Harmony in Fig. 5d explained by its larger number of modules?",yes,Perturbation gain shrinks but persists per module; ChIP-seq per module higher for hdWGCNA,Perturbation per module 13.0 versus 12.7 (P = 0.22); ChIP-seq 0.82 versus 1.36 (P = 0.009); difference tracks module difference (rho 0.53)
+B7,Loss of modules at the automatically chosen power in single normal tissues,no,"Modules are lost at the automatic power in single tissues; after that failed, that a mixture of tissues would show the loss","0 of 3 tissues. In an added three-tissue mixture the scale-free fit never reached 0.8 and only 2-3 modules formed, so the test was uninformative"
+B14,Re-analysis of three published WGCNA studies with the recommended settings,no,The phase diagram tells in which study the recommended settings help,Formal criterion met in the first study only by a 700-gene module; no loss shown in the second; six modules met a weaker criterion in the third
+B17,"Four additions, including a predictor of instability and consensus hubs",no,More negative correlations go with less stable modules,"Predictor: rho = +0.18, P = 0.21. Hard consensus: P = 0.35. Continuous consensus: P = 0.017 by pair, but P = 0.076 by cohort. Prognosis: not replicated"
+B18,Frozen predictor in single-cell data; reporting in leading journals; consensus for pathways,no,Continuous consensus gives more replicated pathways (GO:BP),Predictor rho = 0.69 in 11 units. Reporting not different in leading journals (unverifiable 41 of 48 after correcting two articles that stated only the TOM type; P = 0.26). GO:BP P = 0.35
+B19,Change of the top pathway; recovery of known disease genes,no,Top Hallmark pathway changes in at least 50% of comparisons; continuous consensus finds more known disease genes,Hallmark: intermediate (0.2-0.5). Known genes: P = 0.49
+B21,Do other correlation estimators prevent the change?,no,Robust estimators move the point of module loss in both network types when outliers are present,Median agreement 0.35-0.42 for all four estimators (< 0.5)

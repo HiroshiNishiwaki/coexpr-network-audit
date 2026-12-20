@@ -1,40 +1,18 @@
 comparison,condition,dataset,replaced_pct
-Initial comparison,Cells split,GSE123813,68.3733580842012
-Initial comparison,Cells split,GSE125449,84.72438282684959
-Initial comparison,Cells split,GSE131907,59.55089453597458
-Initial comparison,Cells split,GSE135893,60.92193665793963
-Initial comparison,Cells split,GSE136831,51.98293652131249
-Initial comparison,Cells split,GSE138852,71.2429551510011
-Initial comparison,Cells split,GSE164378,67.59893990681466
-Initial comparison,Cells split,GSE176078,53.45272327474777
-Initial comparison,Cells split,GSE178341,56.39586726118056
-Initial comparison,Cells split,GSE84133,69.3454874827424
-Initial comparison,Cells split,GSE96583,60.28719868874388
-Initial comparison,Donors split,GSE123813,78.29743627656342
-Initial comparison,Donors split,GSE125449,87.3015873015873
-Initial comparison,Donors split,GSE131907,72.06832388951956
-Initial comparison,Donors split,GSE135893,76.45475884808573
-Initial comparison,Donors split,GSE136831,59.90238986270382
-Initial comparison,Donors split,GSE138852,85.1645882206154
-Initial comparison,Donors split,GSE164378,75.51006415339104
-Initial comparison,Donors split,GSE176078,64.14865594678561
-Initial comparison,Donors split,GSE178341,59.315576398909734
-Initial comparison,Donors split,GSE84133,82.28503522621169
-Initial comparison,Donors split,GSE96583,60.625492328390884
-Initial comparison,"Donors split, random targets",GSE123813,86.58601235226624
-Initial comparison,"Donors split, random targets",GSE125449,87.7036571773414
-Initial comparison,"Donors split, random targets",GSE131907,80.3773673320389
-Initial comparison,"Donors split, random targets",GSE135893,82.20829541451525
-Initial comparison,"Donors split, random targets",GSE136831,68.39557954103472
-Initial comparison,"Donors split, random targets",GSE138852,87.17348002152757
-Initial comparison,"Donors split, random targets",GSE164378,80.54741514855868
-Initial comparison,"Donors split, random targets",GSE176078,76.65595602883393
-Initial comparison,"Donors split, random targets",GSE178341,70.1187021407104
-Initial comparison,"Donors split, random targets",GSE84133,87.46902364549425
-Initial comparison,"Donors split, random targets",GSE96583,75.80490702101831
+Final comparison,Cells split,GSE123813,67.54097862056503
+Final comparison,Cells split,GSE125449,75.85603206799965
+Final comparison,Cells split,GSE131907,67.10113928641051
+Final comparison,Cells split,GSE135893,58.89438850012325
+Final comparison,Cells split,GSE136831,55.18694293716462
+Final comparison,Cells split,GSE138852,83.55184714833837
+Final comparison,Cells split,GSE164378,64.8555998444764
+Final comparison,Cells split,GSE176078,54.20872748756955
+Final comparison,Cells split,GSE178341,54.64797179654568
+Final comparison,Cells split,GSE84133,64.08687173393056
+Final comparison,Cells split,GSE96583,56.515766290551575
 Final comparison,Donors split,GSE123813,83.3091663974017
 Final comparison,Donors split,GSE125449,82.95514766103
-Final comparison,Donors split,GSE131907,73.54745268876438
+Final comparison,Donors split,GSE131907,72.15153278217177
 Final comparison,Donors split,GSE135893,69.7072680365664
 Final comparison,Donors split,GSE136831,62.375026483598376
 Final comparison,Donors split,GSE138852,92.2947204680951
@@ -43,14 +21,14 @@ Final comparison,Donors split,GSE176078,67.80031987193824
 Final comparison,Donors split,GSE178341,60.90632841096815
 Final comparison,Donors split,GSE84133,81.706413774725
 Final comparison,Donors split,GSE96583,62.79764563137942
-Final comparison,"Donors split, random targets",GSE123813,85.25998077351319
-Final comparison,"Donors split, random targets",GSE125449,85.53938321740179
-Final comparison,"Donors split, random targets",GSE131907,81.39424985187736
-Final comparison,"Donors split, random targets",GSE135893,78.87330196237811
-Final comparison,"Donors split, random targets",GSE136831,69.43551392382219
-Final comparison,"Donors split, random targets",GSE138852,90.17375058654727
-Final comparison,"Donors split, random targets",GSE164378,79.86989287596585
-Final comparison,"Donors split, random targets",GSE176078,77.20678429935117
-Final comparison,"Donors split, random targets",GSE178341,70.14124945103532
-Final comparison,"Donors split, random targets",GSE84133,86.60533904583308
-Final comparison,"Donors split, random targets",GSE96583,77.67387703397574
+Final comparison,"Donors split, random targets (chance level)",GSE123813,85.25998077351319
+Final comparison,"Donors split, random targets (chance level)",GSE125449,85.53938321740179
+Final comparison,"Donors split, random targets (chance level)",GSE131907,82.66325572394636
+Final comparison,"Donors split, random targets (chance level)",GSE135893,78.87330196237811
+Final comparison,"Donors split, random targets (chance level)",GSE136831,69.43551392382219
+Final comparison,"Donors split, random targets (chance level)",GSE138852,90.17375058654727
+Final comparison,"Donors split, random targets (chance level)",GSE164378,79.86989287596585
+Final comparison,"Donors split, random targets (chance level)",GSE176078,77.20678429935117
+Final comparison,"Donors split, random targets (chance level)",GSE178341,70.14124945103532
+Final comparison,"Donors split, random targets (chance level)",GSE84133,86.60533904583308
+Final comparison,"Donors split, random targets (chance level)",GSE96583,77.67387703397574

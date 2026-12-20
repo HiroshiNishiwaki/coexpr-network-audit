@@ -1,41 +1,81 @@
-ranked_by,test,group,n_datasets,median_pct
-chip,4 other patients,survive,11,56.302521008403396
-chip,4 other patients,topk,11,59.0643274853801
-chip,4 other patients,base,11,39.484978540772495
-chip,4 other patients,drop,11,29.594594594594597
-chip,4 other patients,all,11,21.5460526315789
-chip,1 setting,survive,11,28.571428571428598
-chip,1 setting,topk,11,25.0
-chip,1 setting,base,11,19.565217391304298
-chip,1 setting,drop,11,20.253164556962
-chip,1 setting,all,11,22.8464419475655
-chip,2 patient,survive,11,24.468085106383
-chip,2 patient,topk,11,25.0
-chip,2 patient,base,11,19.2307692307692
-chip,2 patient,drop,11,15.1162790697674
-chip,2 patient,all,11,21.0858585858586
-chip,3 both,survive,9,34.0909090909091
-chip,3 both,topk,8,36.62207357859535
-chip,3 both,base,11,19.2307692307692
-chip,3 both,drop,11,15.036231884058
-chip,3 both,all,11,21.0858585858586
-perturb,4 other patients,survive,11,54.95495495495501
-perturb,4 other patients,topk,11,47.6190476190476
-perturb,4 other patients,base,11,35.199999999999996
-perturb,4 other patients,drop,11,19.405940594059402
-perturb,4 other patients,all,11,7.58258258258258
-perturb,1 setting,survive,11,13.3333333333333
-perturb,1 setting,topk,11,14.285714285714299
-perturb,1 setting,base,11,7.40740740740741
-perturb,1 setting,drop,11,4.76190476190476
-perturb,1 setting,all,11,5.61797752808989
-perturb,2 patient,survive,11,7.14285714285714
-perturb,2 patient,topk,10,12.3529411764706
-perturb,2 patient,base,11,7.69230769230769
-perturb,2 patient,drop,11,4.545454545454549
-perturb,2 patient,all,11,5.20446096654275
-perturb,3 both,survive,8,21.80555555555555
-perturb,3 both,topk,8,10.9375
-perturb,3 both,base,11,7.69230769230769
-perturb,3 both,drop,11,4.2635658914728705
-perturb,3 both,all,11,5.20446096654275
+network,ranked_by,test,group,n_datasets,median_pct
+hdWGCNA,chip,4 other patients,survive,11,56.302521008403396
+hdWGCNA,chip,4 other patients,topk,11,61.5384615384615
+hdWGCNA,chip,4 other patients,base,11,39.484978540772495
+hdWGCNA,chip,4 other patients,drop,11,29.594594594594597
+hdWGCNA,chip,4 other patients,all,11,21.5460526315789
+hdWGCNA,chip,1 setting,survive,11,28.571428571428598
+hdWGCNA,chip,1 setting,topk,11,25.0
+hdWGCNA,chip,1 setting,base,11,19.565217391304298
+hdWGCNA,chip,1 setting,drop,11,20.253164556962
+hdWGCNA,chip,1 setting,all,11,22.8464419475655
+hdWGCNA,chip,2 patient,survive,11,20.4081632653061
+hdWGCNA,chip,2 patient,topk,11,20.7317073170732
+hdWGCNA,chip,2 patient,base,11,19.2307692307692
+hdWGCNA,chip,2 patient,drop,11,15.1162790697674
+hdWGCNA,chip,2 patient,all,11,21.0858585858586
+hdWGCNA,chip,3 both,survive,9,34.0909090909091
+hdWGCNA,chip,3 both,topk,8,34.05797101449275
+hdWGCNA,chip,3 both,base,11,19.2307692307692
+hdWGCNA,chip,3 both,drop,11,15.036231884058
+hdWGCNA,chip,3 both,all,11,21.0858585858586
+hdWGCNA,perturb,4 other patients,survive,11,54.95495495495501
+hdWGCNA,perturb,4 other patients,topk,11,47.6190476190476
+hdWGCNA,perturb,4 other patients,base,11,33.6633663366337
+hdWGCNA,perturb,4 other patients,drop,11,19.2716236722307
+hdWGCNA,perturb,4 other patients,all,11,7.58258258258258
+hdWGCNA,perturb,1 setting,survive,11,13.3333333333333
+hdWGCNA,perturb,1 setting,topk,11,14.285714285714299
+hdWGCNA,perturb,1 setting,base,11,7.40740740740741
+hdWGCNA,perturb,1 setting,drop,11,4.76190476190476
+hdWGCNA,perturb,1 setting,all,11,5.61797752808989
+hdWGCNA,perturb,2 patient,survive,11,7.14285714285714
+hdWGCNA,perturb,2 patient,topk,10,12.3529411764706
+hdWGCNA,perturb,2 patient,base,11,7.5
+hdWGCNA,perturb,2 patient,drop,11,4.545454545454549
+hdWGCNA,perturb,2 patient,all,11,4.7752808988764
+hdWGCNA,perturb,3 both,survive,8,21.80555555555555
+hdWGCNA,perturb,3 both,topk,8,8.25892857142857
+hdWGCNA,perturb,3 both,base,11,7.5
+hdWGCNA,perturb,3 both,drop,11,4.08163265306122
+hdWGCNA,perturb,3 both,all,11,4.7752808988764
+Leiden,chip,4 other patients,survive,11,61.0810810810811
+Leiden,chip,4 other patients,topk,11,60.5405405405405
+Leiden,chip,4 other patients,base,11,44.880174291939
+Leiden,chip,4 other patients,drop,11,29.9492385786802
+Leiden,chip,4 other patients,all,11,21.5613382899628
+Leiden,chip,1 setting,survive,11,34.6153846153846
+Leiden,chip,1 setting,topk,11,34.7826086956522
+Leiden,chip,1 setting,base,11,29.166666666666703
+Leiden,chip,1 setting,drop,11,24.0
+Leiden,chip,1 setting,all,11,27.340823970037498
+Leiden,chip,2 patient,survive,11,29.6296296296296
+Leiden,chip,2 patient,topk,11,21.4285714285714
+Leiden,chip,2 patient,base,11,27.173913043478297
+Leiden,chip,2 patient,drop,11,20.918367346938798
+Leiden,chip,2 patient,all,11,23.3585858585859
+Leiden,chip,3 both,survive,10,35.03694581280786
+Leiden,chip,3 both,topk,10,30.9543918918919
+Leiden,chip,3 both,base,11,27.173913043478297
+Leiden,chip,3 both,drop,11,19.6517412935323
+Leiden,chip,3 both,all,11,23.3585858585859
+Leiden,perturb,4 other patients,survive,11,38.2113821138211
+Leiden,perturb,4 other patients,topk,11,37.3983739837398
+Leiden,perturb,4 other patients,base,11,26.5356265356265
+Leiden,perturb,4 other patients,drop,11,19.3929173693086
+Leiden,perturb,4 other patients,all,11,7.642019837691611
+Leiden,perturb,1 setting,survive,11,20.0
+Leiden,perturb,1 setting,topk,11,23.0769230769231
+Leiden,perturb,1 setting,base,11,16.0
+Leiden,perturb,1 setting,drop,11,11.538461538461501
+Leiden,perturb,1 setting,all,11,11.7216117216117
+Leiden,perturb,2 patient,survive,11,10.0
+Leiden,perturb,2 patient,topk,11,7.69230769230769
+Leiden,perturb,2 patient,base,11,7.8431372549019605
+Leiden,perturb,2 patient,drop,11,6.349206349206351
+Leiden,perturb,2 patient,all,11,7.670454545454549
+Leiden,perturb,3 both,survive,9,12.5
+Leiden,perturb,3 both,topk,9,16.6666666666667
+Leiden,perturb,3 both,base,11,7.8431372549019605
+Leiden,perturb,3 both,drop,11,6.3829787234042605
+Leiden,perturb,3 both,all,11,7.670454545454549

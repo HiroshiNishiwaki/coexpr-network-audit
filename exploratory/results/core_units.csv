@@ -594,89 +594,89 @@ GSE131907_B_lymphocytes,GSE131907,chip,1 setting,drop,42,24,4,46,8
 GSE131907_B_lymphocytes,GSE131907,chip,1 setting,base,19,13,3,46,8
 GSE131907_B_lymphocytes,GSE131907,chip,1 setting,topk,2,2,0,46,8
 GSE131907_B_lymphocytes,GSE131907,chip,1 setting,all,92,46,8,46,8
-GSE131907_B_lymphocytes,GSE131907,chip,2 patient,survive,6,4,1,46,15
-GSE131907_B_lymphocytes,GSE131907,chip,2 patient,drop,28,18,8.5,46,15
-GSE131907_B_lymphocytes,GSE131907,chip,2 patient,base,20,14,5,46,15
-GSE131907_B_lymphocytes,GSE131907,chip,2 patient,topk,6,4,2,46,15
-GSE131907_B_lymphocytes,GSE131907,chip,2 patient,all,92,46,15,46,15
-GSE131907_B_lymphocytes,GSE131907,chip,3 both,survive,0,0,0,46,15
-GSE131907_B_lymphocytes,GSE131907,chip,3 both,drop,62,35,12,46,15
-GSE131907_B_lymphocytes,GSE131907,chip,3 both,base,20,14,5,46,15
-GSE131907_B_lymphocytes,GSE131907,chip,3 both,topk,0,0,0,46,15
-GSE131907_B_lymphocytes,GSE131907,chip,3 both,all,92,46,15,46,15
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,survive,2,2,1,92,20
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,drop,41,41,14,92,20
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,base,20,20,6,92,20
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,topk,2,2,1,92,20
+GSE131907_B_lymphocytes,GSE131907,chip,2 patient,survive,6,4,1.5,46,9
+GSE131907_B_lymphocytes,GSE131907,chip,2 patient,drop,27,10,2,46,9
+GSE131907_B_lymphocytes,GSE131907,chip,2 patient,base,19,9,2.5,46,9
+GSE131907_B_lymphocytes,GSE131907,chip,2 patient,topk,6,3,1,46,9
+GSE131907_B_lymphocytes,GSE131907,chip,2 patient,all,92,46,9,46,9
+GSE131907_B_lymphocytes,GSE131907,chip,3 both,survive,0,0,0,46,9
+GSE131907_B_lymphocytes,GSE131907,chip,3 both,drop,63,32,6.5,46,9
+GSE131907_B_lymphocytes,GSE131907,chip,3 both,base,19,9,2.5,46,9
+GSE131907_B_lymphocytes,GSE131907,chip,3 both,topk,0,0,0,46,9
+GSE131907_B_lymphocytes,GSE131907,chip,3 both,all,92,46,9,46,9
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,survive,2,2,0,92,20
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,drop,39,39,15,92,20
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,base,19,19,6,92,20
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,topk,2,2,2,92,20
 GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,all,92,92,20,92,20
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,survive,1,1,0,92,19
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,drop,44,44,11,92,19
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,base,20,20,6,92,19
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,topk,1,1,0,92,19
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,all,92,92,19,92,19
+GSE131907_B_lymphocytes,GSE131907,chip,2 patient,survive,5,1,0,46,20
+GSE131907_B_lymphocytes,GSE131907,chip,2 patient,drop,30,20,8.5,46,20
+GSE131907_B_lymphocytes,GSE131907,chip,2 patient,base,20,10,3,46,20
+GSE131907_B_lymphocytes,GSE131907,chip,2 patient,topk,5,4,2,46,20
+GSE131907_B_lymphocytes,GSE131907,chip,2 patient,all,92,46,20,46,20
+GSE131907_B_lymphocytes,GSE131907,chip,3 both,survive,0,0,0,46,20
+GSE131907_B_lymphocytes,GSE131907,chip,3 both,drop,68,34,15.5,46,20
+GSE131907_B_lymphocytes,GSE131907,chip,3 both,base,20,10,3,46,20
+GSE131907_B_lymphocytes,GSE131907,chip,3 both,topk,0,0,0,46,20
+GSE131907_B_lymphocytes,GSE131907,chip,3 both,all,92,46,20,46,20
 GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,survive,1,1,0,92,20
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,drop,43,43,11,92,20
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,base,20,20,6,92,20
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,drop,45,45,8,92,20
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,base,20,20,5,92,20
 GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,topk,1,1,0,92,20
 GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,all,92,92,20,92,20
-GSE131907_B_lymphocytes,GSE131907,chip,2 patient,survive,5,4,0.5,46,4
-GSE131907_B_lymphocytes,GSE131907,chip,2 patient,drop,30,15,2,46,4
-GSE131907_B_lymphocytes,GSE131907,chip,2 patient,base,20,11,1,46,4
-GSE131907_B_lymphocytes,GSE131907,chip,2 patient,topk,5,2,0.5,46,4
-GSE131907_B_lymphocytes,GSE131907,chip,2 patient,all,92,46,4,46,4
-GSE131907_B_lymphocytes,GSE131907,chip,3 both,survive,0,0,0,46,4
-GSE131907_B_lymphocytes,GSE131907,chip,3 both,drop,61,33,2.5,46,4
-GSE131907_B_lymphocytes,GSE131907,chip,3 both,base,20,11,1,46,4
-GSE131907_B_lymphocytes,GSE131907,chip,3 both,topk,0,0,0,46,4
-GSE131907_B_lymphocytes,GSE131907,chip,3 both,all,92,46,4,46,4
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,survive,2,2,1,92,20
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,drop,41,41,11,92,20
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,survive,3,3,1,92,20
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,drop,45,45,10,92,20
 GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,base,20,20,5,92,20
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,topk,2,2,0,92,20
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,all,92,92,20,92,20
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,survive,2,2,0,92,20
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,drop,42,42,10,92,20
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,base,20,20,5,92,20
-GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,topk,2,2,2,92,20
+GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,topk,3,3,1,92,20
 GSE131907_B_lymphocytes,GSE131907,chip,4 other patients,all,92,92,20,92,20
 GSE131907_B_lymphocytes,GSE131907,perturb,1 setting,survive,1,0,0,46,0
 GSE131907_B_lymphocytes,GSE131907,perturb,1 setting,drop,40,6,0,46,0
 GSE131907_B_lymphocytes,GSE131907,perturb,1 setting,base,16,4,0,46,0
 GSE131907_B_lymphocytes,GSE131907,perturb,1 setting,topk,1,0,0,46,0
 GSE131907_B_lymphocytes,GSE131907,perturb,1 setting,all,221,46,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,survive,8,2,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,drop,21,6,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,base,18,5,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,topk,8,2,0,46,0
+GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,survive,3,0,0,46,0
+GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,drop,26,8,0,46,0
+GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,base,14,4,0,46,0
+GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,topk,3,1,0,46,0
 GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,all,221,46,0,46,0
 GSE131907_B_lymphocytes,GSE131907,perturb,3 both,survive,0,0,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,3 both,drop,56,17,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,3 both,base,18,5,0,46,0
+GSE131907_B_lymphocytes,GSE131907,perturb,3 both,drop,51,17,0,46,0
+GSE131907_B_lymphocytes,GSE131907,perturb,3 both,base,14,4,0,46,0
 GSE131907_B_lymphocytes,GSE131907,perturb,3 both,topk,0,0,0,46,0
 GSE131907_B_lymphocytes,GSE131907,perturb,3 both,all,221,46,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,survive,2,2,1,221,19
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,drop,39,39,9,221,19
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,base,18,18,8,221,19
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,topk,2,2,2,221,19
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,all,221,221,19,221,19
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,survive,4,4,2,221,18
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,drop,26,26,7,221,18
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,base,19,19,8,221,18
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,topk,4,4,3,221,18
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,survive,1,1,0,221,18
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,drop,38,38,12,221,18
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,base,14,14,3,221,18
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,topk,1,1,1,221,18
 GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,all,221,221,18,221,18
-GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,survive,4,2,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,drop,30,4,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,base,19,5,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,topk,4,2,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,all,221,46,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,3 both,survive,0,0,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,3 both,drop,61,10,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,3 both,base,19,5,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,3 both,topk,0,0,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,3 both,all,221,46,0,46,0
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,survive,2,2,1,221,19
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,drop,36,36,8,221,19
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,base,19,19,4,221,19
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,topk,2,2,1,221,19
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,all,221,221,19,221,19
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,survive,1,1,1,221,19
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,drop,37,37,6,221,19
-GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,base,19,19,4,221,19
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,survive,5,5,0,221,14
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,drop,27,27,6,221,14
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,base,18,18,3,221,14
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,topk,5,5,1,221,14
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,all,221,221,14,221,14
+GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,survive,4,2,0,46,0.5
+GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,drop,28,5,0.5,46,0.5
+GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,base,19,6,0.5,46,0.5
+GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,topk,4,3,0.5,46,0.5
+GSE131907_B_lymphocytes,GSE131907,perturb,2 patient,all,221,46,0.5,46,0.5
+GSE131907_B_lymphocytes,GSE131907,perturb,3 both,survive,0,0,0,46,0.5
+GSE131907_B_lymphocytes,GSE131907,perturb,3 both,drop,64,17,0.5,46,0.5
+GSE131907_B_lymphocytes,GSE131907,perturb,3 both,base,19,6,0.5,46,0.5
+GSE131907_B_lymphocytes,GSE131907,perturb,3 both,topk,0,0,0,46,0.5
+GSE131907_B_lymphocytes,GSE131907,perturb,3 both,all,221,46,0.5,46,0.5
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,survive,3,3,1,221,17
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,drop,32,32,6,221,17
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,base,19,19,4,221,17
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,topk,3,3,1,221,17
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,all,221,221,17,221,17
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,survive,1,1,0,221,19
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,drop,38,38,4,221,19
+GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,base,17,17,4,221,19
 GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,topk,1,1,0,221,19
 GSE131907_B_lymphocytes,GSE131907,perturb,4 other patients,all,221,221,19,221,19
 GSE131907_Epithelial_cells,GSE131907,chip,1 setting,survive,15,6,2,42,24
@@ -684,224 +684,224 @@ GSE131907_Epithelial_cells,GSE131907,chip,1 setting,drop,10,7,3,42,24
 GSE131907_Epithelial_cells,GSE131907,chip,1 setting,base,20,10,2,42,24
 GSE131907_Epithelial_cells,GSE131907,chip,1 setting,topk,15,6,2,42,24
 GSE131907_Epithelial_cells,GSE131907,chip,1 setting,all,85,42,24,42,24
-GSE131907_Epithelial_cells,GSE131907,chip,2 patient,survive,9,4,2,42,16
-GSE131907_Epithelial_cells,GSE131907,chip,2 patient,drop,22,14,5,42,16
-GSE131907_Epithelial_cells,GSE131907,chip,2 patient,base,20,12,5.5,42,16
-GSE131907_Epithelial_cells,GSE131907,chip,2 patient,topk,9,4,1.5,42,16
-GSE131907_Epithelial_cells,GSE131907,chip,2 patient,all,85,42,16,42,16
-GSE131907_Epithelial_cells,GSE131907,chip,3 both,survive,8,3,1.5,42,16
-GSE131907_Epithelial_cells,GSE131907,chip,3 both,drop,30,17,6,42,16
-GSE131907_Epithelial_cells,GSE131907,chip,3 both,base,20,12,5.5,42,16
-GSE131907_Epithelial_cells,GSE131907,chip,3 both,topk,8,4,1.5,42,16
-GSE131907_Epithelial_cells,GSE131907,chip,3 both,all,85,42,16,42,16
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,survive,18,18,8,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,drop,5,5,1,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,base,20,20,9,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,topk,18,18,7,85,20
+GSE131907_Epithelial_cells,GSE131907,chip,2 patient,survive,8,2,2,42,18
+GSE131907_Epithelial_cells,GSE131907,chip,2 patient,drop,23,11,6,42,18
+GSE131907_Epithelial_cells,GSE131907,chip,2 patient,base,20,5,3.5,42,18
+GSE131907_Epithelial_cells,GSE131907,chip,2 patient,topk,8,2,1.5,42,18
+GSE131907_Epithelial_cells,GSE131907,chip,2 patient,all,85,42,18,42,18
+GSE131907_Epithelial_cells,GSE131907,chip,3 both,survive,5,1,1,42,18
+GSE131907_Epithelial_cells,GSE131907,chip,3 both,drop,36,18,9,42,18
+GSE131907_Epithelial_cells,GSE131907,chip,3 both,base,20,5,3.5,42,18
+GSE131907_Epithelial_cells,GSE131907,chip,3 both,topk,5,2,1.5,42,18
+GSE131907_Epithelial_cells,GSE131907,chip,3 both,all,85,42,18,42,18
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,survive,15,15,6,85,19
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,drop,9,9,2,85,19
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,base,20,20,8,85,19
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,topk,15,15,7,85,19
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,all,85,85,19,85,19
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,survive,7,7,6,85,20
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,drop,23,23,6,85,20
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,base,19,19,8,85,20
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,topk,7,7,5,85,20
 GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,all,85,85,20,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,survive,11,11,9,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,drop,18,18,5,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,base,20,20,9,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,topk,11,11,6,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,all,85,85,20,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,2 patient,survive,13,5,3.5,42,24
-GSE131907_Epithelial_cells,GSE131907,chip,2 patient,drop,14,9,3.5,42,24
-GSE131907_Epithelial_cells,GSE131907,chip,2 patient,base,20,11,6,42,24
+GSE131907_Epithelial_cells,GSE131907,chip,2 patient,survive,13,6,4,42,24
+GSE131907_Epithelial_cells,GSE131907,chip,2 patient,drop,13,6,3.5,42,24
+GSE131907_Epithelial_cells,GSE131907,chip,2 patient,base,20,8,5,42,24
 GSE131907_Epithelial_cells,GSE131907,chip,2 patient,topk,13,6,3.5,42,24
 GSE131907_Epithelial_cells,GSE131907,chip,2 patient,all,85,42,24,42,24
-GSE131907_Epithelial_cells,GSE131907,chip,3 both,survive,12,5,3.5,42,24
-GSE131907_Epithelial_cells,GSE131907,chip,3 both,drop,19,11,5.5,42,24
-GSE131907_Epithelial_cells,GSE131907,chip,3 both,base,20,11,6,42,24
-GSE131907_Epithelial_cells,GSE131907,chip,3 both,topk,12,5,3.5,42,24
+GSE131907_Epithelial_cells,GSE131907,chip,3 both,survive,4,3,3,42,24
+GSE131907_Epithelial_cells,GSE131907,chip,3 both,drop,35,16,8,42,24
+GSE131907_Epithelial_cells,GSE131907,chip,3 both,base,20,8,5,42,24
+GSE131907_Epithelial_cells,GSE131907,chip,3 both,topk,4,2,1,42,24
 GSE131907_Epithelial_cells,GSE131907,chip,3 both,all,85,42,24,42,24
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,survive,16,16,12,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,drop,9,9,3,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,base,20,20,13,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,topk,16,16,12,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,all,85,85,20,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,survive,15,15,12,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,drop,8,8,2,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,base,20,20,13,85,20
-GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,topk,15,15,13,85,20
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,survive,15,15,12,85,19
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,drop,9,9,2,85,19
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,base,20,20,13,85,19
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,topk,15,15,11,85,19
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,all,85,85,19,85,19
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,survive,7,7,5,85,20
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,drop,25,25,11,85,20
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,base,19,19,13,85,20
+GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,topk,7,7,7,85,20
 GSE131907_Epithelial_cells,GSE131907,chip,4 other patients,all,85,85,20,85,20
 GSE131907_Epithelial_cells,GSE131907,perturb,1 setting,survive,11,3,0,42,8
 GSE131907_Epithelial_cells,GSE131907,perturb,1 setting,drop,2,0,0,42,8
 GSE131907_Epithelial_cells,GSE131907,perturb,1 setting,base,12,3,0,42,8
 GSE131907_Epithelial_cells,GSE131907,perturb,1 setting,topk,11,3,0,42,8
 GSE131907_Epithelial_cells,GSE131907,perturb,1 setting,all,222,42,8,42,8
-GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,survive,6,2,0.5,42,7
-GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,drop,16,1,0,42,7
-GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,base,13,3,0.5,42,7
-GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,topk,6,2,0.5,42,7
-GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,all,222,42,7,42,7
-GSE131907_Epithelial_cells,GSE131907,perturb,3 both,survive,5,2,0.5,42,7
-GSE131907_Epithelial_cells,GSE131907,perturb,3 both,drop,22,2,1,42,7
-GSE131907_Epithelial_cells,GSE131907,perturb,3 both,base,13,3,0.5,42,7
-GSE131907_Epithelial_cells,GSE131907,perturb,3 both,topk,5,2,0.5,42,7
-GSE131907_Epithelial_cells,GSE131907,perturb,3 both,all,222,42,7,42,7
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,survive,10,10,5,222,15
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,drop,5,5,1,222,15
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,base,13,13,6,222,15
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,topk,10,10,5,222,15
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,all,222,222,15,222,15
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,survive,6,6,6,222,13
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,drop,17,17,3,222,13
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,base,15,15,6,222,13
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,topk,6,6,3,222,13
+GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,survive,9,3,0,42,4
+GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,drop,9,1,1,42,4
+GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,base,13,4,1,42,4
+GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,topk,9,3,0,42,4
+GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,all,222,42,4,42,4
+GSE131907_Epithelial_cells,GSE131907,perturb,3 both,survive,7,3,0,42,4
+GSE131907_Epithelial_cells,GSE131907,perturb,3 both,drop,18,1,1,42,4
+GSE131907_Epithelial_cells,GSE131907,perturb,3 both,base,13,4,1,42,4
+GSE131907_Epithelial_cells,GSE131907,perturb,3 both,topk,7,3,0,42,4
+GSE131907_Epithelial_cells,GSE131907,perturb,3 both,all,222,42,4,42,4
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,survive,9,9,9,222,14
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,drop,9,9,1,222,14
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,base,13,13,9,222,14
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,topk,9,9,9,222,14
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,all,222,222,14,222,14
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,survive,8,8,7,222,13
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,drop,10,10,2,222,13
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,base,14,14,9,222,13
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,topk,8,8,6,222,13
 GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,all,222,222,13,222,13
-GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,survive,11,3,0.5,42,11
-GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,drop,2,0,0,42,11
-GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,base,12,3,0.5,42,11
-GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,topk,11,2,0.5,42,11
-GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,all,222,42,11,42,11
-GSE131907_Epithelial_cells,GSE131907,perturb,3 both,survive,8,2,0.5,42,11
-GSE131907_Epithelial_cells,GSE131907,perturb,3 both,drop,8,1,0,42,11
-GSE131907_Epithelial_cells,GSE131907,perturb,3 both,base,12,3,0.5,42,11
-GSE131907_Epithelial_cells,GSE131907,perturb,3 both,topk,8,2,0.5,42,11
-GSE131907_Epithelial_cells,GSE131907,perturb,3 both,all,222,42,11,42,11
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,survive,10,10,9,222,12
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,drop,3,3,3,222,12
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,base,12,12,11,222,12
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,topk,10,10,10,222,12
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,all,222,222,12,222,12
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,survive,11,11,10,222,12
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,drop,4,4,1,222,12
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,base,12,12,11,222,12
-GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,topk,11,11,11,222,12
+GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,survive,12,3,0.5,42,7.5
+GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,drop,1,0,0,42,7.5
+GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,base,12,3,0.5,42,7.5
+GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,topk,12,3,0.5,42,7.5
+GSE131907_Epithelial_cells,GSE131907,perturb,2 patient,all,222,42,7.5,42,7.5
+GSE131907_Epithelial_cells,GSE131907,perturb,3 both,survive,6,3,0.5,42,7.5
+GSE131907_Epithelial_cells,GSE131907,perturb,3 both,drop,16,0,0,42,7.5
+GSE131907_Epithelial_cells,GSE131907,perturb,3 both,base,12,3,0.5,42,7.5
+GSE131907_Epithelial_cells,GSE131907,perturb,3 both,topk,6,2,0.5,42,7.5
+GSE131907_Epithelial_cells,GSE131907,perturb,3 both,all,222,42,7.5,42,7.5
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,survive,11,11,11,222,13
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,drop,3,3,1,222,13
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,base,12,12,12,222,13
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,topk,11,11,11,222,13
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,all,222,222,13,222,13
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,survive,6,6,6,222,12
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,drop,14,14,6,222,12
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,base,13,13,12,222,12
+GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,topk,6,6,6,222,12
 GSE131907_Epithelial_cells,GSE131907,perturb,4 other patients,all,222,222,12,222,12
 GSE131907_Fibroblasts,GSE131907,chip,1 setting,survive,4,2,0,44,4
 GSE131907_Fibroblasts,GSE131907,chip,1 setting,drop,32,12,0,44,4
 GSE131907_Fibroblasts,GSE131907,chip,1 setting,base,20,6,0,44,4
 GSE131907_Fibroblasts,GSE131907,chip,1 setting,topk,4,0,0,44,4
 GSE131907_Fibroblasts,GSE131907,chip,1 setting,all,88,44,4,44,4
-GSE131907_Fibroblasts,GSE131907,chip,2 patient,survive,5,2,1,44,12
-GSE131907_Fibroblasts,GSE131907,chip,2 patient,drop,27,10,2,44,12
-GSE131907_Fibroblasts,GSE131907,chip,2 patient,base,19,8,3,44,12
-GSE131907_Fibroblasts,GSE131907,chip,2 patient,topk,5,2,0.5,44,12
-GSE131907_Fibroblasts,GSE131907,chip,2 patient,all,88,44,12,44,12
-GSE131907_Fibroblasts,GSE131907,chip,3 both,survive,1,1,0.5,44,12
-GSE131907_Fibroblasts,GSE131907,chip,3 both,drop,48,22,4.5,44,12
-GSE131907_Fibroblasts,GSE131907,chip,3 both,base,19,8,3,44,12
-GSE131907_Fibroblasts,GSE131907,chip,3 both,topk,1,0,0,44,12
-GSE131907_Fibroblasts,GSE131907,chip,3 both,all,88,44,12,44,12
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,survive,6,6,2,88,18
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,drop,29,29,9,88,18
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,base,19,19,5,88,18
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,topk,6,6,3,88,18
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,all,88,88,18,88,18
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,survive,8,8,4,88,19
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,drop,25,25,6,88,19
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,base,18,18,5,88,19
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,topk,8,8,3,88,19
+GSE131907_Fibroblasts,GSE131907,chip,2 patient,survive,9,3,0.5,44,12.5
+GSE131907_Fibroblasts,GSE131907,chip,2 patient,drop,20,10,3.5,44,12.5
+GSE131907_Fibroblasts,GSE131907,chip,2 patient,base,19,8,2.5,44,12.5
+GSE131907_Fibroblasts,GSE131907,chip,2 patient,topk,9,2,0,44,12.5
+GSE131907_Fibroblasts,GSE131907,chip,2 patient,all,88,44,12.5,44,12.5
+GSE131907_Fibroblasts,GSE131907,chip,3 both,survive,1,1,0.5,44,12.5
+GSE131907_Fibroblasts,GSE131907,chip,3 both,drop,47,24,6,44,12.5
+GSE131907_Fibroblasts,GSE131907,chip,3 both,base,19,8,2.5,44,12.5
+GSE131907_Fibroblasts,GSE131907,chip,3 both,topk,1,0,0,44,12.5
+GSE131907_Fibroblasts,GSE131907,chip,3 both,all,88,44,12.5,44,12.5
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,survive,9,9,5,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,drop,24,24,7,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,base,19,19,9,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,topk,9,9,4,88,19
 GSE131907_Fibroblasts,GSE131907,chip,4 other patients,all,88,88,19,88,19
-GSE131907_Fibroblasts,GSE131907,chip,2 patient,survive,8,4,1.5,44,11.5
-GSE131907_Fibroblasts,GSE131907,chip,2 patient,drop,21,13,2,44,11.5
-GSE131907_Fibroblasts,GSE131907,chip,2 patient,base,18,9,2,44,11.5
-GSE131907_Fibroblasts,GSE131907,chip,2 patient,topk,8,5,1.5,44,11.5
-GSE131907_Fibroblasts,GSE131907,chip,2 patient,all,88,44,11.5,44,11.5
-GSE131907_Fibroblasts,GSE131907,chip,3 both,survive,3,2,0,44,11.5
-GSE131907_Fibroblasts,GSE131907,chip,3 both,drop,47,22,7,44,11.5
-GSE131907_Fibroblasts,GSE131907,chip,3 both,base,18,9,2,44,11.5
-GSE131907_Fibroblasts,GSE131907,chip,3 both,topk,3,2,0.5,44,11.5
-GSE131907_Fibroblasts,GSE131907,chip,3 both,all,88,44,11.5,44,11.5
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,survive,5,5,4,88,19
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,drop,32,32,12,88,19
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,base,18,18,8,88,19
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,topk,5,5,5,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,survive,6,6,1,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,drop,27,27,12,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,base,19,19,9,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,topk,6,6,2,88,19
 GSE131907_Fibroblasts,GSE131907,chip,4 other patients,all,88,88,19,88,19
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,survive,8,8,3,88,18
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,drop,26,26,7,88,18
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,base,19,19,8,88,18
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,topk,8,8,4,88,18
-GSE131907_Fibroblasts,GSE131907,chip,4 other patients,all,88,88,18,88,18
+GSE131907_Fibroblasts,GSE131907,chip,2 patient,survive,13,3,0.5,44,9
+GSE131907_Fibroblasts,GSE131907,chip,2 patient,drop,12,7,1,44,9
+GSE131907_Fibroblasts,GSE131907,chip,2 patient,base,19,7,0.5,44,9
+GSE131907_Fibroblasts,GSE131907,chip,2 patient,topk,13,3,0,44,9
+GSE131907_Fibroblasts,GSE131907,chip,2 patient,all,88,44,9,44,9
+GSE131907_Fibroblasts,GSE131907,chip,3 both,survive,2,1,0.5,44,9
+GSE131907_Fibroblasts,GSE131907,chip,3 both,drop,43,22,2,44,9
+GSE131907_Fibroblasts,GSE131907,chip,3 both,base,19,7,0.5,44,9
+GSE131907_Fibroblasts,GSE131907,chip,3 both,topk,2,1,0,44,9
+GSE131907_Fibroblasts,GSE131907,chip,3 both,all,88,44,9,44,9
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,survive,8,8,5,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,drop,23,23,10,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,base,19,19,13,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,topk,8,8,4,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,all,88,88,19,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,survive,6,6,3,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,drop,25,25,11,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,base,19,19,13,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,topk,6,6,5,88,19
+GSE131907_Fibroblasts,GSE131907,chip,4 other patients,all,88,88,19,88,19
 GSE131907_Fibroblasts,GSE131907,perturb,1 setting,survive,3,1,0,44,3
 GSE131907_Fibroblasts,GSE131907,perturb,1 setting,drop,38,11,0,44,3
 GSE131907_Fibroblasts,GSE131907,perturb,1 setting,base,19,6,0,44,3
 GSE131907_Fibroblasts,GSE131907,perturb,1 setting,topk,3,2,0,44,3
 GSE131907_Fibroblasts,GSE131907,perturb,1 setting,all,222,44,3,44,3
-GSE131907_Fibroblasts,GSE131907,perturb,2 patient,survive,3,2,0,44,4
-GSE131907_Fibroblasts,GSE131907,perturb,2 patient,drop,30,3,0,44,4
-GSE131907_Fibroblasts,GSE131907,perturb,2 patient,base,19,5,0,44,4
-GSE131907_Fibroblasts,GSE131907,perturb,2 patient,topk,3,0,0,44,4
+GSE131907_Fibroblasts,GSE131907,perturb,2 patient,survive,1,0,0,44,4
+GSE131907_Fibroblasts,GSE131907,perturb,2 patient,drop,32,6,0.5,44,4
+GSE131907_Fibroblasts,GSE131907,perturb,2 patient,base,17,4,0,44,4
+GSE131907_Fibroblasts,GSE131907,perturb,2 patient,topk,1,0,0,44,4
 GSE131907_Fibroblasts,GSE131907,perturb,2 patient,all,222,44,4,44,4
 GSE131907_Fibroblasts,GSE131907,perturb,3 both,survive,0,0,0,44,4
-GSE131907_Fibroblasts,GSE131907,perturb,3 both,drop,51,12,0.5,44,4
-GSE131907_Fibroblasts,GSE131907,perturb,3 both,base,19,5,0,44,4
+GSE131907_Fibroblasts,GSE131907,perturb,3 both,drop,57,11,1,44,4
+GSE131907_Fibroblasts,GSE131907,perturb,3 both,base,17,4,0,44,4
 GSE131907_Fibroblasts,GSE131907,perturb,3 both,topk,0,0,0,44,4
 GSE131907_Fibroblasts,GSE131907,perturb,3 both,all,222,44,4,44,4
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,survive,7,7,2,222,17
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,drop,24,24,2,222,17
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,base,19,19,3,222,17
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,topk,7,7,1,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,survive,6,6,0,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,drop,26,26,1,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,base,17,17,1,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,topk,6,6,0,222,17
 GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,all,222,222,17,222,17
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,survive,8,8,0,222,19
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,drop,23,23,7,222,19
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,base,17,17,3,222,19
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,topk,8,8,1,222,19
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,all,222,222,19,222,19
-GSE131907_Fibroblasts,GSE131907,perturb,2 patient,survive,6,1,0,44,4
-GSE131907_Fibroblasts,GSE131907,perturb,2 patient,drop,25,7,0.5,44,4
-GSE131907_Fibroblasts,GSE131907,perturb,2 patient,base,17,4,0.5,44,4
-GSE131907_Fibroblasts,GSE131907,perturb,2 patient,topk,6,2,0.5,44,4
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,survive,11,11,0,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,drop,17,17,1,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,base,17,17,1,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,topk,11,11,1,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,all,222,222,17,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,2 patient,survive,2,0,0,44,4
+GSE131907_Fibroblasts,GSE131907,perturb,2 patient,drop,29,6,0,44,4
+GSE131907_Fibroblasts,GSE131907,perturb,2 patient,base,16,3,0,44,4
+GSE131907_Fibroblasts,GSE131907,perturb,2 patient,topk,2,1,0,44,4
 GSE131907_Fibroblasts,GSE131907,perturb,2 patient,all,222,44,4,44,4
 GSE131907_Fibroblasts,GSE131907,perturb,3 both,survive,0,0,0,44,4
-GSE131907_Fibroblasts,GSE131907,perturb,3 both,drop,56,17,1,44,4
-GSE131907_Fibroblasts,GSE131907,perturb,3 both,base,17,4,0.5,44,4
+GSE131907_Fibroblasts,GSE131907,perturb,3 both,drop,63,13,0,44,4
+GSE131907_Fibroblasts,GSE131907,perturb,3 both,base,16,3,0,44,4
 GSE131907_Fibroblasts,GSE131907,perturb,3 both,topk,0,0,0,44,4
 GSE131907_Fibroblasts,GSE131907,perturb,3 both,all,222,44,4,44,4
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,survive,5,5,1,222,20
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,drop,31,31,10,222,20
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,base,17,17,6,222,20
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,topk,5,5,2,222,20
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,all,222,222,20,222,20
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,survive,7,7,1,222,17
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,drop,31,31,8,222,17
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,base,20,20,6,222,17
-GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,topk,7,7,3,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,survive,4,4,0,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,drop,31,31,4,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,base,16,16,2,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,topk,4,4,0,222,17
 GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,all,222,222,17,222,17
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,survive,0,0,0,222,16
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,drop,36,36,3,222,16
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,base,17,17,2,222,16
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,topk,0,0,0,222,16
+GSE131907_Fibroblasts,GSE131907,perturb,4 other patients,all,222,222,16,222,16
 GSE131907_Myeloid_cells,GSE131907,chip,1 setting,survive,16,7,1,44,5
 GSE131907_Myeloid_cells,GSE131907,chip,1 setting,drop,8,3,0,44,5
 GSE131907_Myeloid_cells,GSE131907,chip,1 setting,base,20,9,1,44,5
 GSE131907_Myeloid_cells,GSE131907,chip,1 setting,topk,16,7,1,44,5
 GSE131907_Myeloid_cells,GSE131907,chip,1 setting,all,89,44,5,44,5
-GSE131907_Myeloid_cells,GSE131907,chip,2 patient,survive,10,4,0.5,44,4.5
-GSE131907_Myeloid_cells,GSE131907,chip,2 patient,drop,20,7,0,44,4.5
-GSE131907_Myeloid_cells,GSE131907,chip,2 patient,base,20,7,0.5,44,4.5
-GSE131907_Myeloid_cells,GSE131907,chip,2 patient,topk,10,5,0.5,44,4.5
-GSE131907_Myeloid_cells,GSE131907,chip,2 patient,all,89,44,4.5,44,4.5
-GSE131907_Myeloid_cells,GSE131907,chip,3 both,survive,8,3,0.5,44,4.5
-GSE131907_Myeloid_cells,GSE131907,chip,3 both,drop,31,12,0,44,4.5
-GSE131907_Myeloid_cells,GSE131907,chip,3 both,base,20,7,0.5,44,4.5
-GSE131907_Myeloid_cells,GSE131907,chip,3 both,topk,8,3,0.5,44,4.5
-GSE131907_Myeloid_cells,GSE131907,chip,3 both,all,89,44,4.5,44,4.5
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,survive,12,12,8,89,20
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,drop,15,15,5,89,20
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,base,20,20,10,89,20
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,topk,12,12,8,89,20
+GSE131907_Myeloid_cells,GSE131907,chip,2 patient,survive,13,6,0,44,3
+GSE131907_Myeloid_cells,GSE131907,chip,2 patient,drop,13,4,1,44,3
+GSE131907_Myeloid_cells,GSE131907,chip,2 patient,base,20,7,0.5,44,3
+GSE131907_Myeloid_cells,GSE131907,chip,2 patient,topk,13,5,0,44,3
+GSE131907_Myeloid_cells,GSE131907,chip,2 patient,all,89,44,3,44,3
+GSE131907_Myeloid_cells,GSE131907,chip,3 both,survive,8,4,0,44,3
+GSE131907_Myeloid_cells,GSE131907,chip,3 both,drop,30,11,1,44,3
+GSE131907_Myeloid_cells,GSE131907,chip,3 both,base,20,7,0.5,44,3
+GSE131907_Myeloid_cells,GSE131907,chip,3 both,topk,8,3,0,44,3
+GSE131907_Myeloid_cells,GSE131907,chip,3 both,all,89,44,3,44,3
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,survive,13,13,12,89,19
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,drop,16,16,3,89,19
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,base,20,20,13,89,19
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,topk,13,13,11,89,19
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,all,89,89,19,89,19
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,survive,10,10,8,89,20
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,drop,21,21,7,89,20
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,base,19,19,13,89,20
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,topk,10,10,8,89,20
 GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,all,89,89,20,89,20
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,survive,13,13,8,89,20
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,drop,15,15,4,89,20
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,base,20,20,10,89,20
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,topk,13,13,8,89,20
+GSE131907_Myeloid_cells,GSE131907,chip,2 patient,survive,11,6,0,44,8
+GSE131907_Myeloid_cells,GSE131907,chip,2 patient,drop,18,9,2,44,8
+GSE131907_Myeloid_cells,GSE131907,chip,2 patient,base,20,10,0.5,44,8
+GSE131907_Myeloid_cells,GSE131907,chip,2 patient,topk,11,5,0,44,8
+GSE131907_Myeloid_cells,GSE131907,chip,2 patient,all,89,44,8,44,8
+GSE131907_Myeloid_cells,GSE131907,chip,3 both,survive,4,2,0,44,8
+GSE131907_Myeloid_cells,GSE131907,chip,3 both,drop,37,17,2,44,8
+GSE131907_Myeloid_cells,GSE131907,chip,3 both,base,20,10,0.5,44,8
+GSE131907_Myeloid_cells,GSE131907,chip,3 both,topk,4,4,0,44,8
+GSE131907_Myeloid_cells,GSE131907,chip,3 both,all,89,44,8,44,8
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,survive,10,10,6,89,20
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,drop,21,21,10,89,20
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,base,20,20,11,89,20
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,topk,10,10,6,89,20
 GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,all,89,89,20,89,20
-GSE131907_Myeloid_cells,GSE131907,chip,2 patient,survive,10,4,1,44,7
-GSE131907_Myeloid_cells,GSE131907,chip,2 patient,drop,18,8,1,44,7
-GSE131907_Myeloid_cells,GSE131907,chip,2 patient,base,20,7,2,44,7
-GSE131907_Myeloid_cells,GSE131907,chip,2 patient,topk,10,2,0.5,44,7
-GSE131907_Myeloid_cells,GSE131907,chip,2 patient,all,89,44,7,44,7
-GSE131907_Myeloid_cells,GSE131907,chip,3 both,survive,5,1,0.5,44,7
-GSE131907_Myeloid_cells,GSE131907,chip,3 both,drop,31,15,2,44,7
-GSE131907_Myeloid_cells,GSE131907,chip,3 both,base,20,7,2,44,7
-GSE131907_Myeloid_cells,GSE131907,chip,3 both,topk,5,1,0.5,44,7
-GSE131907_Myeloid_cells,GSE131907,chip,3 both,all,89,44,7,44,7
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,survive,12,12,7,89,18
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,drop,16,16,6,89,18
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,base,20,20,10,89,18
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,topk,12,12,6,89,18
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,all,89,89,18,89,18
 GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,survive,10,10,7,89,20
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,drop,20,20,11,89,20
-GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,base,18,18,10,89,20
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,drop,20,20,7,89,20
+GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,base,20,20,11,89,20
 GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,topk,10,10,7,89,20
 GSE131907_Myeloid_cells,GSE131907,chip,4 other patients,all,89,89,20,89,20
 GSE131907_Myeloid_cells,GSE131907,perturb,1 setting,survive,16,3,0,44,3
@@ -909,226 +909,226 @@ GSE131907_Myeloid_cells,GSE131907,perturb,1 setting,drop,7,0,0,44,3
 GSE131907_Myeloid_cells,GSE131907,perturb,1 setting,base,19,3,0,44,3
 GSE131907_Myeloid_cells,GSE131907,perturb,1 setting,topk,16,3,0,44,3
 GSE131907_Myeloid_cells,GSE131907,perturb,1 setting,all,222,44,3,44,3
-GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,survive,11,2,0,44,4
-GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,drop,17,5,1,44,4
-GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,base,20,6,1,44,4
-GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,topk,11,4,0,44,4
-GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,all,222,44,4,44,4
-GSE131907_Myeloid_cells,GSE131907,perturb,3 both,survive,9,2,0,44,4
-GSE131907_Myeloid_cells,GSE131907,perturb,3 both,drop,32,6,1.5,44,4
-GSE131907_Myeloid_cells,GSE131907,perturb,3 both,base,20,6,1,44,4
-GSE131907_Myeloid_cells,GSE131907,perturb,3 both,topk,9,3,0,44,4
-GSE131907_Myeloid_cells,GSE131907,perturb,3 both,all,222,44,4,44,4
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,survive,14,14,10,222,19
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,drop,11,11,1,222,19
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,base,20,20,11,222,19
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,topk,14,14,10,222,19
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,all,222,222,19,222,19
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,survive,10,10,9,222,20
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,drop,20,20,4,222,20
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,base,19,19,11,222,20
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,topk,10,10,10,222,20
+GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,survive,7,1,0,44,2
+GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,drop,23,7,0.5,44,2
+GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,base,20,4,0.5,44,2
+GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,topk,7,1,0,44,2
+GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,all,222,44,2,44,2
+GSE131907_Myeloid_cells,GSE131907,perturb,3 both,survive,2,1,0,44,2
+GSE131907_Myeloid_cells,GSE131907,perturb,3 both,drop,44,14,0.5,44,2
+GSE131907_Myeloid_cells,GSE131907,perturb,3 both,base,20,4,0.5,44,2
+GSE131907_Myeloid_cells,GSE131907,perturb,3 both,topk,2,0,0,44,2
+GSE131907_Myeloid_cells,GSE131907,perturb,3 both,all,222,44,2,44,2
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,survive,9,9,6,222,17
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,drop,23,23,2,222,17
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,base,20,20,7,222,17
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,topk,9,9,4,222,17
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,all,222,222,17,222,17
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,survive,7,7,3,222,20
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,drop,20,20,7,222,20
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,base,17,17,7,222,20
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,topk,7,7,3,222,20
 GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,all,222,222,20,222,20
-GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,survive,9,3,0,44,3
-GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,drop,17,6,1.5,44,3
-GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,base,19,7,1.5,44,3
-GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,topk,9,2,0.5,44,3
-GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,all,222,44,3,44,3
-GSE131907_Myeloid_cells,GSE131907,perturb,3 both,survive,5,1,0,44,3
-GSE131907_Myeloid_cells,GSE131907,perturb,3 both,drop,37,11,1.5,44,3
-GSE131907_Myeloid_cells,GSE131907,perturb,3 both,base,19,7,1.5,44,3
-GSE131907_Myeloid_cells,GSE131907,perturb,3 both,topk,5,0,0,44,3
-GSE131907_Myeloid_cells,GSE131907,perturb,3 both,all,222,44,3,44,3
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,survive,11,11,7,222,16
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,drop,17,17,3,222,16
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,base,19,19,9,222,16
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,topk,11,11,6,222,16
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,all,222,222,16,222,16
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,survive,7,7,7,222,19
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,drop,22,22,6,222,19
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,base,16,16,9,222,19
-GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,topk,7,7,6,222,19
+GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,survive,7,2,0,44,2.5
+GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,drop,23,4,0.5,44,2.5
+GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,base,19,5,0.5,44,2.5
+GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,topk,7,1,0,44,2.5
+GSE131907_Myeloid_cells,GSE131907,perturb,2 patient,all,222,44,2.5,44,2.5
+GSE131907_Myeloid_cells,GSE131907,perturb,3 both,survive,6,1,0,44,2.5
+GSE131907_Myeloid_cells,GSE131907,perturb,3 both,drop,41,9,1.5,44,2.5
+GSE131907_Myeloid_cells,GSE131907,perturb,3 both,base,19,5,0.5,44,2.5
+GSE131907_Myeloid_cells,GSE131907,perturb,3 both,topk,6,1,0,44,2.5
+GSE131907_Myeloid_cells,GSE131907,perturb,3 both,all,222,44,2.5,44,2.5
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,survive,9,9,6,222,18
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,drop,24,24,6,222,18
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,base,19,19,7,222,18
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,topk,9,9,4,222,18
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,all,222,222,18,222,18
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,survive,10,10,7,222,19
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,drop,20,20,2,222,19
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,base,18,18,7,222,19
+GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,topk,10,10,6,222,19
 GSE131907_Myeloid_cells,GSE131907,perturb,4 other patients,all,222,222,19,222,19
 GSE131907_NK_cells,GSE131907,chip,1 setting,survive,5,3,0,46,0
 GSE131907_NK_cells,GSE131907,chip,1 setting,drop,29,14,0,46,0
 GSE131907_NK_cells,GSE131907,chip,1 setting,base,20,8,0,46,0
 GSE131907_NK_cells,GSE131907,chip,1 setting,topk,5,0,0,46,0
 GSE131907_NK_cells,GSE131907,chip,1 setting,all,93,46,0,46,0
-GSE131907_NK_cells,GSE131907,chip,2 patient,survive,7,5,0,46,1
-GSE131907_NK_cells,GSE131907,chip,2 patient,drop,25,16,0.5,46,1
-GSE131907_NK_cells,GSE131907,chip,2 patient,base,20,14,0.5,46,1
-GSE131907_NK_cells,GSE131907,chip,2 patient,topk,7,5,0,46,1
-GSE131907_NK_cells,GSE131907,chip,2 patient,all,93,46,1,46,1
-GSE131907_NK_cells,GSE131907,chip,3 both,survive,0,0,0,46,1
-GSE131907_NK_cells,GSE131907,chip,3 both,drop,61,35,1,46,1
-GSE131907_NK_cells,GSE131907,chip,3 both,base,20,14,0.5,46,1
-GSE131907_NK_cells,GSE131907,chip,3 both,topk,0,0,0,46,1
-GSE131907_NK_cells,GSE131907,chip,3 both,all,93,46,1,46,1
-GSE131907_NK_cells,GSE131907,chip,4 other patients,survive,1,1,1,93,19
-GSE131907_NK_cells,GSE131907,chip,4 other patients,drop,45,45,12,93,19
-GSE131907_NK_cells,GSE131907,chip,4 other patients,base,20,20,7,93,19
-GSE131907_NK_cells,GSE131907,chip,4 other patients,topk,1,1,0,93,19
-GSE131907_NK_cells,GSE131907,chip,4 other patients,all,93,93,19,93,19
-GSE131907_NK_cells,GSE131907,chip,4 other patients,survive,1,1,0,93,20
-GSE131907_NK_cells,GSE131907,chip,4 other patients,drop,44,44,12,93,20
-GSE131907_NK_cells,GSE131907,chip,4 other patients,base,19,19,7,93,20
-GSE131907_NK_cells,GSE131907,chip,4 other patients,topk,1,1,1,93,20
-GSE131907_NK_cells,GSE131907,chip,4 other patients,all,93,93,20,93,20
-GSE131907_NK_cells,GSE131907,chip,2 patient,survive,7,3,0,46,0
-GSE131907_NK_cells,GSE131907,chip,2 patient,drop,26,12,0,46,0
-GSE131907_NK_cells,GSE131907,chip,2 patient,base,20,10,0,46,0
-GSE131907_NK_cells,GSE131907,chip,2 patient,topk,7,4,0,46,0
+GSE131907_NK_cells,GSE131907,chip,2 patient,survive,9,7,0,46,0
+GSE131907_NK_cells,GSE131907,chip,2 patient,drop,21,10,0,46,0
+GSE131907_NK_cells,GSE131907,chip,2 patient,base,20,12,0,46,0
+GSE131907_NK_cells,GSE131907,chip,2 patient,topk,9,5,0,46,0
 GSE131907_NK_cells,GSE131907,chip,2 patient,all,93,46,0,46,0
 GSE131907_NK_cells,GSE131907,chip,3 both,survive,0,0,0,46,0
-GSE131907_NK_cells,GSE131907,chip,3 both,drop,52,22,0,46,0
-GSE131907_NK_cells,GSE131907,chip,3 both,base,20,10,0,46,0
+GSE131907_NK_cells,GSE131907,chip,3 both,drop,56,30,0,46,0
+GSE131907_NK_cells,GSE131907,chip,3 both,base,20,12,0,46,0
 GSE131907_NK_cells,GSE131907,chip,3 both,topk,0,0,0,46,0
 GSE131907_NK_cells,GSE131907,chip,3 both,all,93,46,0,46,0
-GSE131907_NK_cells,GSE131907,chip,4 other patients,survive,1,1,1,93,20
-GSE131907_NK_cells,GSE131907,chip,4 other patients,drop,44,44,19,93,20
-GSE131907_NK_cells,GSE131907,chip,4 other patients,base,20,20,7,93,20
-GSE131907_NK_cells,GSE131907,chip,4 other patients,topk,1,1,0,93,20
+GSE131907_NK_cells,GSE131907,chip,4 other patients,survive,3,3,1,93,19
+GSE131907_NK_cells,GSE131907,chip,4 other patients,drop,41,41,12,93,19
+GSE131907_NK_cells,GSE131907,chip,4 other patients,base,20,20,9,93,19
+GSE131907_NK_cells,GSE131907,chip,4 other patients,topk,3,3,1,93,19
+GSE131907_NK_cells,GSE131907,chip,4 other patients,all,93,93,19,93,19
+GSE131907_NK_cells,GSE131907,chip,4 other patients,survive,1,1,0,93,20
+GSE131907_NK_cells,GSE131907,chip,4 other patients,drop,43,43,14,93,20
+GSE131907_NK_cells,GSE131907,chip,4 other patients,base,19,19,9,93,20
+GSE131907_NK_cells,GSE131907,chip,4 other patients,topk,1,1,1,93,20
 GSE131907_NK_cells,GSE131907,chip,4 other patients,all,93,93,20,93,20
-GSE131907_NK_cells,GSE131907,chip,4 other patients,survive,7,7,4,93,20
-GSE131907_NK_cells,GSE131907,chip,4 other patients,drop,25,25,7,93,20
-GSE131907_NK_cells,GSE131907,chip,4 other patients,base,20,20,7,93,20
-GSE131907_NK_cells,GSE131907,chip,4 other patients,topk,7,7,1,93,20
+GSE131907_NK_cells,GSE131907,chip,2 patient,survive,6,3,0,46,0
+GSE131907_NK_cells,GSE131907,chip,2 patient,drop,27,14,0,46,0
+GSE131907_NK_cells,GSE131907,chip,2 patient,base,20,6,0,46,0
+GSE131907_NK_cells,GSE131907,chip,2 patient,topk,6,0,0,46,0
+GSE131907_NK_cells,GSE131907,chip,2 patient,all,93,46,0,46,0
+GSE131907_NK_cells,GSE131907,chip,3 both,survive,0,0,0,46,0
+GSE131907_NK_cells,GSE131907,chip,3 both,drop,58,31,0,46,0
+GSE131907_NK_cells,GSE131907,chip,3 both,base,20,6,0,46,0
+GSE131907_NK_cells,GSE131907,chip,3 both,topk,0,0,0,46,0
+GSE131907_NK_cells,GSE131907,chip,3 both,all,93,46,0,46,0
+GSE131907_NK_cells,GSE131907,chip,4 other patients,survive,1,1,1,93,19
+GSE131907_NK_cells,GSE131907,chip,4 other patients,drop,45,45,11,93,19
+GSE131907_NK_cells,GSE131907,chip,4 other patients,base,20,20,6,93,19
+GSE131907_NK_cells,GSE131907,chip,4 other patients,topk,1,1,0,93,19
+GSE131907_NK_cells,GSE131907,chip,4 other patients,all,93,93,19,93,19
+GSE131907_NK_cells,GSE131907,chip,4 other patients,survive,0,0,0,93,20
+GSE131907_NK_cells,GSE131907,chip,4 other patients,drop,45,45,12,93,20
+GSE131907_NK_cells,GSE131907,chip,4 other patients,base,19,19,6,93,20
+GSE131907_NK_cells,GSE131907,chip,4 other patients,topk,0,0,0,93,20
 GSE131907_NK_cells,GSE131907,chip,4 other patients,all,93,93,20,93,20
 GSE131907_NK_cells,GSE131907,perturb,1 setting,survive,3,2,0,46,0
 GSE131907_NK_cells,GSE131907,perturb,1 setting,drop,31,5,0,46,0
 GSE131907_NK_cells,GSE131907,perturb,1 setting,base,19,6,0,46,0
 GSE131907_NK_cells,GSE131907,perturb,1 setting,topk,3,2,0,46,0
 GSE131907_NK_cells,GSE131907,perturb,1 setting,all,221,46,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,2 patient,survive,6,4,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,2 patient,drop,24,4,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,2 patient,base,17,6,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,2 patient,topk,6,2,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,2 patient,all,221,46,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,3 both,survive,0,0,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,3 both,drop,68,16,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,3 both,base,17,6,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,3 both,topk,0,0,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,3 both,all,221,46,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,survive,1,1,1,221,19
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,drop,42,42,6,221,19
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,base,17,17,6,221,19
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,topk,1,1,1,221,19
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,all,221,221,19,221,19
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,survive,1,1,1,221,17
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,drop,47,47,7,221,17
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,base,19,19,6,221,17
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,topk,1,1,0,221,17
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,all,221,221,17,221,17
+GSE131907_NK_cells,GSE131907,perturb,2 patient,survive,4,1,0,46,0.5
+GSE131907_NK_cells,GSE131907,perturb,2 patient,drop,27,5,0,46,0.5
+GSE131907_NK_cells,GSE131907,perturb,2 patient,base,20,4,0,46,0.5
+GSE131907_NK_cells,GSE131907,perturb,2 patient,topk,4,0,0,46,0.5
+GSE131907_NK_cells,GSE131907,perturb,2 patient,all,221,46,0.5,46,0.5
+GSE131907_NK_cells,GSE131907,perturb,3 both,survive,0,0,0,46,0.5
+GSE131907_NK_cells,GSE131907,perturb,3 both,drop,65,14,0,46,0.5
+GSE131907_NK_cells,GSE131907,perturb,3 both,base,20,4,0,46,0.5
+GSE131907_NK_cells,GSE131907,perturb,3 both,topk,0,0,0,46,0.5
+GSE131907_NK_cells,GSE131907,perturb,3 both,all,221,46,0.5,46,0.5
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,survive,2,2,1,221,15
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,drop,44,44,5,221,15
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,base,20,20,4,221,15
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,topk,2,2,1,221,15
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,all,221,221,15,221,15
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,survive,0,0,0,221,20
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,drop,44,44,8,221,20
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,base,15,15,4,221,20
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,topk,0,0,0,221,20
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,all,221,221,20,221,20
 GSE131907_NK_cells,GSE131907,perturb,2 patient,survive,2,1,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,2 patient,drop,30,6,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,2 patient,base,15,2,0,46,0
+GSE131907_NK_cells,GSE131907,perturb,2 patient,drop,34,5,0,46,0
+GSE131907_NK_cells,GSE131907,perturb,2 patient,base,19,3,0,46,0
 GSE131907_NK_cells,GSE131907,perturb,2 patient,topk,2,0,0,46,0
 GSE131907_NK_cells,GSE131907,perturb,2 patient,all,221,46,0,46,0
 GSE131907_NK_cells,GSE131907,perturb,3 both,survive,0,0,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,3 both,drop,56,12,0,46,0
-GSE131907_NK_cells,GSE131907,perturb,3 both,base,15,2,0,46,0
+GSE131907_NK_cells,GSE131907,perturb,3 both,drop,74,14,0,46,0
+GSE131907_NK_cells,GSE131907,perturb,3 both,base,19,3,0,46,0
 GSE131907_NK_cells,GSE131907,perturb,3 both,topk,0,0,0,46,0
 GSE131907_NK_cells,GSE131907,perturb,3 both,all,221,46,0,46,0
 GSE131907_NK_cells,GSE131907,perturb,4 other patients,survive,0,0,0,221,19
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,drop,45,45,19,221,19
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,base,15,15,2,221,19
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,drop,50,50,6,221,19
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,base,19,19,2,221,19
 GSE131907_NK_cells,GSE131907,perturb,4 other patients,topk,0,0,0,221,19
 GSE131907_NK_cells,GSE131907,perturb,4 other patients,all,221,221,19,221,19
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,survive,3,3,0,221,15
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,drop,30,30,4,221,15
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,base,19,19,2,221,15
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,topk,3,3,0,221,15
-GSE131907_NK_cells,GSE131907,perturb,4 other patients,all,221,221,15,221,15
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,survive,0,0,0,221,19
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,drop,53,53,7,221,19
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,base,19,19,2,221,19
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,topk,0,0,0,221,19
+GSE131907_NK_cells,GSE131907,perturb,4 other patients,all,221,221,19,221,19
 GSE131907_T_lymphocytes,GSE131907,chip,1 setting,survive,4,2,1,45,20
 GSE131907_T_lymphocytes,GSE131907,chip,1 setting,drop,33,19,9,45,20
 GSE131907_T_lymphocytes,GSE131907,chip,1 setting,base,19,12,5,45,20
 GSE131907_T_lymphocytes,GSE131907,chip,1 setting,topk,4,1,1,45,20
 GSE131907_T_lymphocytes,GSE131907,chip,1 setting,all,91,45,20,45,20
-GSE131907_T_lymphocytes,GSE131907,chip,2 patient,survive,12,7,2.5,45,18.5
-GSE131907_T_lymphocytes,GSE131907,chip,2 patient,drop,14,7,3,45,18.5
-GSE131907_T_lymphocytes,GSE131907,chip,2 patient,base,20,11,4,45,18.5
-GSE131907_T_lymphocytes,GSE131907,chip,2 patient,topk,12,8,3,45,18.5
-GSE131907_T_lymphocytes,GSE131907,chip,2 patient,all,91,45,18.5,45,18.5
-GSE131907_T_lymphocytes,GSE131907,chip,3 both,survive,2,0,0,45,18.5
-GSE131907_T_lymphocytes,GSE131907,chip,3 both,drop,48,28,12,45,18.5
-GSE131907_T_lymphocytes,GSE131907,chip,3 both,base,20,11,4,45,18.5
-GSE131907_T_lymphocytes,GSE131907,chip,3 both,topk,2,1,0.5,45,18.5
-GSE131907_T_lymphocytes,GSE131907,chip,3 both,all,91,45,18.5,45,18.5
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,survive,4,4,3,91,18
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,drop,32,32,12,91,18
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,base,20,20,12,91,18
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,topk,4,4,3,91,18
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,all,91,91,18,91,18
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,survive,5,5,4,91,20
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,drop,29,29,11,91,20
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,base,18,18,12,91,20
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,topk,5,5,4,91,20
+GSE131907_T_lymphocytes,GSE131907,chip,2 patient,survive,10,5,1,45,12
+GSE131907_T_lymphocytes,GSE131907,chip,2 patient,drop,20,11,4.5,45,12
+GSE131907_T_lymphocytes,GSE131907,chip,2 patient,base,20,11,3.5,45,12
+GSE131907_T_lymphocytes,GSE131907,chip,2 patient,topk,10,4,0,45,12
+GSE131907_T_lymphocytes,GSE131907,chip,2 patient,all,91,45,12,45,12
+GSE131907_T_lymphocytes,GSE131907,chip,3 both,survive,3,1,0,45,12
+GSE131907_T_lymphocytes,GSE131907,chip,3 both,drop,47,25,7.5,45,12
+GSE131907_T_lymphocytes,GSE131907,chip,3 both,base,20,11,3.5,45,12
+GSE131907_T_lymphocytes,GSE131907,chip,3 both,topk,3,0,0,45,12
+GSE131907_T_lymphocytes,GSE131907,chip,3 both,all,91,45,12,45,12
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,survive,5,5,3,91,20
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,drop,33,33,13,91,20
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,base,20,20,10,91,20
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,topk,5,5,5,91,20
 GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,all,91,91,20,91,20
-GSE131907_T_lymphocytes,GSE131907,chip,2 patient,survive,12,7,2,45,14
-GSE131907_T_lymphocytes,GSE131907,chip,2 patient,drop,15,6,3,45,14
-GSE131907_T_lymphocytes,GSE131907,chip,2 patient,base,20,12,4.5,45,14
-GSE131907_T_lymphocytes,GSE131907,chip,2 patient,topk,12,7,3,45,14
-GSE131907_T_lymphocytes,GSE131907,chip,2 patient,all,91,45,14,45,14
-GSE131907_T_lymphocytes,GSE131907,chip,3 both,survive,4,1,0,45,14
-GSE131907_T_lymphocytes,GSE131907,chip,3 both,drop,45,21,7.5,45,14
-GSE131907_T_lymphocytes,GSE131907,chip,3 both,base,20,12,4.5,45,14
-GSE131907_T_lymphocytes,GSE131907,chip,3 both,topk,4,1,0,45,14
-GSE131907_T_lymphocytes,GSE131907,chip,3 both,all,91,45,14,45,14
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,survive,4,4,4,91,19
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,drop,33,33,10,91,19
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,base,20,20,12,91,19
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,topk,4,4,2,91,19
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,survive,7,7,5,91,20
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,drop,29,29,12,91,20
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,base,20,20,10,91,20
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,topk,7,7,4,91,20
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,all,91,91,20,91,20
+GSE131907_T_lymphocytes,GSE131907,chip,2 patient,survive,7,3,0.5,45,9.5
+GSE131907_T_lymphocytes,GSE131907,chip,2 patient,drop,24,12,4,45,9.5
+GSE131907_T_lymphocytes,GSE131907,chip,2 patient,base,19,10,3.5,45,9.5
+GSE131907_T_lymphocytes,GSE131907,chip,2 patient,topk,7,2,0.5,45,9.5
+GSE131907_T_lymphocytes,GSE131907,chip,2 patient,all,91,45,9.5,45,9.5
+GSE131907_T_lymphocytes,GSE131907,chip,3 both,survive,2,0,0,45,9.5
+GSE131907_T_lymphocytes,GSE131907,chip,3 both,drop,52,26,7.5,45,9.5
+GSE131907_T_lymphocytes,GSE131907,chip,3 both,base,19,10,3.5,45,9.5
+GSE131907_T_lymphocytes,GSE131907,chip,3 both,topk,2,0,0,45,9.5
+GSE131907_T_lymphocytes,GSE131907,chip,3 both,all,91,45,9.5,45,9.5
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,survive,4,4,2,91,19
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,drop,36,36,12,91,19
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,base,19,19,7,91,19
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,topk,4,4,4,91,19
 GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,all,91,91,19,91,19
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,survive,7,7,6,91,20
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,drop,27,27,11,91,20
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,base,19,19,12,91,20
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,topk,7,7,5,91,20
-GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,all,91,91,20,91,20
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,survive,3,3,2,91,19
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,drop,36,36,10,91,19
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,base,19,19,7,91,19
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,topk,3,3,3,91,19
+GSE131907_T_lymphocytes,GSE131907,chip,4 other patients,all,91,91,19,91,19
 GSE131907_T_lymphocytes,GSE131907,perturb,1 setting,survive,2,0,0,45,1
 GSE131907_T_lymphocytes,GSE131907,perturb,1 setting,drop,36,8,1,45,1
 GSE131907_T_lymphocytes,GSE131907,perturb,1 setting,base,17,3,0,45,1
 GSE131907_T_lymphocytes,GSE131907,perturb,1 setting,topk,2,1,0,45,1
 GSE131907_T_lymphocytes,GSE131907,perturb,1 setting,all,221,45,1,45,1
 GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,survive,11,1,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,drop,17,3,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,base,20,3,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,topk,11,3,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,all,221,45,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,3 both,survive,1,0,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,3 both,drop,52,10,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,3 both,base,20,3,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,3 both,topk,1,1,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,3 both,all,221,45,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,survive,3,3,1,221,19
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,drop,35,35,14,221,19
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,base,20,20,11,221,19
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,topk,3,3,2,221,19
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,all,221,221,19,221,19
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,survive,4,4,4,221,20
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,drop,37,37,13,221,20
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,base,19,19,11,221,20
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,topk,4,4,3,221,20
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,all,221,221,20,221,20
-GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,survive,7,1,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,drop,23,5,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,base,19,3,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,topk,7,2,0,45,0
+GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,drop,13,2,0,45,0
+GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,base,17,3,0,45,0
+GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,topk,11,2,0,45,0
 GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,all,221,45,0,45,0
 GSE131907_T_lymphocytes,GSE131907,perturb,3 both,survive,0,0,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,3 both,drop,56,15,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,3 both,base,19,3,0,45,0
+GSE131907_T_lymphocytes,GSE131907,perturb,3 both,drop,55,15,0,45,0
+GSE131907_T_lymphocytes,GSE131907,perturb,3 both,base,17,3,0,45,0
 GSE131907_T_lymphocytes,GSE131907,perturb,3 both,topk,0,0,0,45,0
 GSE131907_T_lymphocytes,GSE131907,perturb,3 both,all,221,45,0,45,0
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,survive,2,2,2,221,18
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,drop,36,36,12,221,18
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,base,19,19,7,221,18
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,topk,2,2,2,221,18
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,survive,3,3,3,221,18
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,drop,34,34,11,221,18
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,base,17,17,11,221,18
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,topk,3,3,1,221,18
 GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,all,221,221,18,221,18
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,survive,1,1,1,221,19
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,drop,38,38,11,221,19
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,base,18,18,7,221,19
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,topk,1,1,0,221,19
-GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,all,221,221,19,221,19
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,survive,1,1,1,221,17
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,drop,37,37,13,221,17
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,base,18,18,11,221,17
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,topk,1,1,1,221,17
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,all,221,221,17,221,17
+GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,survive,6,1,0,45,0.5
+GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,drop,23,7,0,45,0.5
+GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,base,18,3,0,45,0.5
+GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,topk,6,2,0,45,0.5
+GSE131907_T_lymphocytes,GSE131907,perturb,2 patient,all,221,45,0.5,45,0.5
+GSE131907_T_lymphocytes,GSE131907,perturb,3 both,survive,1,0,0,45,0.5
+GSE131907_T_lymphocytes,GSE131907,perturb,3 both,drop,60,13,0.5,45,0.5
+GSE131907_T_lymphocytes,GSE131907,perturb,3 both,base,18,3,0,45,0.5
+GSE131907_T_lymphocytes,GSE131907,perturb,3 both,topk,1,1,0,45,0.5
+GSE131907_T_lymphocytes,GSE131907,perturb,3 both,all,221,45,0.5,45,0.5
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,survive,2,2,2,221,17
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,drop,39,39,8,221,17
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,base,18,18,6,221,17
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,topk,2,2,1,221,17
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,all,221,221,17,221,17
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,survive,5,5,3,221,18
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,drop,31,31,7,221,18
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,base,17,17,6,221,18
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,topk,5,5,3,221,18
+GSE131907_T_lymphocytes,GSE131907,perturb,4 other patients,all,221,221,18,221,18
 GSE135893_AT2,GSE135893,chip,1 setting,survive,2,1,0,44,18
 GSE135893_AT2,GSE135893,chip,1 setting,drop,39,13,6,44,18
 GSE135893_AT2,GSE135893,chip,1 setting,base,20,8,2,44,18

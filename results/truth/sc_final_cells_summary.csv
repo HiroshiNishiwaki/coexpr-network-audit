@@ -1,0 +1,6 @@
+condition,n_datasets,median_pct,ci_low,ci_high
+Cells split,11,64.09,55.19,67.54
+Donors split,11,72.15,62.8,82.96
+"Donors split, random targets",11,79.87,77.21,85.54
+"Cells split, random targets",11,75.51,72.93,78.57
+cells_vs_donors_wilcoxon_p,11,0.000977,,
