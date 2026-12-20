@@ -1,7 +1,7 @@
 # Co-expression network findings often fail to hold across settings and donors
 
 Code, records and source data for the paper of the same title (manuscript in preparation).
-Archived release: https://doi.org/10.5281/zenodo.25334439 (v1.0.0). Licence: MIT for code; CC BY 4.0 for text and source data.
+Archived release: https://doi.org/10.5281/zenodo.25465622 (v1.1.0). Licence: MIT for code; CC BY 4.0 for text and source data.
 
 ## What is here
 
@@ -91,7 +91,7 @@ Each record states its question, data, settings, criteria and predictions before
 
 ## Citation
 
-Nishiwaki, H. Co-expression network findings often fail to hold across settings and donors. Manuscript in preparation (2026). Code: https://doi.org/10.5281/zenodo.25334439.
+Nishiwaki, H. Co-expression network findings often fail to hold across settings and donors. Manuscript in preparation (2026). Code: https://doi.org/10.5281/zenodo.25465622.
 
 ## Notes on this release
 
